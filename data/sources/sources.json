@@ -1,6 +1,44 @@
 [
- {"id":"census-2011-pca","publisher":"Office of the Registrar General & Census Commissioner, India","title":"Census of India 2011 - Primary Census Abstract","url":"https://censusindia.gov.in/census.website/data/census-tables","kind":"government"},
- {"id":"gadm-geohacker","publisher":"GADM / geohacker (GitHub)","title":"India state boundaries (GeoJSON)","url":"https://github.com/geohacker/india","kind":"research","notes":"Simplified; pre-2014 boundaries. Not authoritative."},
- {"id":"kaggle-india-locations","publisher":"Shrey Vijayvargiya (Kaggle)","title":"India cities/states/places locations dataset","url":"https://www.kaggle.com/datasets/shreyvijayvargiya/india-citiesstatesplaces-locations-dataset","kind":"secondary","notes":"Primary geographic foundation. Not reachable at build time; ingest falls back to a labelled sample."},
- {"id":"sample-dev","publisher":"Bharat Atlas development sample","title":"Development sample places","url":"about:blank","kind":"sample"}
+ {
+  "id": "census-2011-pca",
+  "publisher": "Office of the Registrar General & Census Commissioner, India",
+  "title": "Census of India 2011 - Primary Census Abstract",
+  "url": "https://censusindia.gov.in/census.website/data/census-tables",
+  "kind": "government"
+ },
+ {
+  "id": "gadm-geohacker",
+  "publisher": "GADM / geohacker (GitHub)",
+  "title": "India state boundaries (GeoJSON)",
+  "url": "https://github.com/geohacker/india",
+  "kind": "research",
+  "notes": "Simplified; pre-2014 boundaries. Not authoritative."
+ },
+ {
+  "id": "kaggle-india-locations",
+  "publisher": "Shrey Vijayvargiya (Kaggle)",
+  "title": "India cities/states/places locations dataset",
+  "url": "https://www.kaggle.com/datasets/shreyvijayvargiya/india-citiesstatesplaces-locations-dataset",
+  "kind": "secondary",
+  "notes": "Primary geographic foundation. Not reachable at build time; ingest falls back to a labelled sample."
+ },
+ {
+  "id": "sample-dev",
+  "publisher": "Bharat Atlas development sample",
+  "title": "Development sample places",
+  "url": "about:blank",
+  "kind": "sample"
+ },
+ {
+  "id": "claude-authored",
+  "publisher": "Claude (AI assistant), written for Bharat Atlas",
+  "title": "Claude-authored category notes (general knowledge, unsourced)",
+  "url": "about:blank",
+  "kind": "ai-authored",
+  "scraper": "scraper/authored-batch1.mjs",
+  "notes": "Qualitative summaries written from the model’s general knowledge, with no statistics. Not checked against primary sources: confidence D, unverified. Replace with sourced records over time.",
+  "firstScrapedAt": "2026-12-05T16:05:04.914Z",
+  "lastScrapedAt": "2026-12-05T16:05:04.914Z",
+  "runs": 1
+ }
 ]

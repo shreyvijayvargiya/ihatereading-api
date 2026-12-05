@@ -44,7 +44,7 @@ export const Indicator = z.object({
   description: z.string(), higherIsBetter: z.boolean().nullable().default(null), levels: z.array(z.enum(['state', 'city'])).default(['state']),
 });
 
-export const Source = z.object({ id: z.string(), publisher: z.string(), title: z.string(), url: z.string(), kind: z.enum(['government', 'official-institution', 'research', 'secondary', 'sample']), notes: z.string().optional(), scraper: z.string().optional(), firstScrapedAt: z.string().optional(), lastScrapedAt: z.string().optional(), runs: z.number().optional() });
+export const Source = z.object({ id: z.string(), publisher: z.string(), title: z.string(), url: z.string(), kind: z.enum(['government', 'official-institution', 'research', 'secondary', 'sample', 'ai-authored']), notes: z.string().optional(), scraper: z.string().optional(), firstScrapedAt: z.string().optional(), lastScrapedAt: z.string().optional(), runs: z.number().optional() });
 
 export const Frontmatter = z.object({
   id: z.string(), title: z.string(), entityType: z.string(),
