@@ -1,0 +1,6 @@
+node_modules
+dist
+.cache
+data/raw/*
+!data/raw/README.md
+!data/raw/sample

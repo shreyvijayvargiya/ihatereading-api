@@ -1,0 +1,72 @@
+// Generates Markdown articles from the JSON layer. Only states what the data supports; everything else is listed as "not yet collected".
+// Files whose frontmatter lacks `generated: true` (hand-written) are never overwritten.
+import fs from 'node:fs';
+import path from 'node:path';
+import matter from 'gray-matter';
+import { loadStore } from './lib/store.mjs';
+import { CATEGORIES } from './lib/categories.mjs';
+import { Frontmatter } from '../shared/schema.mjs';
+import { today } from './lib/util.mjs';
+
+const st = loadStore();
+const fmt = (n) => new Intl.NumberFormat('en-IN').format(n);
+let written = 0, kept = 0;
+function emit(rel, fm, body) {
+  const file = path.join('content', rel);
+  if (fs.existsSync(file) && !matter(fs.readFileSync(file, 'utf8')).data.generated) { kept++; return; }
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, matter.stringify(body.trim() + '\n', { ...Frontmatter.parse(fm), generated: true }));
+  written++;
+}
+const obsFor = (id) => st.observations.filter((o) => o.entityId === id && o.value != null);
+const facts = (id) => obsFor(id).map((o) => { const ind = st.indicators.find((i) => i.id === o.indicatorId); return `- **${ind?.label ?? o.indicatorId}:** ${fmt(o.value)} ${o.unit} (${o.referenceYear}, ${o.scope} scope, confidence ${o.confidence}${o.verification !== 'verified' ? ', ' + o.verification : ''}) [^${o.sourceId}]`; }).join('\n');
+const gaps = (id) => { const have = new Set(obsFor(id).map((o) => st.indicators.find((i) => i.id === o.indicatorId)?.category)); return CATEGORIES.filter((c) => !have.has(c.id)).map((c) => `- [${c.name}](/categories/${c.id})`).join('\n'); };
+const refs = (id) => [...new Set(obsFor(id).map((o) => o.sourceId))];
+const notes = (id) => refs(id).map((r) => { const s = st.sources.find((x) => x.id === r); return s ? `[^${r}]: ${s.publisher}, *${s.title}*. <${s.url}>` : ''; }).join('\n');
+const sampleBanner = (e) => (e.sample ? '> **Development sample record.** This place comes from a labelled sample, not the full dataset.\n\n' : '');
+
+emit('india/index.md', { id: 'IN', title: 'India', entityType: 'country', categories: CATEGORIES.map((c) => c.id), references: [], lastUpdated: today() },
+`India is a country in South Asia. Bharat Atlas organises it as **${st.states.length} states and union territories**, their districts and cities, and 12 research categories.
+
+## Explore
+${st.states.map((s) => `- [${s.name}](/states/${s.id})`).join('\n')}
+
+## Data coverage
+Coverage grows as sources are collected. Missing data is shown as missing, never estimated. See [sources](/sources) and [datasets](/datasets).`);
+
+for (const s of st.states) {
+  const kids = st.cities.filter((c) => c.stateId === s.id);
+  emit(`states/${s.id}.md`, { id: s.id, title: s.name, entityType: 'state', state: s.name, categories: [...new Set(obsFor(s.id).map((o) => st.indicators.find((i) => i.id === o.indicatorId)?.category))].filter(Boolean), references: refs(s.id), lastUpdated: today() },
+`**${s.name}** is a state or union territory of [India](/india).${s.note ? ' ' + s.note : ''}
+
+## Quick facts
+${facts(s.id) || '_No statistics collected yet._'}
+
+${kids.length ? `## Cities in this dataset\n${kids.map((c) => `- [${c.name}](/cities/${c.id})`).join('\n')}\n` : ''}
+## Not yet collected
+${gaps(s.id)}
+
+${notes(s.id)}`);
+}
+for (const c of st.cities) {
+  const s = st.entities.get(c.stateId);
+  emit(`cities/${c.id}.md`, { id: c.id, title: c.name, entityType: 'city', state: s?.name ?? null, district: c.districtId ? st.entities.get(c.districtId)?.name ?? null : null, coordinates: c.lat != null ? { lat: c.lat, lng: c.lng } : null, categories: [], references: [], lastUpdated: today() },
+`${sampleBanner(c)}**${c.name}** is a city${s ? ` in [${s.name}](/states/${s.id})` : ''}.${c.lat != null ? ` Location: ${c.lat}°N, ${c.lng}°E.` : ''}
+
+## Quick facts
+${facts(c.id) || '_No city-level statistics collected yet. City figures are never inferred from state totals._'}
+
+## Not yet collected
+${gaps(c.id)}`);
+}
+for (const d of st.districts) {
+  const s = st.entities.get(d.stateId);
+  emit(`districts/${d.id}.md`, { id: d.id, title: d.name, entityType: 'district', state: s?.name ?? null, categories: [], references: [], lastUpdated: today() },
+`${sampleBanner(d)}**${d.name}** is a district${s ? ` of [${s.name}](/states/${s.id})` : ''}.\n\n## Cities\n${st.cities.filter((c) => c.districtId === d.id).map((c) => `- [${c.name}](/cities/${c.id})`).join('\n') || '_None listed._'}`);
+}
+for (const c of CATEGORIES) {
+  const inds = st.indicators.filter((i) => i.category === c.id);
+  emit(`categories/${c.id}.md`, { id: `cat-${c.id}`, title: c.name, entityType: 'category', categories: [c.id], references: [], lastUpdated: today() },
+`${c.description}\n\n## Indicators\n${inds.map((i) => `- **${i.label}** (${i.unit}, ${i.scope} scope): ${i.description}`).join('\n') || '_No indicators defined for this category yet._'}`);
+}
+console.log(`content: ${written} written, ${kept} hand-written files kept`);
