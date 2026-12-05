@@ -81,7 +81,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Jharkhand Industrial Area Development Association has its office in Namkum.
 
 ## Quick facts
-- **Population:** 10,73,427 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 10,73,427 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Ranchi,_Jharkhand)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

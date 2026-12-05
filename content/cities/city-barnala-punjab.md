@@ -64,7 +64,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - A Chandigarh-based well known company has its own manufacturing plant at Sanghera Road, Barnala.
 
 ## Quick facts
-- **Population:** 1,16,449 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,16,449 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Barnala,_Punjab)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

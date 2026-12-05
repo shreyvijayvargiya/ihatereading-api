@@ -79,7 +79,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Primarily, Gulabbagh, Khuskibagh, Line Bazar, Bhatta Bazar, Madhubani Bazar, City Industrial Estate and Maranga Outgrowth Centre are the prime locations for the economic activities.
 
 ## Quick facts
-- **Population:** 2,82,248 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,82,248 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Purnia,_Bihar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

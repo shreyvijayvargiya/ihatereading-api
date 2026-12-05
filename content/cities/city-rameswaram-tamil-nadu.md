@@ -86,7 +86,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Rameswaram is an industrially backward town – there has been no demarcation for industrial land due to the pilgrim sanctity and ecological fragile geography.
 
 ## Quick facts
-- **Population:** 44,856 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 44,856 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Rameswaram)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

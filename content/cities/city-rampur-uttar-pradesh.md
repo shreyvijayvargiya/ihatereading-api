@@ -84,7 +84,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Beedi making is another booming industry in Rampur.
 
 ## Quick facts
-- **Population:** 3,25,248 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,25,248 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Rampur,_Uttar Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

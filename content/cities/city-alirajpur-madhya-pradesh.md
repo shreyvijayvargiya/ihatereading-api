@@ -64,7 +64,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - In terms of industrial development, Alirajpur thrives in sectors like textiles, handlooms, and agro-based industries.
 
 ## Quick facts
-- **Population:** 25,161 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 25,161 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Alirajpur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

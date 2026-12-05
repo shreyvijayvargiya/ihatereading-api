@@ -72,7 +72,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The water has been polluted by the indiscriminate discharge of wastes by the industries.
 
 ## Quick facts
-- **Population:** 6,03,797 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 6,03,797 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Firozabad)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

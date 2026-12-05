@@ -86,7 +86,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - After spending two years in jail, he travelled around India and, at the invitation of the Gandhian industrialist Jamnalal Bajaj, stayed for some time in Wardha City at Jamnalal's bungalow.
 
 ## Quick facts
-- **Population:** 12,96,157 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 12,96,157 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Wardha)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

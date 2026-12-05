@@ -61,7 +61,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Some of the renowned industries in the City are the Vijaya Dairy, Nandi Dairy, Nandi Pipes, Nandi Polymers, S.
 
 ## Quick facts
-- **Population:** 2,11,424 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,11,424 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Nandyala)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -68,7 +68,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Small-scale industries, local trade markets, and tourism also contribute significantly to the city’s economic activities.
 
 ## Quick facts
-- **Population:** 1,59,909 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,59,909 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pathankot,_Punjab)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

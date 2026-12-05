@@ -88,7 +88,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - As Nizamabad is the largest producer of rice in the state there are many of Rice mills situated across the district and mostly in Khanapur region.
 
 ## Quick facts
-- **Population:** 3,11,152 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,11,152 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Nizamabad,_Telangana)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

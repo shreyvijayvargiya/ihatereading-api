@@ -75,7 +75,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - According to the annual report published by Directorate of Textiles (Govt.
 
 ## Quick facts
-- **Population:** 56,175 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 56,175 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Gangarampur,_West Bengal)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

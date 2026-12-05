@@ -66,7 +66,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Another important industry on which the population is dependent is tourism, because in and around the town, there are many tourist attractions.
 
 ## Quick facts
-- **Population:** 31,007 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 31,007 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Malkangiri)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

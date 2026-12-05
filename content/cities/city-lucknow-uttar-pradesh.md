@@ -111,7 +111,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - **[Industry and Business Ecosystem](/categories/industry):** Handicrafts, chikankari and a growing IT and defence manufacturing sector.
 
 ## Quick facts
-- **Population:** 28,15,601 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 28,15,601 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Lucknow,_Uttar Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

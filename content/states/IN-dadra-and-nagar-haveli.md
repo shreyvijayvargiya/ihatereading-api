@@ -13,7 +13,7 @@ generated: true
 **Dadra and Nagar Haveli** is a state or union territory of [India](/india).
 
 ## Quick facts
-- **Population:** 3,43,709 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
+- **Population:** 3,43,709 persons (2011, state scope, confidence A, unverified; [source page](https://censusindia.gov.in/census.website/data/census-tables)) [^census-2011-pca]
 
 ## Cities in this dataset (1)
 - [Silvassa](/cities/city-silvassa-dadra-and-nagar-haveli)

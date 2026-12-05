@@ -60,7 +60,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - In 1945, Azim Premji's father started the first dalda factory at Amalner, which is now known as a mother plant of the giant Wipro company.
 
 ## Quick facts
-- **Population:** 95,994 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 95,994 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Amalner)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

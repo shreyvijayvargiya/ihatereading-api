@@ -53,7 +53,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Major industries belong to steel production, for example Bhilai Steel Plant.
 
 ## Quick facts
-- **Population:** 2,31,182 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,31,182 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Durg,_Chhattisgarh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -86,7 +86,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The city is a part of Delhi Mumbai Industrial Corridor Project which aims at developing strong road and rail connections between the cities lying on it and develop them as an industrial area.
 
 ## Quick facts
-- **Population:** 3,01,249 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,01,249 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Hisar,_Haryana)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

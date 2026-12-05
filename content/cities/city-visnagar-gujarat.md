@@ -57,7 +57,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Visnagar City Industrial establishments like submersible pumps, thrashers, diamonds, and copper vessels drew attention nationwide.
 
 ## Quick facts
-- **Population:** 68,826 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 68,826 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Visnagar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

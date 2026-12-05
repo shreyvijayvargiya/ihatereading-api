@@ -86,7 +86,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - There are small and medium scale industries such as diary, poetry firm, cloth industry etc.
 
 ## Quick facts
-- **Population:** 30,000 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 30,000 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Mundi)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

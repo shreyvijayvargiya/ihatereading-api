@@ -84,7 +84,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Raipur, being the capital city of Chhattisgarh, has attracted large amounts of industrial development.
 
 ## Quick facts
-- **Population:** 10,10,433 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 10,10,433 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Raipur,_Chhattisgarh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -87,7 +87,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The eastern and northern façades of the mill are reminiscent of the Palace of Westminster, due to their architecture, proximity to the Ganga river and with the north-east corner of the mill being topped by a clock tower similar to Big Ben in London.
 
 ## Quick facts
-- **Population:** 45,81,000 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 45,81,000 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Kanpur,_Uttar_Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

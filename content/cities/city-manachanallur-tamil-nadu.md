@@ -53,7 +53,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Poonachi Muthuraja had also become a minister for Khadi and Village Industries in the current Tamil Nadu cabinet.
 
 ## Quick facts
-- **Population:** 25,931 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 25,931 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Manachanallur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

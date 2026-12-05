@@ -83,7 +83,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Key service industries include information technology, telecommunications, hotels, banking, media, and tourism.
 
 ## Quick facts
-- **Population:** 2,49,998 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,49,998 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/New_Delhi,_Delhi)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

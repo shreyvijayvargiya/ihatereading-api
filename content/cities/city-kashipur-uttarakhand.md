@@ -82,7 +82,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The region accounts for almost 50% of the medium and large scale industries in the district.
 
 ## Quick facts
-- **Population:** 1,21,623 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,21,623 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Kashipur,_Uttarakhand)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -13,7 +13,7 @@ generated: true
 **Assam** is a state or union territory of [India](/india).
 
 ## Quick facts
-- **Population:** 3,12,05,576 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
+- **Population:** 3,12,05,576 persons (2011, state scope, confidence A, unverified; [source page](https://censusindia.gov.in/census.website/data/census-tables)) [^census-2011-pca]
 
 ## Cities in this dataset (23)
 - [Morigaon](/cities/city-morigaon-assam)

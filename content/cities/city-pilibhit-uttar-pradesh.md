@@ -79,7 +79,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - According to an article published in Hindustan Times, by a 1991 estimate, 95% of India's flutes were manufactured in Pilibhit.
 
 ## Quick facts
-- **Population:** 20,37,225 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 20,37,225 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pilibhit,_Uttar Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

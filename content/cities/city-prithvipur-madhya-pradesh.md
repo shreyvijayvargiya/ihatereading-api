@@ -48,7 +48,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 
 
 ## Quick facts
-- **Population:** 32,542 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 32,542 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Prithvipur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

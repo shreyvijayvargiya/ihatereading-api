@@ -91,7 +91,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - According to list of allottee provided by SIIDCUL, the industrial estate is home to over 650 companies currently.
 
 ## Quick facts
-- **Population:** 18,90,422 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 18,90,422 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Haridwar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

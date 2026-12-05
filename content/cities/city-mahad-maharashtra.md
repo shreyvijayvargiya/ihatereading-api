@@ -73,7 +73,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Notable industries are - Mahad consists of two Industrial zones - Mahad-Birwadi and Mahad Additional Industrial zone.
 
 ## Quick facts
-- **Population:** 1,80,191 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,80,191 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Mahad,_Maharashtra)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

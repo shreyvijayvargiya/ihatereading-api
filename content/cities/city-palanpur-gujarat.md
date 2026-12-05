@@ -76,7 +76,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The diamond polishing and evaluation industry across India and abroad is dominated by Palanpuri Jain diaspora.
 
 ## Quick facts
-- **Population:** 1,41,592 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,41,592 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Palanpur,_Gujarat)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

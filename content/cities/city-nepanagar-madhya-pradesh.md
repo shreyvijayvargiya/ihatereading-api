@@ -65,7 +65,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The Nepa mill area is covered in 107 acres of land and township 1762 acres totaling 1869 acres of land.
 
 ## Quick facts
-- **Population:** 29,682 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 29,682 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Nepanagar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

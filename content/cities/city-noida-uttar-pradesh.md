@@ -86,7 +86,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Noida is classified as a special economic zone (SEZ).
 
 ## Quick facts
-- **Population:** 6,37,272 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 6,37,272 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Noida,_Uttar Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

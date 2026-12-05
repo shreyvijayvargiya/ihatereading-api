@@ -71,7 +71,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - In year 2017 Lakheri Movie Makers made a documentary LAKHERI DARSHAN which was a social attempt to avail the natural, religious, historical tourism spots and industries of town Lakheri.
 
 ## Quick facts
-- **Population:** 29,572 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 29,572 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Lakheri)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

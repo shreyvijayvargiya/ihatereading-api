@@ -67,7 +67,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - A large quantity of pollutants produced by Grasim ended up in the Chaliyar river which flows beside the factory.
 
 ## Quick facts
-- **Population:** 27,843 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 27,843 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Mavoor)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

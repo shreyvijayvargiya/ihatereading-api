@@ -82,7 +82,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - These are produced from the screw-pine (Pandanus odoratissimus) leaves are claimed to be copies of those formerly manufactured in Achin.
 
 ## Quick facts
-- **Population:** 1,10,073 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,10,073 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Parangipettai)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

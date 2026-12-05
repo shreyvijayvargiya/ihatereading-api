@@ -91,7 +91,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Retail is an important industry in Gurgaon, with the presence of 26 shopping malls.
 
 ## Quick facts
-- **Population:** 8,76,969 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 8,76,969 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Gurugram)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

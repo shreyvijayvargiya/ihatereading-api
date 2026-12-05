@@ -69,7 +69,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The two firms Birdhichand Bansidhar and Laxmi Mica Industries are the top mica exporters of India.
 
 ## Quick facts
-- **Population:** 73,350 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 73,350 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Gudur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -59,7 +59,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - One of the mill's customers when they were open was the India Security Press.
 
 ## Quick facts
-- **Population:** 46,702 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 46,702 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Punalur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -72,7 +72,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The major industrial centres are at: MIDC Lohara, Darwha, Digras, Pusad, Umerkhed, Wani, Umari, Kelapur, Ralegaon and Babhulgaon, Ner, and Wani-Maregaon with the main market places in: Yavatmal City, Arni, Wani, Darwha, Digras, Ghatanji, Mohada, Pusad, Umerkhed and Kelapur.
 
 ## Quick facts
-- **Population:** 1,16,551 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,16,551 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Yavatmal,_Maharashtra)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

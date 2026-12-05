@@ -86,7 +86,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - In the suburbs, there is a government-undertaken spinning mill with about 800 employees but even that it is struggling.
 
 ## Quick facts
-- **Population:** 1,99,758 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,99,758 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Raiganj)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

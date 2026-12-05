@@ -65,7 +65,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - However, Dhoraji is also developing into a hub for the plastics industry.
 
 ## Quick facts
-- **Population:** 80,807 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 80,807 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Dhoraji)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

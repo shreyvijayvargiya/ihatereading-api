@@ -90,7 +90,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It is also one of the seven industrial corridors declared by the State Government in Industrial Policy of 1999–2002.
 
 ## Quick facts
-- **Population:** 8,87,871 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 8,87,871 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Moradabad,_Uttar Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

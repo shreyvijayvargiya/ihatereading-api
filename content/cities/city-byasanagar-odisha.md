@@ -65,7 +65,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It is one of the fastest growing city in terms of industries.
 
 ## Quick facts
-- **Population:** 37,609 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 37,609 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Byasanagar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

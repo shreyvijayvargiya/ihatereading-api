@@ -113,7 +113,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - **[Industry and Business Ecosystem](/categories/industry):** Mostly small trade and food processing; large industry is limited.
 
 ## Quick facts
-- **Population:** 16,84,222 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 16,84,222 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Patna,_Bihar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

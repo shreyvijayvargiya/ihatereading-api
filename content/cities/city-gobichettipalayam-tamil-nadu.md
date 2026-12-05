@@ -78,7 +78,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - A large number of spinning mills have come up in to support to the weaving and knitwear to supplement Tirupur.
 
 ## Quick facts
-- **Population:** 59,523 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 59,523 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Gobichettipalayam)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

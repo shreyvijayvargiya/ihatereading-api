@@ -73,7 +73,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Other notable local industries are boat building and fishing.
 
 ## Quick facts
-- **Population:** 2,32,000 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,32,000 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Machilipatnam,_Andhra Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

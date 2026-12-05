@@ -95,7 +95,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The main industrial areas of Prayagraj are Naini and Phulpur, where several public and private sector companies have offices and factories.
 
 ## Quick facts
-- **Population:** 11,12,544 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 11,12,544 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Prayagraj,_Uttar Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

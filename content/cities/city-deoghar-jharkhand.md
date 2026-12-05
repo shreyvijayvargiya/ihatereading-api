@@ -64,7 +64,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Software Technology Parks of India (STPI) is a company / organization that promotes IT and technology industries.
 
 ## Quick facts
-- **Population:** 2,03,123 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,03,123 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Deoghar,_Jharkhand)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

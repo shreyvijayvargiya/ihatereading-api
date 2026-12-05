@@ -73,7 +73,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Chaibasa's proximity to Jamshedpur and Kolkata contributes to its small scale industrial scape.
 
 ## Quick facts
-- **Population:** 69,565 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 69,565 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Chaibasa)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

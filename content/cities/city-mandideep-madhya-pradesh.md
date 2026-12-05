@@ -67,7 +67,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The major industries here are Hindustan Electro Graphite (HEG), Procter & Gamble, Eicher tractors Ltd, Lupin laboratories, and many more national and international level company have their manufacturing units at Mandideep.
 
 ## Quick facts
-- **Population:** 39,859 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 39,859 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Mandideep)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

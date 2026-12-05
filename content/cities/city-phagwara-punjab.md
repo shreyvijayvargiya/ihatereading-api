@@ -62,7 +62,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Phagwara is known for its production of sugar, glucose, starch, fine fabric textiles, and auto parts.
 
 ## Quick facts
-- **Population:** 1,17,954 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,17,954 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Phagwara,_Punjab)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -8,8 +8,10 @@ coordinates:
   lat: 12.954
   lng: 77.63094
 categories:
+  - economy
   - population
 references:
+  - oxford-economics-cities
   - kaggle-india-locations
   - claude-authored
 lastUpdated: '2026-12-05'
@@ -114,11 +116,11 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - **[Industry and Business Ecosystem](/categories/industry):** Software, aerospace, electronics and biotechnology.
 
 ## Quick facts
-- **Population:** 84,43,675 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **City GDP (modelled):** 70.8 USD billion (2018, city scope, confidence C, unverified; [source page](https://www.oxfordeconomics.com/)) [^oxford-economics-cities]
+- **Population:** 84,43,675 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bengaluru,_Karnataka)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)
-- [Economy and Wealth](/categories/economy)
 - [Healthcare](/categories/healthcare)
 - [Education and Research](/categories/education)
 - [Transport and Connectivity](/categories/transport)
@@ -129,6 +131,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - [Government and Public Administration](/categories/government)
 - [Industry and Business Ecosystem](/categories/industry)
 
+[^oxford-economics-cities]: Oxford Economics, *Global Cities 2018: city GDP estimates (modelled)*. <https://www.oxfordeconomics.com/>
 [^kaggle-india-locations]: Supplied locations dataset (coordinates, Wikipedia text), *India cities/places locations dataset (supplied CSV)*. <https://www.kaggle.com/datasets/shreyvijayvargiya/india-citiesstatesplaces-locations-dataset>
 [^kaggle-india-locations]: Wikipedia contributors via the supplied locations dataset, CC BY-SA 4.0.
 [^claude-authored]: Claude (AI assistant), unsourced general-knowledge notes. See [sources](/sources).

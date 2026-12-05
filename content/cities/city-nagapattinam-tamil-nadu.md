@@ -90,7 +90,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The industry suffered a setback after the tsunami that struck the coast on 26 December 2004.
 
 ## Quick facts
-- **Population:** 1,02,905 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,02,905 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Nagapattinam,_Tamil Nadu)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

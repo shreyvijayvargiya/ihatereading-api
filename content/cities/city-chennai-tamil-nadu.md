@@ -112,7 +112,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - **[Industry and Business Ecosystem](/categories/industry):** Automobiles, auto components, electronics and software.
 
 ## Quick facts
-- **Population:** 46,46,732 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 46,46,732 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Chennai,_Tamil Nadu)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

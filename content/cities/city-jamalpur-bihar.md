@@ -60,7 +60,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Its rolling mill and nut and bolt shop ceased operation in 1984.
 
 ## Quick facts
-- **Population:** 3,99,697 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,99,697 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Jamalpur,_Bihar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

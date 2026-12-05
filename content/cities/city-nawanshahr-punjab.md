@@ -73,7 +73,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Lala Paramanand was given a mould of large brick design by Queen Elizabeth in the presence of Maharaja Patiala in his courtroom, as a token of gratitude, to settle brick factories (Batha) in the city.
 
 ## Quick facts
-- **Population:** 5,87,468 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 5,87,468 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Nawanshahr)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

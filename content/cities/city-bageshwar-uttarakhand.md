@@ -88,7 +88,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Copper Utensils and Carpets were listed as the two most important industrial commodities produced in Bageshwar in the 2011 Census of India.
 
 ## Quick facts
-- **Population:** 9,079 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 9,079 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bageshwar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

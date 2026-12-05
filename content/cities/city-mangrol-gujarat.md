@@ -56,7 +56,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Mangrol is an important harbour as far as the fish industry is considered.
 
 ## Quick facts
-- **Population:** 55,094 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 55,094 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Mangrol,_Gujarat)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

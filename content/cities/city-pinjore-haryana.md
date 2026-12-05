@@ -67,7 +67,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Pinjore is known for Pinjore Gardens, Asia's best 17th Century Mughal garden, and the Hindustan Machine Tools (HMT) factory.
 
 ## Quick facts
-- **Population:** 35,912 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 35,912 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pinjore)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

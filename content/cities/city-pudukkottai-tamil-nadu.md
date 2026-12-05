@@ -82,7 +82,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The allotment of land commenced in 1982 to accommodate Engineering and General Industries.
 
 ## Quick facts
-- **Population:** 1,17,745 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,17,745 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pudukkottai,_Tamil Nadu)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

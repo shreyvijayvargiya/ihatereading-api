@@ -58,7 +58,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The town has been a hub for manufacturing and marketing modified open jeeps since early 2000s.
 
 ## Quick facts
-- **Population:** 62,207 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 62,207 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Dabwali)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -48,7 +48,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Parts of Pithampur Industrial area hosts several Large Scale Industries like Pinnacle Industries Limited.
 
 ## Quick facts
-- **Population:** 1,26,099 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,26,099 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pithampur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

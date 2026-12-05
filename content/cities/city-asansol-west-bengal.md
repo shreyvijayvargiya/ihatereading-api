@@ -74,7 +74,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It is India's first locomotive works and Asia's largest Locomotive manufacturer.
 
 ## Quick facts
-- **Population:** 5,63,917 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 5,63,917 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Asansol)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

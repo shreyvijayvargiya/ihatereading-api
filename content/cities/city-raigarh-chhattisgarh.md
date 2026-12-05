@@ -69,7 +69,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It is rapidly emerging as industrial city on the map of Chhattisgarh and India.
 
 ## Quick facts
-- **Population:** 14,93,984 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 14,93,984 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Raigarh,_Chhattisgarh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

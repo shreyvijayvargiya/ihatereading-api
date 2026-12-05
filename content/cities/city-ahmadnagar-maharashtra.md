@@ -72,7 +72,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Ahmednagar is home to 19 sugar factories and is also the birthplace of the cooperative movement.
 
 ## Quick facts
-- **Population:** 3,50,859 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,50,859 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Ahmadnagar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

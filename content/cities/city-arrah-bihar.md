@@ -86,7 +86,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Industrial sand from the region is also used to make glass, as foundry sand, and as an abrasive.
 
 ## Quick facts
-- **Population:** 2,61,099 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,61,099 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Arrah,_Bihar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

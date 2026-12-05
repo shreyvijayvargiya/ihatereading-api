@@ -60,7 +60,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Coal production has been very important to the economic history of Bellampalli and it is thus known as an industrial town.
 
 ## Quick facts
-- **Population:** 66,660 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 66,660 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bellampalle)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

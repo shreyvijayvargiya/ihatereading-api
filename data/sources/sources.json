@@ -56,5 +56,41 @@
   "firstScrapedAt": "2026-12-05T16:21:01.989Z",
   "lastScrapedAt": "2026-12-05T16:21:01.989Z",
   "runs": 1
+ },
+ {
+  "id": "statisticstimes",
+  "publisher": "StatisticsTimes.com",
+  "title": "Economy of Indian states: GSDP at current prices (state pages)",
+  "url": "https://statisticstimes.com/economy/india/indian-states-gdp.php",
+  "kind": "secondary",
+  "scraper": "scraper/jobs/gdp-batch1.mjs",
+  "notes": "Repackages MoSPI and state statistics data. 18 states covered in batch 1; others pending. Unverified against the primary MoSPI release.",
+  "firstScrapedAt": "2026-12-05T16:30:24.150Z",
+  "lastScrapedAt": "2026-12-05T16:30:55.334Z",
+  "runs": 2
+ },
+ {
+  "id": "oxford-economics-cities",
+  "publisher": "Oxford Economics",
+  "title": "Global Cities 2018: city GDP estimates (modelled)",
+  "url": "https://www.oxfordeconomics.com/",
+  "kind": "research",
+  "scraper": "scraper/jobs/gdp-batch1.mjs",
+  "notes": "Modelled, not official. Only Bengaluru and Hyderabad captured so far.",
+  "firstScrapedAt": "2026-12-05T16:30:24.150Z",
+  "lastScrapedAt": "2026-12-05T16:30:55.335Z",
+  "runs": 2
+ },
+ {
+  "id": "rbi-handbook-states",
+  "publisher": "Reserve Bank of India",
+  "title": "Handbook of Statistics on Indian States (NSDP tables)",
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23179",
+  "kind": "official-institution",
+  "scraper": "scraper/jobs/gdp-batch1.mjs",
+  "notes": "Identified as the primary cross-check for state figures (reports NSDP, not GSDP). No values ingested from it yet.",
+  "firstScrapedAt": "2026-12-05T16:30:24.151Z",
+  "lastScrapedAt": "2026-12-05T16:30:55.335Z",
+  "runs": 2
  }
 ]

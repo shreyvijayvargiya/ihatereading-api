@@ -87,7 +87,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The Modern Rail Coach Factory at Raebareli, is the third rail coach manufacturing unit in India which was established in November 2012.
 
 ## Quick facts
-- **Population:** 1,91,316 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,91,316 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Raebareli)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

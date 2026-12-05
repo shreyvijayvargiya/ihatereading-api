@@ -110,7 +110,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - **[Industry and Business Ecosystem](/categories/industry):** Pharmaceuticals in the SIDCUL estate and tourism services.
 
 ## Quick facts
-- **Population:** 5,78,420 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 5,78,420 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Dehradun,_Uttarakhand)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

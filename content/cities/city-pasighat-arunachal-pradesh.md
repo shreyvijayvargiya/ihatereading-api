@@ -72,7 +72,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Taktor of Ekoph is the fourth day and on this day arms and ammunition are manufactured.
 
 ## Quick facts
-- **Population:** 24,656 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 24,656 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pasighat)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

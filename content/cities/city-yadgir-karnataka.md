@@ -73,7 +73,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The Karnataka government has approved proposals by 67 pharmacy companies to set up their units in the Kadechar-Badiyal drug park in the same industrial area.
 
 ## Quick facts
-- **Population:** 11,72,985 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 11,72,985 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Yadgir)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

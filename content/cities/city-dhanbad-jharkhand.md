@@ -84,7 +84,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Dhanbad has one of the oldest and largest markets in the region and is also a centre of large scale industries.
 
 ## Quick facts
-- **Population:** 11,62,472 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 11,62,472 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Dhanbad,_Jharkhand)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

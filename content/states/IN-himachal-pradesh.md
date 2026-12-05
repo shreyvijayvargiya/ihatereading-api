@@ -13,7 +13,7 @@ generated: true
 **Himachal Pradesh** is a state or union territory of [India](/india).
 
 ## Quick facts
-- **Population:** 68,64,602 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
+- **Population:** 68,64,602 persons (2011, state scope, confidence A, unverified; [source page](https://censusindia.gov.in/census.website/data/census-tables)) [^census-2011-pca]
 
 ## Cities in this dataset (7)
 - [Mandi](/cities/city-mandi-himachal-pradesh)

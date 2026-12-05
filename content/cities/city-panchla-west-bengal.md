@@ -46,7 +46,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Zari workers now switched to roadside factories of 12-hours-a-day labour job or migrated to other states for construction or jwellery work.
 
 ## Quick facts
-- **Population:** 26,432 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 26,432 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Panchla)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

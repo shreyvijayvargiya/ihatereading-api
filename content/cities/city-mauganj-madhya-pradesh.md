@@ -64,7 +64,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - There are also plans for the construction and development of an industrial park at Mauganj.
 
 ## Quick facts
-- **Population:** 26,420 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 26,420 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Mauganj)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

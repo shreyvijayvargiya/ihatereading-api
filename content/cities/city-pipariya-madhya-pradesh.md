@@ -53,7 +53,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Industries:  A food park has been established by the MP government in Pipariya where several food processing units are operated, along with several pulse mills and rice mills are located in this area.
 
 ## Quick facts
-- **Population:** 48,826 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 48,826 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pipariya,_Madhya Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

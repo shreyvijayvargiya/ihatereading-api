@@ -87,7 +87,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The planned industrial growth of the city and the state was first envisaged at the Mysore economic conference in 1911.
 
 ## Quick facts
-- **Population:** 9,20,550 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 9,20,550 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Mysuru)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

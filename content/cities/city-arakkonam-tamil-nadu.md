@@ -64,7 +64,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Other industries include MRF Tyres, Ramco Industries and UltraTech Cement.
 
 ## Quick facts
-- **Population:** 78,395 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 78,395 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Arakkonam)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

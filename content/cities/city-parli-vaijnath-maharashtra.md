@@ -60,7 +60,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Other major industries include Vaijnath Sugar Factory,The India Cements Ltd and Ghawalkar Engine,Transmission and Motor Repair and Overhaul Facility.
 
 ## Quick facts
-- **Population:** 90,975 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 90,975 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Parli_Vaijnath)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

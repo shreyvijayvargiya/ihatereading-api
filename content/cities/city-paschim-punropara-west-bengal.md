@@ -60,7 +60,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - According to a 2016 report, there are around 1,000,000 (1 million/ ten lakh) workers engaged in the beedi industry in Jangipur subdivision.
 
 ## Quick facts
-- **Population:** 40,683 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 40,683 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Paschim_Punropara)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

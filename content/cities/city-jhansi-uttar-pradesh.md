@@ -81,7 +81,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - In 2023, the Uttar Pradesh government announced plans to develop Jhansi as part of the Bundelkhand Industrial Development Authority.
 
 ## Quick facts
-- **Population:** 5,05,693 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 5,05,693 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Jhansi,_Uttar Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

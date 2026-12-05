@@ -61,7 +61,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Most of the handloom cloths manufactured in Pilkhuwa is supplied to Meerut apart from centres in other parts of India and abroad.
 
 ## Quick facts
-- **Population:** 83,736 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 83,736 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pilkhuwa)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -13,7 +13,7 @@ generated: true
 **Manipur** is a state or union territory of [India](/india).
 
 ## Quick facts
-- **Population:** 28,55,794 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
+- **Population:** 28,55,794 persons (2011, state scope, confidence A, unverified; [source page](https://censusindia.gov.in/census.website/data/census-tables)) [^census-2011-pca]
 
 ## Cities in this dataset (4)
 - [Imphal](/cities/city-imphal-manipur)

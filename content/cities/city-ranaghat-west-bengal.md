@@ -85,7 +85,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Aishtala (situated on the west bank of river Churni) is a place for textile weaving.
 
 ## Quick facts
-- **Population:** 68,754 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 68,754 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Ranaghat)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

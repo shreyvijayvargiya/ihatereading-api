@@ -57,7 +57,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 
 
 ## Quick facts
-- **Population:** 36,732 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 36,732 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Zira,_Punjab)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

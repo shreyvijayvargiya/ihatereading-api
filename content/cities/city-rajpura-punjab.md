@@ -72,7 +72,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Rajpura has been known for its quality furniture and several well-known brands have their manufacturing plants located here.
 
 ## Quick facts
-- **Population:** 3,91,011 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,91,011 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Rajpura)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

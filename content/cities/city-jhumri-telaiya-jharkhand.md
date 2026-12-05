@@ -81,7 +81,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The region is a Ranchi Industrial Area Development Authority (RIADA) industrial area, which has hand pump and mica powder manufacturing units.
 
 ## Quick facts
-- **Population:** 87,867 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 87,867 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Jhumri_Telaiya)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

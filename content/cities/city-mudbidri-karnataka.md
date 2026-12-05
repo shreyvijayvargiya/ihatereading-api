@@ -72,7 +72,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Kadale Kere is the industrial area where many small-scale industries are situated.
 
 ## Quick facts
-- **Population:** 25,710 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 25,710 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Mudbidri)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

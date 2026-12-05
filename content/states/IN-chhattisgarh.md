@@ -13,7 +13,7 @@ generated: true
 **Chhattisgarh** is a state or union territory of [India](/india).
 
 ## Quick facts
-- **Population:** 2,55,45,198 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
+- **Population:** 2,55,45,198 persons (2011, state scope, confidence A, unverified; [source page](https://censusindia.gov.in/census.website/data/census-tables)) [^census-2011-pca]
 
 ## Cities in this dataset (19)
 - [Rajnandgaon](/cities/city-rajnandgaon-chhattisgarh)

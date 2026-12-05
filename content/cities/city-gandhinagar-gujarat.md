@@ -60,7 +60,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - There was a determination to make Gandhinagar a purely Indian enterprise, partly because the state of Gujarat was the birthplace of Mahatma Gandhi.
 
 ## Quick facts
-- **Population:** 2,08,299 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,08,299 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Gandhinagar,_Gujarat)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

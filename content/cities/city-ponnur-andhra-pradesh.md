@@ -72,7 +72,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - There are several other economic industries and occupations in the town, such as brickworks, furniture making, handloom weaving, spinning khadi yarn, rice mills, timber, etc.
 
 ## Quick facts
-- **Population:** 59,913 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 59,913 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Ponnur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

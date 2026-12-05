@@ -65,7 +65,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - As a result, the cashew industry contributes significantly to the economic growth and livelihoods of the people in the region.
 
 ## Quick facts
-- **Population:** 57,507 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 57,507 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Palasa)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

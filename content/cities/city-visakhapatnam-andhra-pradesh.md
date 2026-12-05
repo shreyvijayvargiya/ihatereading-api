@@ -91,7 +91,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - In 2016–17, the IT industry in Visakhapatnam witnessed an increase in its turnover which recorded as ₹54 billion (US$640 million) with more than 350 firms, in contrast to 2013–14 figures of ₹1,450 crore (equivalent to ₹25 billion or US$290 million in 2023).
 
 ## Quick facts
-- **Population:** 17,28,128 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 17,28,128 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Visakhapatnam,_Andhra Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

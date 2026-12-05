@@ -73,7 +73,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - In 1965, one of the largest steel manufacturing units in the country, Bokaro Steel Plant, operated by Steel Authority of India Limited, was set-up at Bokaro Steel City.
 
 ## Quick facts
-- **Population:** 89,178 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 89,178 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Phusro)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

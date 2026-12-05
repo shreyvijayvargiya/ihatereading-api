@@ -7,8 +7,10 @@ district: null
 coordinates:
   lat: 17.41235
   lng: 78.40805
-categories: []
+categories:
+  - economy
 references:
+  - oxford-economics-cities
   - claude-authored
   - kaggle-india-locations
 lastUpdated: '2026-12-05'
@@ -111,11 +113,10 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - **[Industry and Business Ecosystem](/categories/industry):** Pharmaceuticals and software in Hitec City and Genome Valley.
 
 ## Quick facts
-_No city-level statistics collected yet. City figures are never inferred from state totals._
+- **City GDP (modelled):** 50.6 USD billion (2018, city scope, confidence C, unverified; [source page](https://www.oxfordeconomics.com/)) [^oxford-economics-cities]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)
-- [Economy and Wealth](/categories/economy)
 - [Population and Society](/categories/population)
 - [Healthcare](/categories/healthcare)
 - [Education and Research](/categories/education)
@@ -127,6 +128,6 @@ _No city-level statistics collected yet. City figures are never inferred from st
 - [Government and Public Administration](/categories/government)
 - [Industry and Business Ecosystem](/categories/industry)
 
-
+[^oxford-economics-cities]: Oxford Economics, *Global Cities 2018: city GDP estimates (modelled)*. <https://www.oxfordeconomics.com/>
 [^kaggle-india-locations]: Wikipedia contributors via the supplied locations dataset, CC BY-SA 4.0.
 [^claude-authored]: Claude (AI assistant), unsourced general-knowledge notes. See [sources](/sources).

@@ -90,7 +90,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - **[Industry and Business Ecosystem](/categories/industry):** Tourism and services dominate; mining has been significant in the state.
 
 ## Quick facts
-- **Population:** 1,14,405 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,14,405 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Panaji,_Goa)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

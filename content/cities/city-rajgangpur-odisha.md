@@ -54,7 +54,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It is home to OCL Industrial Township where cement plants and other factories owned by Dalmia Bharat, Ltd.
 
 ## Quick facts
-- **Population:** 51,362 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 51,362 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Rajgangpur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

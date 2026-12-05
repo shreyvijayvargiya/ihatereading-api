@@ -54,7 +54,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Nabha is famous as a manufacturing hub of combine harvesters.
 
 ## Quick facts
-- **Population:** 67,972 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 67,972 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Nabha,_Punjab)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

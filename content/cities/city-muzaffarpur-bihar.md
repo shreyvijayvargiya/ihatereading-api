@@ -68,7 +68,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Muzaffarpur based Prabhat Zarda Factory is one of the leading tobacco manufacturers of India.
 
 ## Quick facts
-- **Population:** 3,93,724 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,93,724 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Muzaffarpur,_Bihar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -80,7 +80,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Bafta cloth was among the leading textile products exported to Europe and other parts of the world.
 
 ## Quick facts
-- **Population:** 1,48,391 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,48,391 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bharuch,_Gujarat)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

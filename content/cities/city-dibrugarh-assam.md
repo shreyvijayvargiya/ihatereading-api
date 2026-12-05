@@ -71,7 +71,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Rail, road and air connectivity coupled with the presence of large number of tourist spots in and around Dibrugarh city has seen impressive growth of tourism industry in this part of India in recent part.
 
 ## Quick facts
-- **Population:** 1,54,296 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,54,296 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Dibrugarh,_Assam)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

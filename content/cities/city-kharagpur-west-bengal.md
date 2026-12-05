@@ -85,7 +85,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Important establishments like Tata Metaliks, Tata Bearings, Shyam Metallics, Siemens, Godrej, Tata Hitachi, Humboldt Wedag, Ramco Cements, Grasim Industries, Indian Oil, Keventer Agro and Mahindra & Mahindra have set up their plants in and around Kharagpur.
 
 ## Quick facts
-- **Population:** 2,93,719 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,93,719 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Kharagpur,_West Bengal)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -68,7 +68,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Another major community belongs to Bania (caste), Punjabi who live in clusters in the areas of Subhash Chowk, Kath Mandi, Pahwa Chowk and Ladhan Paana, are also found in great numbers.
 
 ## Quick facts
-- **Population:** 44,892 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 44,892 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Charkhi_Dadri,_Haryana)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

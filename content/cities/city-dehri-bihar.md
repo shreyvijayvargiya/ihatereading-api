@@ -52,7 +52,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Important industries in Dehri include sawmilling and ghee processing.
 
 ## Quick facts
-- **Population:** 1,37,231 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,37,231 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Dehri)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

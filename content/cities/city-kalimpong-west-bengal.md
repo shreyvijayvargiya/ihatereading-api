@@ -91,7 +91,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Kalimpong is well known for its flower export industry—especially for its wide array of indigenous orchids and gladioli.
 
 ## Quick facts
-- **Population:** 42,988 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 42,988 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Kalimpong)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

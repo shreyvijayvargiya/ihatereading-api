@@ -57,7 +57,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Bhatapara is known for its mill, the Simaria Ghat Mela, and the religious festivals held during the week-long Ram Naam Saptah.
 
 ## Quick facts
-- **Population:** 57,537 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 57,537 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bhatapara)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

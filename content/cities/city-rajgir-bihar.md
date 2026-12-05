@@ -77,7 +77,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Another prominent spring is the Sūryakuṇḍa, which is part of a cluster of springs on the north side of the hills.
 
 ## Quick facts
-- **Population:** 41,587 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 41,587 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Rajgir,_Bihar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

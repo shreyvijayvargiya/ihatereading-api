@@ -61,7 +61,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Bharat Aluminium Company has plant which is one of the Asia's largest aluminium production industries.
 
 ## Quick facts
-- **Population:** 3,65,253 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,65,253 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Korba,_Chhattisgarh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -69,7 +69,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The facility underwent modernisation and expansion and is amongst the leading manufacturers of iron and steel in Asia.
 
 ## Quick facts
-- **Population:** 10,64,222 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 10,64,222 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bhilai)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -87,7 +87,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - In 2023, Kone, a leading elevator manufacturer, opened an office in Warangal.
 
 ## Quick facts
-- **Population:** 6,27,449 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 6,27,449 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Warangal,_Telangana)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

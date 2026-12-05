@@ -54,7 +54,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It is an industrial area in YSR Kadapa district, Andhra Pradesh.
 
 ## Quick facts
-- **Population:** 32,574 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 32,574 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Yerraguntla)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

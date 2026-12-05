@@ -86,7 +86,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The horn-works of Paralakhemundi were one of the important products of cottage industry.
 
 ## Quick facts
-- **Population:** 48,990 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 48,990 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Paralakhemundi)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

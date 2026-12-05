@@ -54,7 +54,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It emerged as an industrial area in State of Bihar after independence.
 
 ## Quick facts
-- **Population:** 84,129 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 84,129 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Mokama)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

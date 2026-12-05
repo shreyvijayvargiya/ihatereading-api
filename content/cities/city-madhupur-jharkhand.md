@@ -67,7 +67,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The company is a leading manufacturer and marketer of life style product in the tableware segment.
 
 ## Quick facts
-- **Population:** 55,238 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 55,238 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Madhupur,_Jharkhand)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -83,7 +83,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Among private enterprises, Bharti Airtel, Reliance Jio, Vodafone Idea and Tata Teleservices are the leading telephone and cell phone service providers in the city.
 
 ## Quick facts
-- **Population:** 1,47,688 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,47,688 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Hajipur,_Bihar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -66,7 +66,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Pollachi is also a popular movie shooting location for the Tamil film industry owing to its scenic landscape.
 
 ## Quick facts
-- **Population:** 90,180 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 90,180 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pollachi,_Tamil Nadu)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

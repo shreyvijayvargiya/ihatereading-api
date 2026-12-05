@@ -85,7 +85,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Minister for IT and Industries KT Rama Rao inaugurated IT Hub in Khammam city.
 
 ## Quick facts
-- **Population:** 3,13,504 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,13,504 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Khammam)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

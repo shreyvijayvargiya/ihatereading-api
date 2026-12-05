@@ -69,7 +69,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - In ancient times, Pauni was famous for the hand-loom textile industry.
 
 ## Quick facts
-- **Population:** 26,250 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 26,250 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pauni)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

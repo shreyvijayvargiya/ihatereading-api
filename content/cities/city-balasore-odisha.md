@@ -86,7 +86,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - In an effort to bring industry, trade and commerce to a common meaningful platform, the Confederation of Indian Industry, with local chambers like North Orissa Chamber of Commerce and Industry, serve as an interface to fight for the rights and issues concerning the industrial scenario so as to contribute to the development of the state as a whole.
 
 ## Quick facts
-- **Population:** 1,44,373 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,44,373 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Balasore)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

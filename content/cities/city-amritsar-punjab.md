@@ -77,7 +77,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Amritsar's trade and industry faced a blow during militancy period in 1980s, but there are still many textile mills, knitting units and embroidery factories functional in the city.
 
 ## Quick facts
-- **Population:** 11,32,383 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 11,32,383 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Amritsar,_Punjab)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -77,7 +77,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Adityapur is one of the largest industrial centers in India, and a special economic zone is in the works through the Adityapur Industrial Development Authority.
 
 ## Quick facts
-- **Population:** 1,74,355 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,74,355 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Adityapur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

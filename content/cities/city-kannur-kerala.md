@@ -81,7 +81,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The island of Dharmadom near Kannur, along with Thalassery, was ceded to the East India Company as early as 1734, which were claimed by all of the Kolattu Rajas, Kottayam Rajas, Mannanar and Arakkal Bibi in the late medieval period, where the British initiated a factory and English settlement following the cession.
 
 ## Quick facts
-- **Population:** 2,32,486 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,32,486 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Kannur,_Kerala)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

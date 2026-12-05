@@ -93,7 +93,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Fertilisers and Chemicals Travancore Limited (FACT), one of the oldest fertilizers and chemical industry in Kerala is located in Kochi.
 
 ## Quick facts
-- **Population:** 6,77,381 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 6,77,381 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Kochi,_Kerala)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

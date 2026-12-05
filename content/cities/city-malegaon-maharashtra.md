@@ -77,7 +77,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Several plastic manufacturing companies are operational around city.
 
 ## Quick facts
-- **Population:** 4,81,228 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 4,81,228 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Malegaon)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

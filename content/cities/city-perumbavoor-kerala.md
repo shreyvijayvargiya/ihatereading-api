@@ -60,7 +60,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Rest of the economy is shared by government and private sectors and small industries.
 
 ## Quick facts
-- **Population:** 28,110 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 28,110 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Perumbavoor,_Kerala)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

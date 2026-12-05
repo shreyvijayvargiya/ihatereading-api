@@ -86,7 +86,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Most of the population is employed in the state and central government, and other government owned enterprises.
 
 ## Quick facts
-- **Population:** 4,00,004 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 4,00,004 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Agartala,_Tripura)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

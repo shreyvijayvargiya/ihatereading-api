@@ -88,7 +88,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Bell-metal and brass utensils are manufactured in large quantities at Khagra, Berhampore, Kandi, Baranagar and Jangipur.
 
 ## Quick facts
-- **Population:** 71,03,807 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 71,03,807 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Murshidabad,_West Bengal)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

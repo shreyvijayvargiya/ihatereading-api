@@ -78,7 +78,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - To boost the Small and medium-sized enterprises the Banjara elites of the Pusad city established a microfinance cooperative banking society in 2006 with 1100 members.
 
 ## Quick facts
-- **Population:** 73,046 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 73,046 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pusad,_Maharashtra)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

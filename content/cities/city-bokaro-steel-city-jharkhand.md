@@ -88,7 +88,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Dhanbad-Bokaro-Ranchi-Jamshedpur Mega Industrial Corridor Expressway was completed till Bokaro in 2018 and Bokaro-Dhanbad expansion to 6 lanes was completed in 2022.
 
 ## Quick facts
-- **Population:** 5,63,417 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 5,63,417 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bokaro_Steel_City,_Jharkhand)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

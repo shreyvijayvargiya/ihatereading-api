@@ -77,7 +77,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It has always been an important city for trade with many large and small scale industries along with the world's largest ship breaking yard, Alang which is located 50 kilometres away.
 
 ## Quick facts
-- **Population:** 5,93,768 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 5,93,768 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bhavnagar,_Gujarat)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

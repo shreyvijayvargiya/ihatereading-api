@@ -62,7 +62,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Corning is establishing a manufacturing location in the town.
 
 ## Quick facts
-- **Population:** 2,22,573 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,22,573 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Mahbubnagar,_Telangana)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

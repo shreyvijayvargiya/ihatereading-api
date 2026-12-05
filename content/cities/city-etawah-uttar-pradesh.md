@@ -70,7 +70,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 
 
 ## Quick facts
-- **Population:** 2,56,790 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,56,790 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Etawah,_Uttar Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

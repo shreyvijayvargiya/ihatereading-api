@@ -55,7 +55,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 
 
 ## Quick facts
-- **Population:** 28,219 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 28,219 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Muddebihal)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

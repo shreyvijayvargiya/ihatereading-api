@@ -82,7 +82,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Ludhiana is Asia's largest hub for bicycle manufacturing and produces more than 50% of India's bicycle production each year.
 
 ## Quick facts
-- **Population:** 16,18,879 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 16,18,879 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Ludhiana,_Punjab)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

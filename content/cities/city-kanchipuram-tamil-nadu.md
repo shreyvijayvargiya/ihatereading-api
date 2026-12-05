@@ -92,7 +92,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - There is an estimated 40,000 to 50,000 child workers in Kanchipuram compared to 85,000 in the same industry in Varanasi.
 
 ## Quick facts
-- **Population:** 1,64,384 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,64,384 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Kanchipuram)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

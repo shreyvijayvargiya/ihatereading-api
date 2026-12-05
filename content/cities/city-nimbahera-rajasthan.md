@@ -54,7 +54,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Nimbahera is known for Nimbahera stone, a kind of limestone used as a building material and raw material in cement manufacturing, thus making it a suitable destination for cement industries and a good source of employment.
 
 ## Quick facts
-- **Population:** 78,123 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 78,123 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Nimbahera)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

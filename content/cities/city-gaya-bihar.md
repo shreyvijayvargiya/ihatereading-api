@@ -79,7 +79,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Gaya has a large number of household industries, producing incense sticks (atagarbatti), local sweets tilkut (made with sesame seed) and lai (made with poppy seed), stone-work, hand weaving, power-loom weaving, textiles and garments, small-scale manufactured goods, and plastic products.
 
 ## Quick facts
-- **Population:** 4,70,839 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 4,70,839 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Gaya,_Bihar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

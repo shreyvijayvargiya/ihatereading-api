@@ -88,7 +88,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Textiles made of colored dye were also made in palakollu.
 
 ## Quick facts
-- **Population:** 81,199 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 81,199 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Palakollu)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

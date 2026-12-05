@@ -93,7 +93,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - EC-7: Raipur- Bilaspur - Ranchi - Dhanbad Economic Corridors of India or Industrial Corridors of India is identified under Bharatmala road network and passes through Bilaspur - Baloda - Urga.
 
 ## Quick facts
-- **Population:** 3,31,030 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,31,030 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bilaspur,_Chhattisgarh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

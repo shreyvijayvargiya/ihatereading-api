@@ -133,5 +133,18 @@
   "levels": [
    "city"
   ]
+ },
+ {
+  "id": "gdp-city-usd",
+  "label": "City GDP (modelled)",
+  "category": "economy",
+  "unit": "USD billion",
+  "scope": "city",
+  "format": "compact",
+  "description": "Modelled city-economy size from third-party research (Oxford Economics). Never official; shown only where a source exists.",
+  "higherIsBetter": true,
+  "levels": [
+   "city"
+  ]
  }
 ]

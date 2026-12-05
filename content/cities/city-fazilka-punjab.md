@@ -72,7 +72,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Within India, it is 100 km (62 mi) west of Bathinda, 210 km southwest of holy city Amritsar, 210 km southwest of industrial city Ludhiana, 210 km southwest of state capital Chandigarh, 240 km northwest of NCR CM city Hisar, 400 km northwest of national capital Delhi.
 
 ## Quick facts
-- **Population:** 76,492 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 76,492 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Fazilka)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

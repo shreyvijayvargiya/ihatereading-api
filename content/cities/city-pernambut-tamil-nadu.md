@@ -57,7 +57,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The town houses leather tanning and manufacturing facilities and is a leading cluster for export of finished leather and leather-related products.
 
 ## Quick facts
-- **Population:** 51,271 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 51,271 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pernambut)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

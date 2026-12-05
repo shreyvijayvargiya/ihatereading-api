@@ -71,7 +71,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Pakur is also the place where the first indigenous Jaw Crusher was manufactured by Bhagwati Prasad Agarwalla.
 
 ## Quick facts
-- **Population:** 45,840 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 45,840 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pakur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

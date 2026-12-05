@@ -62,7 +62,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Bageshvari Sugar Factory, Warfal in Partur.
 
 ## Quick facts
-- **Population:** 35,883 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 35,883 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Partur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

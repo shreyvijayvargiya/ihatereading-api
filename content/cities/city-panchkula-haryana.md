@@ -76,7 +76,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Panchkula IT Park (also known as Haryana State Industrial and Infrastructural Development Corporation Technology Park) is the state-of-the-art infrastructure to facilitate information technology in the city.
 
 ## Quick facts
-- **Population:** 2,11,355 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,11,355 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Panchkula,_Haryana)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -94,7 +94,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The term likely emerged from anecdotal accounts and local folklore regarding Kunnamkulam’s once-flourishing printing industry, which was reputed to produce imitations of popular publications and goods.
 
 ## Quick facts
-- **Population:** 54,071 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 54,071 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Kunnamkulam)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

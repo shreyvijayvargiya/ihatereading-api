@@ -82,7 +82,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - There is an Industrial Area adjacent to the city, which is full of small, medium and large Factories, these units provide employment to the locals and also to people from different parts of the country.
 
 ## Quick facts
-- **Population:** 1,43,529 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,43,529 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Giridih,_Jharkhand)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

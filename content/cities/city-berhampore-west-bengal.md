@@ -79,7 +79,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Khagra, a neighbourhood in Bahrampur is renowned for its manufacture of bell-metal and brass utensils, as well as ivory, and wood carving.
 
 ## Quick facts
-- **Population:** 3,05,609 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,05,609 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Berhampore)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

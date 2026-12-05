@@ -92,7 +92,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Post independence, Coimbatore has seen rapid growth due to industrialisation and in 1981 it was constituted as a municipal corporation.
 
 ## Quick facts
-- **Population:** 10,50,721 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 10,50,721 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Coimbatore,_Tamil Nadu)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

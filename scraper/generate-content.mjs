@@ -19,7 +19,7 @@ function emit(rel, fm, body) {
   written++;
 }
 const obsFor = (id) => st.observations.filter((o) => o.entityId === id && o.value != null);
-const facts = (id) => obsFor(id).map((o) => { const ind = st.indicators.find((i) => i.id === o.indicatorId); return `- **${ind?.label ?? o.indicatorId}:** ${fmt(o.value)} ${o.unit} (${o.referenceYear}, ${o.scope} scope, confidence ${o.confidence}${o.verification !== 'verified' ? ', ' + o.verification : ''}) [^${o.sourceId}]`; }).join('\n');
+const facts = (id) => obsFor(id).map((o) => { const ind = st.indicators.find((i) => i.id === o.indicatorId); return `- **${ind?.label ?? o.indicatorId}:** ${fmt(o.value)} ${o.unit} (${o.referenceYear}, ${o.scope} scope, confidence ${o.confidence}${o.verification !== 'verified' ? ', ' + o.verification : ''}; [source page](${o.sourceUrl})) [^${o.sourceId}]`; }).join('\n');
 const gaps = (id) => { const have = new Set(obsFor(id).map((o) => st.indicators.find((i) => i.id === o.indicatorId)?.category)); return CATEGORIES.filter((c) => !have.has(c.id)).map((c) => `- [${c.name}](/categories/${c.id})`).join('\n'); };
 const refs = (id) => [...new Set(obsFor(id).map((o) => o.sourceId))];
 const notes = (id) => refs(id).map((r) => { const s = st.sources.find((x) => x.id === r); return s ? `[^${r}]: ${s.publisher}, *${s.title}*. <${s.url}>` : ''; }).join('\n');

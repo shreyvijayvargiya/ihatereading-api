@@ -63,7 +63,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Steels and Vizag Profiles The Growth Centre has a potential to employ 10,000 people directly and a few thousands indirectly through the ancillary industries.
 
 ## Quick facts
-- **Population:** 56,819 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 56,819 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bobbili)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

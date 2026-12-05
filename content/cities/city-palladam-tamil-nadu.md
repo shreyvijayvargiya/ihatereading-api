@@ -77,7 +77,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - They provide the essential raw materials for the Textile industry in and around Palladam as well as Exports to various other countries.
 
 ## Quick facts
-- **Population:** 42,225 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 42,225 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Palladam)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -92,7 +92,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Polythene, plastic waste, leather cuttings from shoe factories, construction material, are all thrown into the river.
 
 ## Quick facts
-- **Population:** 15,85,704 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 15,85,704 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Agra,_Uttar Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

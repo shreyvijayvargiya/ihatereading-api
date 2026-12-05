@@ -90,7 +90,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It is known for cashew processing and coir manufacturing.
 
 ## Quick facts
-- **Population:** 3,49,033 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,49,033 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Kollam,_Kerala)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -63,7 +63,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Some of the major industries are: Raghogarh-Ruthiyai Vidhan Sabha constituency is one of the 230 Vidhan Sabha (Legislative Assembly) constituencies of Madhya Pradesh state in central India.
 
 ## Quick facts
-- **Population:** 62,163 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 62,163 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Raghogarh_-Vijaypur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

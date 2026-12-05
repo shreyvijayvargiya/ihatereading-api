@@ -88,7 +88,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - There is also a cement factory along with a sugar mill and a thread mill in the town to provide a further boost to the economy.
 
 ## Quick facts
-- **Population:** 83,651 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 83,651 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bargarh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -72,7 +72,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - In addition to food processing, the city has a light manufacturing industry.
 
 ## Quick facts
-- **Population:** 2,96,039 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,96,039 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Darbhanga,_Bihar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

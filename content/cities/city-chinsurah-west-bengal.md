@@ -79,7 +79,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - With foreigners dominating the area's industry, trade and commerce for over two centuries, it is amongst the leading industrialised districts in the state.
 
 ## Quick facts
-- **Population:** 1,77,259 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,77,259 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Chinsurah)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

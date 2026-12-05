@@ -96,7 +96,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The Maharashtra Agro Industrial Development Corporation has its multi fruit processing division called Nagpur Orange Grower's Association (NOGA) which has an installed capacity of 4,950 MT of fruits per annum.
 
 ## Quick facts
-- **Population:** 24,05,665 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 24,05,665 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Nagpur,_Maharashtra)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

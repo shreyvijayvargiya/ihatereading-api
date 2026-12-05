@@ -61,7 +61,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It is the headquarter of Mandya district, Sugar factories contribute to the major economic output.
 
 ## Quick facts
-- **Population:** 1,37,358 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,37,358 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Mandya,_Karnataka)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

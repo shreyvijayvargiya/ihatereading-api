@@ -86,7 +86,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - After 1960, Maharashtra Industrial Development Corporation (MIDC) began acquiring land and setting up industrial estates.
 
 ## Quick facts
-- **Population:** 11,75,116 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 11,75,116 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Chhatrapati_Sambhajinagar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

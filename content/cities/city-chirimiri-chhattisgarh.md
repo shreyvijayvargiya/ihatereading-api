@@ -70,7 +70,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Chirmiri is one of the 13 administrative areas of the coal industry.
 
 ## Quick facts
-- **Population:** 91,312 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 91,312 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Chirimiri)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

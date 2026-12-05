@@ -56,7 +56,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 
 
 ## Quick facts
-- **Population:** 33,423 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 33,423 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Zamania)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

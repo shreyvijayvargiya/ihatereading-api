@@ -92,7 +92,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Due to threats from local bandits, the Company requested permission to fortify the Vizagapatam factory, which Nawab Asad Khan granted in April 1689.
 
 ## Quick facts
-- **Population:** 2,14,414 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,14,414 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Eluru,_Andhra Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

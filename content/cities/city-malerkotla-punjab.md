@@ -65,7 +65,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Malerkotla is famous for its food, mosques, badge-making industry, poets, and the ornate tombs of its princely rulers.
 
 ## Quick facts
-- **Population:** 1,89,424 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,89,424 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Malerkotla,_Punjab)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

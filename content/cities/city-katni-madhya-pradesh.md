@@ -58,7 +58,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - There are many cement and marble factories in Katni, and an ordnance factory situated in Katni.
 
 ## Quick facts
-- **Population:** 2,21,875 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,21,875 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Katni)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

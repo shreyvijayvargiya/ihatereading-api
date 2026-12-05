@@ -64,7 +64,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Perfumes, textiles, etc were exported to other countries from here.
 
 ## Quick facts
-- **Population:** 44,156 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 44,156 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Bheemunipatnam)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

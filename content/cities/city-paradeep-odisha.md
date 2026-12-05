@@ -61,7 +61,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Major industries in Paradip include: Paradeep has several upcoming steel plants, including a US$12 billion plant being developed by POSCO of South Korea.
 
 ## Quick facts
-- **Population:** 73,633 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 73,633 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Paradeep)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

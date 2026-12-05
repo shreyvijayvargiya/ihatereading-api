@@ -51,7 +51,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It is known for its rich history, cultural significance, and thriving textile industry, particularly for the famous Yeola Paithani sarees.
 
 ## Quick facts
-- **Population:** 49,826 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 49,826 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Yeola)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

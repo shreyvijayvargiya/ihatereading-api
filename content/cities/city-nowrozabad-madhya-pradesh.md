@@ -60,7 +60,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Nowrozabad is one of the 13 administrative areas of the coal industry.
 
 ## Quick facts
-- **Population:** 22,401 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 22,401 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Nowrozabad)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

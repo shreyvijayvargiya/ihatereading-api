@@ -78,7 +78,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - On a positive note, the office of the Assistant Labour Commissioner in Rampurhat plays a key role in protecting the legal rights of workers, particularly those in the unorganized sector in stone quarries and crushing industries.
 
 ## Quick facts
-- **Population:** 57,833 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 57,833 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Rampurhat)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

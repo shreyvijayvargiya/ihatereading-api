@@ -79,7 +79,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Shri Krishna Singh wanted to build an industrial corridor from Begusarai-Bakhtiyarpur-Fatuha, so he looked to construct Rajendra Setu in Mokama.
 
 ## Quick facts
-- **Population:** 2,51,136 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,51,136 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Begusarai,_Bihar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

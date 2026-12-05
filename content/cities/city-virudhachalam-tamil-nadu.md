@@ -68,7 +68,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The ceramic industrial estate is situated only at Virudhachalam in the whole of Tamil Nadu.
 
 ## Quick facts
-- **Population:** 73,585 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 73,585 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Virudhachalam)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -63,7 +63,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - There is an industrial area in Banmore where several industrial units are functioning.
 
 ## Quick facts
-- **Population:** 2,88,303 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,88,303 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Morena,_Madhya Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

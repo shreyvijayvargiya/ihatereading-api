@@ -78,7 +78,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Being a mega commercial hub, Imphal is known for its weaving, brass-ware, bronze-ware, and other cottage industries.
 
 ## Quick facts
-- **Population:** 2,77,196 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,77,196 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Imphal,_Manipur)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

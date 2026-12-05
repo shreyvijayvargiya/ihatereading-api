@@ -57,7 +57,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Cupules of a large cluster form direct sight-lines to the position of the stars Vega and Capella during solstice sun rise and sunset.
 
 ## Quick facts
-- **Population:** 23,067 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 23,067 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pallikonda)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

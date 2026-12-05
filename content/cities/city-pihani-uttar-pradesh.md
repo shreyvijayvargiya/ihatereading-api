@@ -62,7 +62,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It also produced woven turbans (aka dastars), but both of these industries had declined by the turn of the 20th century.
 
 ## Quick facts
-- **Population:** 27,535 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 27,535 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pihani)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

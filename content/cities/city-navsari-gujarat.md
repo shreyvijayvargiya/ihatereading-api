@@ -68,7 +68,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It is the home of the Bhagarsath Atash Behram established in 1765 CE Surat replaced Navsari as the principal settlement of the Parsi community in the 18th century, following its rise as a major trade center for the European factories, and the Maratha incursions into Surat; Surat itself lost this position to Bombay in the later years.
 
 ## Quick facts
-- **Population:** 1,71,109 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,71,109 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Navsari,_Gujarat)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

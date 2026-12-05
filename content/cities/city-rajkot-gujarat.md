@@ -89,7 +89,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Industrial products include bearings, diesel engines, kitchen knives and other cutting appliances, watch parts (cases and bracelets), automotive parts, forging industry, casting industry, machine tools, share market and software development.
 
 ## Quick facts
-- **Population:** 13,90,640 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 13,90,640 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Rajkot,_Gujarat)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

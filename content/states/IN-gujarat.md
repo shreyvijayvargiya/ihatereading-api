@@ -13,7 +13,7 @@ generated: true
 **Gujarat** is a state or union territory of [India](/india).
 
 ## Quick facts
-- **Population:** 6,04,39,692 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
+- **Population:** 6,04,39,692 persons (2011, state scope, confidence A, unverified; [source page](https://censusindia.gov.in/census.website/data/census-tables)) [^census-2011-pca]
 
 ## Cities in this dataset (69)
 - [Rajkot](/cities/city-rajkot-gujarat)

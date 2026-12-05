@@ -66,7 +66,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - The town is also popular in manufacturing the Silk Sarees and other Handloom varieties.
 
 ## Quick facts
-- **Population:** 49,477 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 49,477 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Peddapuram)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

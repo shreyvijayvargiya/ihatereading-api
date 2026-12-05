@@ -67,7 +67,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - There are three industrial areas in Pali, namely the Mandia Road Industrial Area, the Industrial Area phase 1 & 2, and the Punayata Industrial Area.
 
 ## Quick facts
-- **Population:** 2,29,956 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 2,29,956 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Pali,_Rajasthan)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

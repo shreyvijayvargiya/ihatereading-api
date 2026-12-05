@@ -65,7 +65,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - It has emerged as an important industrial destination in the state.
 
 ## Quick facts
-- **Population:** 3,83,318 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 3,83,318 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Yamuna_Nagar)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

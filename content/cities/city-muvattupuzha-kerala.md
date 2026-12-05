@@ -73,7 +73,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Match box industries, plywood factories, saw mills, paper, plastic and wood carton production are the main industries in this area.
 
 ## Quick facts
-- **Population:** 30,397 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 30,397 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Muvattupuzha,_Kerala)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -87,7 +87,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Sri Muktsar Sahib have SBD shopping mall and the retail industry is largely unorganized.
 
 ## Quick facts
-- **Population:** 1,17,085 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 1,17,085 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Sri_Muktsar_Sahib)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

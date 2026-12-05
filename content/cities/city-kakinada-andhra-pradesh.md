@@ -96,7 +96,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Additionally, the area, including Cape Cori (now known as Hope Island), became internationally recognized for its shipbuilding industry, which flourished alongside its repair operations.
 
 ## Quick facts
-- **Population:** 4,43,028 persons (2011, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 4,43,028 persons (2011, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Kakinada,_Andhra Pradesh)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -52,7 +52,7 @@ _Sentences from the article above, sorted into categories automatically by keywo
 - Here, people work in mills and mostly do wood related work.
 
 ## Quick facts
-- **Population:** 5,706 persons (2001, city scope, confidence B, unverified) [^kaggle-india-locations]
+- **Population:** 5,706 persons (2001, city scope, confidence B, unverified; [source page](https://en.wikipedia.org/wiki/Asarganj)) [^kaggle-india-locations]
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

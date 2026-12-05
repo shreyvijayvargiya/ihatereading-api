@@ -78,7 +78,7 @@ export function createApp({ dataRoot = 'data', contentRoot = 'content', distRoot
     const ind = indicator(req.params.id); if (!ind) return res.status(404).json({ error: 'unknown indicator' });
     const level = req.query.level === 'city' ? 'city' : 'state'; const pool = level === 'city' ? st.cities : st.states;
     const rows = pool.map((s) => ({ s, o: best(s.id, ind.id) })).filter((r) => r.o).sort((a, b) => b.o.value - a.o.value)
-      .map((r, i) => ({ rank: i + 1, entityId: r.s.id, name: r.s.name, value: r.o.value, unit: r.o.unit, referenceYear: r.o.referenceYear, confidence: r.o.confidence, verification: r.o.verification, sourceId: r.o.sourceId, conflicting: (obsBy.get(r.s.id + '|' + ind.id) ?? []).length > 1 }));
+      .map((r, i) => ({ rank: i + 1, entityId: r.s.id, name: r.s.name, value: r.o.value, unit: r.o.unit, referenceYear: r.o.referenceYear, confidence: r.o.confidence, verification: r.o.verification, sourceId: r.o.sourceId, sourceUrl: r.o.sourceUrl, publisher: r.o.publisher, conflicting: (obsBy.get(r.s.id + '|' + ind.id) ?? []).length > 1 }));
     const shown = level === 'city' ? rows.slice(0, 200) : rows;
     res.json({ indicator: ind, level, available: rows.length, total: pool.length, missing: level === 'city' ? [] : st.states.filter((s) => !best(s.id, ind.id)).map((s) => s.id), ranking: shown, min: rows.at(-1)?.value ?? null, max: rows[0]?.value ?? null });
   });
