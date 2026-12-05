@@ -15,6 +15,13 @@ generated: true
 ## Quick facts
 - **Population:** 19,78,502 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
+## Cities in this dataset (6)
+- [Kohima](/cities/city-kohima-nagaland)
+- [Zunheboto](/cities/city-zunheboto-nagaland)
+- [Dimapur](/cities/city-dimapur-nagaland)
+- [Mokokchung](/cities/city-mokokchung-nagaland)
+- [Tuensang](/cities/city-tuensang-nagaland)
+- [Wokha](/cities/city-wokha-nagaland)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

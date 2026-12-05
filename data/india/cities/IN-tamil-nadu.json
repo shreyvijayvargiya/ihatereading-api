@@ -1,22 +1,1889 @@
 [
  {
+  "id": "city-arakkonam-tamil-nadu",
+  "type": "city",
+  "name": "Arakkonam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 13.07156,
+  "lng": 79.65926,
+  "originalId": "53",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Arakkonam,+Tamil+Nadu/@13.0715575,79.6592648,13z/data=!3m1!4b1!4m6!3m5!1s0x3a52bc2d60d615b1:0x82ed0176fa1df9c!8m2!3d13.0840593!4d79.6704128!16zL20vMDZ4bGx4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Arakkonam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-aruppukkottai-tamil-nadu",
+  "type": "city",
+  "name": "Aruppukkottai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.5216,
+  "lng": 78.10571,
+  "originalId": "58",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Aruppukkottai,+Tamil+Nadu/@9.5215972,78.1057051,14z/data=!3m1!4b1!4m6!3m5!1s0x3b01300feac34d1f:0x1a5296c51d18ce21!8m2!3d9.5139114!4d78.100168!16zL20vMDJ5OTBm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Aruppukkottai"
+  },
+  "sample": false
+ },
+ {
   "id": "city-chennai-tamil-nadu",
   "type": "city",
   "name": "Chennai",
   "aliases": [],
   "stateId": "IN-tamil-nadu",
-  "districtId": "dist-chennai-tamil-nadu",
-  "lat": 13.08,
-  "lng": 80.27,
-  "originalId": "S005",
+  "districtId": null,
+  "lat": 13.04753,
+  "lng": 80.20867,
+  "originalId": "133",
   "original": {
-   "id": "S005",
-   "city": "Chennai",
-   "state": "Tamil Nadu",
-   "district": "Chennai",
-   "latitude": "13.08",
-   "longitude": "80.27"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chennai,+Tamil+Nadu/@13.0475255,80.2086732,11z/data=!3m1!4b1!4m6!3m5!1s0x3a5265ea4f7d3361:0x6e61a70b6863d433!8m2!3d13.0843007!4d80.2704622!16zL20vMGM4dGs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chennai,_Tamil Nadu"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-coimbatore-tamil-nadu",
+  "type": "city",
+  "name": "Coimbatore",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.01397,
+  "lng": 76.96724,
+  "originalId": "144",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Coimbatore,+Tamil+Nadu/@11.0139689,76.967235,12z/data=!3m1!4b1!4m6!3m5!1s0x3ba859af2f971cb5:0x2fc1c81e183ed282!8m2!3d10.9973691!4d76.9588876!16zL20vMDE5ZmM0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Coimbatore,_Tamil Nadu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-erode-tamil-nadu",
+  "type": "city",
+  "name": "Erode",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.34663,
+  "lng": 77.7154,
+  "originalId": "172",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Erode,+Tamil+Nadu/@11.3466261,77.7153969,13z/data=!3m1!4b1!4m6!3m5!1s0x3ba96f46762f4671:0xd97da6e3d9c7f75e!8m2!3d11.3410364!4d77.7171642!16zL20vMDQ3N2hk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Erode,_Tamil Nadu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gobichettipalayam-tamil-nadu",
+  "type": "city",
+  "name": "Gobichettipalayam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.45494,
+  "lng": 77.43652,
+  "originalId": "191",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kuthirai+Vandi+Theru,+Gobichettipalayam,+Tamil+Nadu+638476/@11.4549449,77.4365196,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba93d97aa5c5915:0x255ab43b25c6212b!8m2!3d11.4549451!4d77.4365196!16zL20vMDRqNXN3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gobichettipalayam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kanchipuram-tamil-nadu",
+  "type": "city",
+  "name": "Kanchipuram",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.83718,
+  "lng": 79.70417,
+  "originalId": "262",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kanchipuram,+Tamil+Nadu+631502/@12.8371785,79.7041698,15z/data=!3m1!4b1!4m6!3m5!1s0x3a52c2f7e0c7f12d:0xde5f8682b1cb2a4d!8m2!3d12.8371787!4d79.7041698!16zL20vMDc2cDBy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kanchipuram"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-karur-tamil-nadu",
+  "type": "city",
+  "name": "Karur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.96515,
+  "lng": 78.06796,
+  "originalId": "524",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Karur,+Tamil+Nadu/@10.9651516,78.0679576,13z/data=!3m1!4b1!4m6!3m5!1s0x3baa2f072495398f:0x947cfc7a1f7d9f1b!8m2!3d10.9600778!4d78.0766036!16zL20vMDN4azJx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Karur,_Tamil Nadu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lalgudi-tamil-nadu",
+  "type": "city",
+  "name": "Lalgudi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.87657,
+  "lng": 78.8118,
+  "originalId": "573",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lalgudi,+Tamil+Nadu/@10.8765691,78.8117962,15z/data=!3m1!4b1!4m6!3m5!1s0x3baaf1ed833cd2af:0x7d14690fdac6cb7c!8m2!3d10.8711566!4d78.8197036!16zL20vMGY1ZGJo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lalgudi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-madurai-tamil-nadu",
+  "type": "city",
+  "name": "Madurai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.91784,
+  "lng": 78.12282,
+  "originalId": "604",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Madurai,+Tamil+Nadu/@9.9178369,78.1228237,13z/data=!3m1!4b1!4m6!3m5!1s0x3b00c582b1189633:0xdc955b7264f63933!8m2!3d9.9252007!4d78.1197754!16zL20vMDE5ZmJw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Madurai,_Tamil Nadu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-manachanallur-tamil-nadu",
+  "type": "city",
+  "name": "Manachanallur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.91043,
+  "lng": 78.69978,
+  "originalId": "634",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Manachanallur,+Tamil+Nadu+621005/@10.9104312,78.6997815,15z/data=!3m1!4b1!4m6!3m5!1s0x3baaf7aa54d764cf:0x35d8fe769687a487!8m2!3d10.9104314!4d78.6997815!16zL20vMGY1aHo2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Manachanallur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nagapattinam-tamil-nadu",
+  "type": "city",
+  "name": "Nagapattinam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.7795,
+  "lng": 79.82265,
+  "originalId": "743",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nagapattinam,+Tamil+Nadu/@10.7794956,79.822646,13z/data=!3m1!4b1!4m6!3m5!1s0x3a556c9797ef6927:0xc869efbb726e6072!8m2!3d10.7672313!4d79.8448512!16zL20vMDJ0bDQy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagapattinam,_Tamil Nadu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nagercoil-tamil-nadu",
+  "type": "city",
+  "name": "Nagercoil",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.17131,
+  "lng": 77.41503,
+  "originalId": "749",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nagercoil,+Tamil+Nadu/@8.1713051,77.4150323,13z/data=!3m1!4b1!4m6!3m5!1s0x3b04f0dfc0ddc7b7:0x809a9e32a95d3ed1!8m2!3d8.1832857!4d77.4118996!16zL20vMDJoemR5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagercoil,_Tamil Nadu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-namagiripettai-tamil-nadu",
+  "type": "city",
+  "name": "Namagiripettai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.45693,
+  "lng": 78.26862,
+  "originalId": "764",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Namagiripettai,+Tamil+Nadu+637406/@11.4569254,78.2686173,15z/data=!3m1!4b1!4m6!3m5!1s0x3babc022b3d516ab:0xcdd0d16ca73538e6!8m2!3d11.4569257!4d78.2686173!16zL20vMGY1cmd4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Namagiripettai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-namakkal-tamil-nadu",
+  "type": "city",
+  "name": "Namakkal",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.22849,
+  "lng": 78.16568,
+  "originalId": "765",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Namakkal,+Tamil+Nadu/@11.22849,78.1656849,14z/data=!3m1!4b1!4m6!3m5!1s0x3babce5e3f22014f:0xa0ab89ef32c34a77!8m2!3d11.2193848!4d78.1678418!16zL20vMDJ4ajZq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Namakkal,_Tamil Nadu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nandhivaram-tamil-nadu",
+  "type": "city",
+  "name": "Nandhivaram",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.83622,
+  "lng": 80.06588,
+  "originalId": "768",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nandhivaram,+Tamil+Nadu+603202/@12.8362241,80.0658798,15z/data=!3m1!4b1!4m6!3m5!1s0x3a52f7b317aa550f:0xaafb7ac90a3319ec!8m2!3d12.8362244!4d80.0658798!16zL20vMGY1cnI5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nanjikottai-tamil-nadu",
+  "type": "city",
+  "name": "Nanjikottai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.72188,
+  "lng": 79.1408,
+  "originalId": "774",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nanjikottai,+Thanjavur,+Tamil+Nadu+613006/@10.7218822,79.1408003,15z/data=!3m1!4b1!4m6!3m5!1s0x3baab916e001ce95:0xe752724ee60d6253!8m2!3d10.7218824!4d79.1408003!16zL20vMGY1cnp4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanjikottai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-natham-tamil-nadu",
+  "type": "city",
+  "name": "Natham",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.22611,
+  "lng": 78.22945,
+  "originalId": "790",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Natham,+Tamil+Nadu+624401/@10.2261118,78.2294535,15z/data=!3m1!4b1!4m6!3m5!1s0x3b00bccc22f15139:0xba14fcea98f581cf!8m2!3d10.2261119!4d78.2294535!16zL20vMGY1c3gz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Natham"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nellikuppam-tamil-nadu",
+  "type": "city",
+  "name": "Nellikuppam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.77684,
+  "lng": 79.67032,
+  "originalId": "806",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nellikuppam,+Tamil+Nadu+607105/@11.776845,79.6703186,15z/data=!3m1!4b1!4m6!3m5!1s0x3a54a3c21f0a957b:0xdea4d76d7fae97a3!8m2!3d11.7768452!4d79.6703186!16zL20vMGY1dG1x",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nellikuppam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-neyveli-t-s-tamil-nadu",
+  "type": "city",
+  "name": "Neyveli T.S",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.61498,
+  "lng": 79.50195,
+  "originalId": "810",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Neyveli+T.S,+Tamil+Nadu/@11.6149784,79.5019539,13z/data=!3m1!4b1!4m6!3m5!1s0x3a54b13619856321:0xf80cecc3332384c1!8m2!3d11.6126157!4d79.4990808!16s%2Fg%2F11h0x9zqk",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-o-valley-tamil-nadu",
+  "type": "city",
+  "name": "O Valley",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.44143,
+  "lng": 76.4943,
+  "originalId": "830",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/O+Valley,+Tamil+Nadu/@11.4414297,76.4942967,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba8a05e0ebb7747:0xedcbc6c6197ace1a!8m2!3d11.4370526!4d76.4734282!16zL20vMGY1dnl0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-oddanchatram-tamil-nadu",
+  "type": "city",
+  "name": "Oddanchatram",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.48975,
+  "lng": 77.75436,
+  "originalId": "832",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Oddanchatram,+Tamil+Nadu+624619/@10.489747,77.7543611,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba9e4bb1d71c463:0x425779a47ffca30!8m2!3d10.4897472!4d77.7543611!16zL20vMGYyN3d5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Oddanchatram"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-p-n-patti-tamil-nadu",
+  "type": "city",
+  "name": "P.N.Patti",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.79947,
+  "lng": 77.82689,
+  "originalId": "838",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/P.N.Patti,+Tamil+Nadu+636402/@11.7994684,77.8268899,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba953504a4cfbe9:0x353174c90f73a3d1!8m2!3d11.7997589!4d77.8281514!16zL20vMGY1d21j",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/P.N.Patti"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pacode-tamil-nadu",
+  "type": "city",
+  "name": "Pacode",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.33474,
+  "lng": 77.21526,
+  "originalId": "841",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pacode,+Tamil+Nadu/@8.3347365,77.2152555,14z/data=!3m1!4b1!4m6!3m5!1s0x3b0454e8ece63c6f:0xa8ac0fe2cca6f894!8m2!3d8.3310402!4d77.2219253!16zL20vMGY1d3Fn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pacode"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-padmanabhapuram-tamil-nadu",
+  "type": "city",
+  "name": "Padmanabhapuram",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.24631,
+  "lng": 77.33561,
+  "originalId": "842",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Padmanabhapuram,+Tamil+Nadu/@8.2463136,77.3356072,15z/data=!3m1!4b1!4m6!3m5!1s0x3b04f8e3b8dc0d31:0xce7af01b09155ebf!8m2!3d8.2445969!4d77.3367498!16zL20vMDR4MDNr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Padmanabhapuram"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palani-tamil-nadu",
+  "type": "city",
+  "name": "Palani",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.45284,
+  "lng": 77.51652,
+  "originalId": "851",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palani,+Tamil+Nadu/@10.4528416,77.5165241,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba9de87ad84703f:0x15eb8f900655b911!8m2!3d10.4500374!4d77.5161356!16zL20vMDcydjVu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palani,_Tamil Nadu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palladam-tamil-nadu",
+  "type": "city",
+  "name": "Palladam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.00006,
+  "lng": 77.28458,
+  "originalId": "859",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palladam,+Tamil+Nadu+641664/@11.00006,77.2845824,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba9a95673dd8dfb:0x6effc31a8745d016!8m2!3d10.9955767!4d77.2852097!16zL20vMGY1eGcx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palladam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pallapatti-tamil-nadu",
+  "type": "city",
+  "name": "Pallapatti",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.72023,
+  "lng": 77.88996,
+  "originalId": "860",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pallapatti,+Tamil+Nadu+639205/@10.7202278,77.8899586,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba9f4de2d3a4c7b:0x701310a6bb226206!8m2!3d10.720228!4d77.8899586!16zL20vMGt3NWMx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pallapatti"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pallikonda-tamil-nadu",
+  "type": "city",
+  "name": "Pallikonda",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.90431,
+  "lng": 78.94118,
+  "originalId": "861",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/SVM+Nagar,+Pallikonda,+Tamil+Nadu+635809/@12.9043055,78.9411778,15z/data=!3m1!4b1!4m6!3m5!1s0x3bad14909960f425:0xc85e4ac9256562b7!8m2!3d12.9043057!4d78.9411778!16zL20vMGY1eG03",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pallikonda"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-panakudi-tamil-nadu",
+  "type": "city",
+  "name": "Panakudi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.31384,
+  "lng": 77.56978,
+  "originalId": "865",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Panakudi,+Tamil+Nadu+627109/@8.3138421,77.569785,14z/data=!3m1!4b1!4m6!3m5!1s0x3b046065c6dedd2d:0xb8f8a51f4ca8c0e7!8m2!3d8.3198722!4d77.5766633!16zL20vMGY1eHY0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-panruti-tamil-nadu",
+  "type": "city",
+  "name": "Panruti",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.77865,
+  "lng": 79.55917,
+  "originalId": "877",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Panruti,+Tamil+Nadu/@11.7786526,79.5591687,14z/data=!3m1!4b1!4m6!3m5!1s0x3a54af5a3b3e8267:0xb41239c6f2ec332f!8m2!3d11.7665792!4d79.5629117!16zL20vMDVxOGY0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Panruti"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-paramakudi-tamil-nadu",
+  "type": "city",
+  "name": "Paramakudi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.55022,
+  "lng": 78.58502,
+  "originalId": "881",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Paramakudi,+Tamil+Nadu/@9.5502228,78.5850218,15z/data=!3m1!4b1!4m6!3m5!1s0x3b010617efde0787:0x1dd74f186a6c43ce!8m2!3d9.5503862!4d78.5841633!16zL20vMDh3cnNm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Paramakudi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-parangipettai-tamil-nadu",
+  "type": "city",
+  "name": "Parangipettai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.50554,
+  "lng": 79.75638,
+  "originalId": "882",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Parangipettai,+Tamil+Nadu/@11.5055399,79.7563767,14z/data=!3m1!4b1!4m6!3m5!1s0x3a54ea8d6b43c18f:0x79d4952606ac3ffd!8m2!3d11.5084474!4d79.7568107!16zL20vMGY1eWxt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Parangipettai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pattukkottai-tamil-nadu",
+  "type": "city",
+  "name": "Pattukkottai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.42323,
+  "lng": 79.32,
+  "originalId": "905",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pattukkottai,+Tamil+Nadu+614601/@10.4232269,79.3199985,15z/data=!3m1!4b1!4m6!3m5!1s0x3b000093eb3cbfc9:0xe8d7c5789de8fb3d!8m2!3d10.4232271!4d79.3199985!16zL20vMGY1em1j",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pattukkottai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-perambalur-tamil-nadu",
+  "type": "city",
+  "name": "Perambalur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.23421,
+  "lng": 78.88069,
+  "originalId": "914",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Perambalur,+Tamil+Nadu+621220/@11.2342102,78.8806852,15z/data=!3m1!4b1!4m6!3m5!1s0x3bab1b69f8350197:0x70ef43f0315a8d8b!8m2!3d11.2342104!4d78.8806852!16zL20vMGNtcDhr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Perambalur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-peravurani-tamil-nadu",
+  "type": "city",
+  "name": "Peravurani",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.28406,
+  "lng": 79.20224,
+  "originalId": "915",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Peravurani,+Tamil+Nadu+614804/@10.2840579,79.2022446,15z/data=!3m1!4b1!4m6!3m5!1s0x3b000f9dd696297d:0xc2bc762c31c9b7a9!8m2!3d10.2866254!4d79.2007694!16zL20vMGY1XzYy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Peravurani"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-periyakulam-tamil-nadu",
+  "type": "city",
+  "name": "Periyakulam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.12388,
+  "lng": 77.54747,
+  "originalId": "918",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Periyakulam,+Tamil+Nadu+625601/@10.1238776,77.5474707,15z/data=!3m1!4b1!4m6!3m5!1s0x3b0769fa08199abb:0xe7649f571df4b3c8!8m2!3d10.1238778!4d77.5474707!16zL20vMGY1Xzd0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Periyakulam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-periya-semur-tamil-nadu",
+  "type": "city",
+  "name": "Periya Semur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.36406,
+  "lng": 77.69376,
+  "originalId": "919",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Periya+Semur,+Tamil+Nadu+638004/@11.364059,77.6937629,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba9692e14c9e61f:0x34efab61089a8641!8m2!3d11.3640592!4d77.6937629!16zL20vMGY1Xzlr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Periya_Semur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pernambut-tamil-nadu",
+  "type": "city",
+  "name": "Pernambut",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.93926,
+  "lng": 78.71902,
+  "originalId": "920",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pernambut,+Tamil+Nadu+635810/@12.9392556,78.7190204,15z/data=!3m1!4b1!4m6!3m5!1s0x3bad74cf54486569:0x7ea8cac31ac7c380!8m2!3d12.9392559!4d78.7190204!16s%2Fm%2F0gmgqpw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pernambut"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pollachi-tamil-nadu",
+  "type": "city",
+  "name": "Pollachi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.66089,
+  "lng": 77.00476,
+  "originalId": "945",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pollachi,+Tamil+Nadu+642001/@10.6608923,77.004759,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba839d117dea505:0xb3fd96d9c8642659!8m2!3d10.6608925!4d77.004759!16zL20vMGJoazRt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pollachi,_Tamil Nadu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-polur-tamil-nadu",
+  "type": "city",
+  "name": "Polur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.51418,
+  "lng": 79.12599,
+  "originalId": "946",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Polur,+Tamil+Nadu+606803/@12.5141833,79.1259944,14z/data=!3m1!4b1!4m6!3m5!1s0x3bacd9466eec7883:0x41afb2879fb77b77!8m2!3d12.5106863!4d79.12685!16zL20vMGY2MGYy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Polur,_Tamil Nadu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ponneri-tamil-nadu",
+  "type": "city",
+  "name": "Ponneri",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 13.33423,
+  "lng": 80.19237,
+  "originalId": "949",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ponneri,+Tamil+Nadu+601204/@13.3342264,80.1923705,15z/data=!3m1!4b1!4m6!3m5!1s0x3a5278b41bef343b:0x4a9ea1928f03b9a!8m2!3d13.3340027!4d80.1943795!16zL20vMGY2MGo1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponneri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pudukkottai-tamil-nadu",
+  "type": "city",
+  "name": "Pudukkottai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.38329,
+  "lng": 78.80013,
+  "originalId": "960",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pudukkottai,+Tamil+Nadu+622003/@10.3832865,78.800129,15z/data=!3m1!4b1!4m6!3m5!1s0x3b00782d25029679:0x4503e2d3b4a3897f!8m2!3d10.3832867!4d78.800129!16zL20vMDY0NXRn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pudukkottai,_Tamil Nadu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pudupattinam-tamil-nadu",
+  "type": "city",
+  "name": "Pudupattinam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.50259,
+  "lng": 80.14614,
+  "originalId": "961",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pudupattinam,+Kalpakkam,+Tamil+Nadu+603102/@12.5025945,80.1461435,15z/data=!3m1!4b1!4m6!3m5!1s0x3a53a9097173bad3:0xaa5603723bd3c8a6!8m2!3d12.5018978!4d80.1489729!16zL20vMGY2MTZ5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pudupattinam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-puliyangudi-tamil-nadu",
+  "type": "city",
+  "name": "Puliyangudi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.17305,
+  "lng": 77.39535,
+  "originalId": "964",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Puliyangudi,+Tamil+Nadu+627855/@9.1730496,77.3953537,15z/data=!3m1!4b1!4m6!3m5!1s0x3b069030b1ca6f33:0xdbfadd8e33a77417!8m2!3d9.1725368!4d77.3956004!16zL20vMGY2MWMx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-punjai-pugalur-tamil-nadu",
+  "type": "city",
+  "name": "Punjai Pugalur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.08589,
+  "lng": 78.01731,
+  "originalId": "969",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Punjai+Pugalur,+Tamil+Nadu+639113/@11.0858888,78.0173116,18z/data=!3m1!4b1!4m6!3m5!1s0x3baa2b58d1eb5769:0xd4a84cfce9fbfc92!8m2!3d11.0866846!4d78.0169363!16zL20vMGY2MWdo",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajapalayam-tamil-nadu",
+  "type": "city",
+  "name": "Rajapalayam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.45962,
+  "lng": 77.55642,
+  "originalId": "1005",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajapalayam,+Tamil+Nadu/@9.4596187,77.5564177,12z/data=!3m1!4b1!4m6!3m5!1s0x3b06e9d3a85aca8f:0x552789e33f3b0b11!8m2!3d9.4514843!4d77.5543425!16zL20vMDZkODlz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajapalayam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ramanathapuram-tamil-nadu",
+  "type": "city",
+  "name": "Ramanathapuram",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.36783,
+  "lng": 78.84322,
+  "originalId": "1021",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ramanathapuram,+Tamil+Nadu/@9.3678278,78.8432232,14z/data=!3m1!4b1!4m6!3m5!1s0x3b0197f8992ac103:0xd76b783dce15f99!8m2!3d9.3639356!4d78.8394819!16zL20vMDVuNTB2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramanathapuram"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rameswaram-tamil-nadu",
+  "type": "city",
+  "name": "Rameswaram",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.28751,
+  "lng": 79.31103,
+  "originalId": "1023",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rameswaram,+Tamil+Nadu/@9.287507,79.3110271,15z/data=!3m1!4b1!4m6!3m5!1s0x3b01e3c4e61cf2b3:0xd667f9b98bbd63a1!8m2!3d9.2875837!4d79.3129488!16zL20vMDIwcF9w",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rameswaram"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ranipet-tamil-nadu",
+  "type": "city",
+  "name": "Ranipet",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.95339,
+  "lng": 79.31661,
+  "originalId": "1041",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ranipet,+Tamil+Nadu/@12.9533936,79.3166113,13z/data=!3m1!4b1!4m6!3m5!1s0x3bad35b01071dd9b:0x42f1037fd41cb313!8m2!3d12.9487403!4d79.318978!16zL20vMDcydnQx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rasipuram-tamil-nadu",
+  "type": "city",
+  "name": "Rasipuram",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.45899,
+  "lng": 78.21098,
+  "originalId": "1043",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rasipuram,+Tamil+Nadu/@11.4589903,78.2109832,12z/data=!3m1!4b1!4m6!3m5!1s0x3babc20ec06afb6f:0x45b97c5f12fb6da9!8m2!3d11.4614624!4d78.1854772!16zL20vMGQ4bnpz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-salem-tamil-nadu",
+  "type": "city",
+  "name": "Salem",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.65374,
+  "lng": 78.1383,
+  "originalId": "1106",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Salem,+Tamil+Nadu/@11.6537351,78.1382972,12z/data=!3m1!4b1!4m6!3m5!1s0x3babf1ccf52cba0b:0xee9989007068ca47!8m2!3d11.664325!4d78.1460142!16zL20vMDFqbmdz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sankarankoil-tamil-nadu",
+  "type": "city",
+  "name": "Sankarankoil",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.1778,
+  "lng": 77.53512,
+  "originalId": "1129",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sankarankoil,+Tamil+Nadu+627756/@9.1777965,77.5351242,15z/data=!3m1!4b1!4m6!3m5!1s0x3b0697eb07d96005:0x3d454d43a9559d3d!8m2!3d9.1777966!4d77.5351242!16zL20vMGNfMXZz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sangagiri-tamil-nadu",
+  "type": "city",
+  "name": "Sangagiri",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.47443,
+  "lng": 77.87084,
+  "originalId": "1130",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sangagiri,+Tamil+Nadu/@11.4744312,77.8708362,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba95e3912e6c8e7:0x48974d5c0936ee65!8m2!3d11.4744536!4d77.869128!16zL20vMGY2NjIw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sathyamangalam-tamil-nadu",
+  "type": "city",
+  "name": "Sathyamangalam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.50342,
+  "lng": 77.24443,
+  "originalId": "1142",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sathyamangalam,+Tamil+Nadu+638401/@11.503419,77.2444348,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba920d7acaa3fc1:0x280672077bfe9e9b!8m2!3d11.5034192!4d77.2444348!16zL20vMDQ0aGJ4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sattur-tamil-nadu",
+  "type": "city",
+  "name": "Sattur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.36249,
+  "lng": 77.9142,
+  "originalId": "1145",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sattur,+Tamil+Nadu+626203/@9.3624945,77.914203,15z/data=!3m1!4b1!4m6!3m5!1s0x3b06cab35e82e151:0xf98da1715aa9374b!8m2!3d9.357978!4d77.9155795!16zL20vMDd2MXM1",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shenkottai-tamil-nadu",
+  "type": "city",
+  "name": "Shenkottai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.97444,
+  "lng": 77.24638,
+  "originalId": "1179",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shenkottai,+Tamil+Nadu+627809/@8.9744392,77.2463805,15z/data=!3m1!4b1!4m6!3m5!1s0x3b06810e54a796f5:0x7daa844824a5d448!8m2!3d8.9724562!4d77.2488281!16zL20vMGY2OGto",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sholavandan-tamil-nadu",
+  "type": "city",
+  "name": "Sholavandan",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.02141,
+  "lng": 77.96295,
+  "originalId": "1197",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sholavandan,+Tamil+Nadu+625214/@10.0214125,77.9629507,15z/data=!3m1!4b1!4m6!3m5!1s0x3b00caeca98b8213:0xd638833f6336f65f!8m2!3d10.0220859!4d77.9614763!16zL20vMGY2OHlt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sholinghur-tamil-nadu",
+  "type": "city",
+  "name": "Sholinghur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 13.10894,
+  "lng": 79.42598,
+  "originalId": "1198",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sholinghur,+Tamil+Nadu/@13.1089435,79.4259811,14z/data=!3m1!4b1!4m6!3m5!1s0x3a52b28b51cbc39b:0x327e8997e0e682aa!8m2!3d13.1115847!4d79.4310052!16zL20vMDd5NWpk",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sirkali-tamil-nadu",
+  "type": "city",
+  "name": "Sirkali",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.23807,
+  "lng": 79.73494,
+  "originalId": "1231",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sirkali,+Tamil+Nadu/@11.2380696,79.7349409,14z/data=!3m1!4b1!4m6!3m5!1s0x3a54de1af2991ed9:0x13e9ce3a26f66c3b!8m2!3d11.2407109!4d79.7372255!16s%2Fm%2F027p02k",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sivaganga-tamil-nadu",
+  "type": "city",
+  "name": "Sivaganga",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.84727,
+  "lng": 78.48508,
+  "originalId": "1242",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sivaganga,+Tamil+Nadu+630561/@9.8472713,78.4850797,15z/data=!3m1!4b1!4m6!3m5!1s0x3b00facfe87f2517:0x99cc213b48bfc694!8m2!3d9.8479616!4d78.4832344!16zL20vMDVuNTE2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sivagiri-tamil-nadu",
+  "type": "city",
+  "name": "Sivagiri",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.33997,
+  "lng": 77.4272,
+  "originalId": "1243",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sivagiri,+Tamil+Nadu+627757/@9.3399658,77.427196,14z/data=!3m1!4b1!4m6!3m5!1s0x3b06ece0c5b045c5:0xb8f5ce2bc1023441!8m2!3d9.3440145!4d77.4285612!16zL20vMGt3NXo2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sivakasi-tamil-nadu",
+  "type": "city",
+  "name": "Sivakasi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.45418,
+  "lng": 77.79262,
+  "originalId": "1244",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sivakasi,+Tamil+Nadu/@9.454182,77.7926229,13z/data=!3m1!4b1!4m6!3m5!1s0x3b06cee43d812d0d:0x8ce12e9dcdaa2a2c!8m2!3d9.4532852!4d77.802417!16zL20vMDQxc3Bk",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-srivilliputhur-tamil-nadu",
+  "type": "city",
+  "name": "Srivilliputhur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.51618,
+  "lng": 77.62886,
+  "originalId": "1267",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Srivilliputhur,+Tamil+Nadu+626125/@9.5161775,77.6288615,14z/data=!3m1!4b1!4m6!3m5!1s0x3b06dcb7c2dc05ed:0x85ab3be7b79f6af2!8m2!3d9.5121171!4d77.6340213!16zL20vMGY2Y2df",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-surandai-tamil-nadu",
+  "type": "city",
+  "name": "Surandai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.97942,
+  "lng": 77.41593,
+  "originalId": "1281",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Surandai,+Tamil+Nadu+627859/@8.9794152,77.4159336,15z/data=!3m1!4b1!4m6!3m5!1s0x3b042783f161560f:0xaaf9292d94be27c9!8m2!3d8.9782764!4d77.4185584!16zL20vMGY2Y196",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-suriyampalayam-tamil-nadu",
+  "type": "city",
+  "name": "Suriyampalayam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.38897,
+  "lng": 77.6884,
+  "originalId": "1287",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Suriyampalayam,+Tamil+Nadu+638005/@11.3889692,77.6883977,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba96908bb281e7f:0xd7190fd2c3140196!8m2!3d11.3889694!4d77.6883977!16zL20vMGY2ZDQ1",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tenkasi-tamil-nadu",
+  "type": "city",
+  "name": "Tenkasi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.96406,
+  "lng": 77.31448,
+  "originalId": "1315",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tenkasi,+Tamil+Nadu/@8.9640587,77.3144784,14z/data=!3m1!4b1!4m6!3m5!1s0x3b0429c15ac547f7:0x9a707276cd8ae327!8m2!3d8.9564008!4d77.3152492!16zL20vMDRkd3Q4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thammampatti-tamil-nadu",
+  "type": "city",
+  "name": "Thammampatti",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.44475,
+  "lng": 78.48614,
+  "originalId": "1320",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Udayarpalayam,+Thammampatti,+Tamil+Nadu+636113/@11.4447496,78.4861415,15z/data=!3m1!4b1!4m6!3m5!1s0x3baba2c62b9e5d7b:0x8b55a673de9c2152!8m2!3d11.4447498!4d78.4861415!16zL20vMGY2Zmps",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thanjavur-tamil-nadu",
+  "type": "city",
+  "name": "Thanjavur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.75282,
+  "lng": 79.13145,
+  "originalId": "1325",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thanjavur,+Tamil+Nadu/@10.7528199,79.1314494,12z/data=!3m1!4b1!4m6!3m5!1s0x3baab89cea453039:0xe113da9b1f632be6!8m2!3d10.787719!4d79.1384288!16zL20vMDFfemtt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tharamangalam-tamil-nadu",
+  "type": "city",
+  "name": "Tharamangalam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.69298,
+  "lng": 77.97078,
+  "originalId": "1327",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tharamangalam,+Tamil+Nadu+636502/@11.6929823,77.9707754,15z/data=!3m1!4b1!4m6!3m5!1s0x3babfdb229e92911:0xf62addfa8057cd94!8m2!3d11.6940008!4d77.9710098!16s%2Fg%2F11bc6vkjlv",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tharangambadi-tamil-nadu",
+  "type": "city",
+  "name": "Tharangambadi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.02784,
+  "lng": 79.84966,
+  "originalId": "1328",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tharangambadi,+Tamil+Nadu+609313/@11.0278366,79.8496554,15z/data=!3m1!4b1!4m6!3m5!1s0x3a551a485b0b41b1:0x297e97596c01694a!8m2!3d11.0286007!4d79.8547524!16zL20vMDJyYzBo",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-theni-tamil-nadu",
+  "type": "city",
+  "name": "Theni",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.01597,
+  "lng": 77.46337,
+  "originalId": "1329",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Theni,+Tamil+Nadu+625531/@10.0159719,77.4633715,14z/data=!3m1!4b1!4m6!3m5!1s0x3b071353e94a7877:0x962bf8fd53981722!8m2!3d10.0079322!4d77.4735441!16zL20vMDR0dnF3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tirumangalam-tamil-nadu",
+  "type": "city",
+  "name": "Tirumangalam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.82161,
+  "lng": 77.98914,
+  "originalId": "1330",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tirumangalam,+Tamil+Nadu+625706/@9.8216145,77.9891394,15z/data=!3m1!4b1!4m6!3m5!1s0x3b00d3acd93db035:0x5d14ca9195ad73dc!8m2!3d9.8216147!4d77.9891394!16zL20vMGgzbm52",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tiruppuvanam-tamil-nadu",
+  "type": "city",
+  "name": "Tiruppuvanam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.82399,
+  "lng": 78.25976,
+  "originalId": "1331",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tiruppuvanam,+Tamil+Nadu+630611/@9.8239892,78.2597565,15z/data=!3m1!4b1!4m6!3m5!1s0x3b00dda894321c8d:0x70ae4df010d93f14!8m2!3d9.8259645!4d78.2575816!16zL20vMGt3NjN2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thruthuraipoondi-tamil-nadu",
+  "type": "city",
+  "name": "Thruthuraipoondi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.54888,
+  "lng": 79.63902,
+  "originalId": "1332",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thruthuraipoondi,+Tamil+Nadu+614713/@10.5488793,79.639015,15z/data=!3m1!4b1!4m6!3m5!1s0x3a555959f53fed43:0x706d035a5b1455b7!8m2!3d10.5488795!4d79.639015!16zL20vMGY2Zzgw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tiruvallur-tamil-nadu",
+  "type": "city",
+  "name": "Tiruvallur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 13.12269,
+  "lng": 79.91177,
+  "originalId": "1334",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tiruvallur,+Tamil+Nadu+602001/@13.1226898,79.911769,15z/data=!3m1!4b1!4m6!3m5!1s0x3a52901710ff7ebb:0x38136c2ffb1168b4!8m2!3d13.1226901!4d79.911769!16zL20vMDVuNTMx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thiruvarur-tamil-nadu",
+  "type": "city",
+  "name": "Thiruvarur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.76744,
+  "lng": 79.63542,
+  "originalId": "1336",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thiruvarur,+Tamil+Nadu/@10.7674367,79.6354238,14z/data=!3m1!4b1!4m6!3m5!1s0x3a5547319a7b4087:0x1eef1e257dd55299!8m2!3d10.7661312!4d79.6343691!16zL20vMDVuNTI5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thuraiyur-tamil-nadu",
+  "type": "city",
+  "name": "Thuraiyur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.14446,
+  "lng": 78.59782,
+  "originalId": "1340",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thuraiyur,+Tamil+Nadu/@11.144455,78.5978162,14z/data=!3m1!4b1!4m6!3m5!1s0x3babab17e1915cf7:0xe33022cac0880ed6!8m2!3d11.1518913!4d78.5957143!16s%2Fm%2F06_wbz5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tindivanam-tamil-nadu",
+  "type": "city",
+  "name": "Tindivanam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.23306,
+  "lng": 79.65646,
+  "originalId": "1344",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tindivanam,+Tamil+Nadu/@12.2330572,79.6564578,14z/data=!3m1!4b1!4m6!3m5!1s0x3a5340acd879b95b:0x5992d3fd3f53384b!8m2!3d12.2266754!4d79.6503543!16zL20vMGY2aDR0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thiruchendur-tamil-nadu",
+  "type": "city",
+  "name": "Thiruchendur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.49437,
+  "lng": 78.11889,
+  "originalId": "1348",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thiruchendur,+Tamil+Nadu/@8.4943713,78.1188937,15z/data=!3m1!4b1!4m6!3m5!1s0x3b0390118f119e01:0xb9bc989564965383!8m2!3d8.4976846!4d78.1194296!16zL20vMDlnNnF3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tiruchengode-tamil-nadu",
+  "type": "city",
+  "name": "Tiruchengode",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.37902,
+  "lng": 77.89494,
+  "originalId": "1349",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tiruchengode,+Tamil+Nadu+637211/@11.3790233,77.8949435,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba96191aa62873b:0xcbcc6272306596d2!8m2!3d11.3790235!4d77.8949435!16zL20vMGM1NTJk",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tiruchirappalli-tamil-nadu",
+  "type": "city",
+  "name": "Tiruchirappalli",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.81584,
+  "lng": 78.68903,
+  "originalId": "1350",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tiruchirappalli,+Tamil+Nadu/@10.8158447,78.689028,12z/data=!3m1!4b1!4m6!3m5!1s0x3baaf50ff2aecdad:0x6de02c3bedbbaea6!8m2!3d10.7904833!4d78.7046725!16zL20vMDE5Zmx2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tirukazhukundram-tamil-nadu",
+  "type": "city",
+  "name": "Tirukazhukundram",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.61098,
+  "lng": 80.06175,
+  "originalId": "1351",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tirukazhukundram,+Tamil+Nadu/@12.6109807,80.0617504,14z/data=!3m1!4b1!4m6!3m5!1s0x3a53002f2f1b2665:0x74428aee32ee8df0!8m2!3d12.609112!4d80.0674695!16zL20vMGY2aGQ2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thirukoilure-tamil-nadu",
+  "type": "city",
+  "name": "Thirukoilure",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.96243,
+  "lng": 79.20822,
+  "originalId": "1352",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thirukoilure,+Tamil+Nadu/@11.9624285,79.2082206,15z/data=!3m1!4b1!4m6!3m5!1s0x3bacaf571c96374d:0xf913e267da3a7b0b!8m2!3d11.9674332!4d79.2055324!16s%2Fm%2F02qp0qg",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tirunelveli-tamil-nadu",
+  "type": "city",
+  "name": "Tirunelveli",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.72156,
+  "lng": 77.74218,
+  "originalId": "1353",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tirunelveli,+Tamil+Nadu/@8.7215614,77.7421778,12z/data=!3m1!4b1!4m6!3m5!1s0x3b0411625053c519:0xad791b361b359a4d!8m2!3d8.715018!4d77.765628!16zL20vMDQ4aGhz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tirupathur-tamil-nadu",
+  "type": "city",
+  "name": "Tirupathur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.57042,
+  "lng": 78.64385,
+  "originalId": "1354",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tirupathur,+Tamil+Nadu/@12.5704221,78.6438477,10z/data=!3m1!4b1!4m6!3m5!1s0x3bad000b63b053f3:0x40367a2f90d49234!8m2!3d12.6066135!4d78.6114999!16s%2Fg%2F11fmzcpgl3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tiruppur-tamil-nadu",
+  "type": "city",
+  "name": "Tiruppur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.10858,
+  "lng": 77.36381,
+  "originalId": "1357",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tiruppur,+Tamil+Nadu/@11.1085823,77.3638129,12z/data=!3m1!4b1!4m6!3m5!1s0x3ba907b0424d75b9:0x4750551698a91687!8m2!3d11.1085242!4d77.3410656!16zL20vMDVwZHpq",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thiruttani-tamil-nadu",
+  "type": "city",
+  "name": "Thiruttani",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 13.17379,
+  "lng": 79.60947,
+  "originalId": "1359",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thiruttani,+Tamil+Nadu/@13.1737877,79.6094684,14z/data=!3m1!4b1!4m6!3m5!1s0x3a52a4e88096e81b:0x3f117fe0519ba508!8m2!3d13.1746411!4d79.611721!16zL20vMGJ2Mzhf",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tiruvannamalai-tamil-nadu",
+  "type": "city",
+  "name": "Tiruvannamalai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.24086,
+  "lng": 79.06925,
+  "originalId": "1360",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tiruvannamalai,+Tamil+Nadu/@12.2408568,79.0692527,13z/data=!3m1!4b1!4m6!3m5!1s0x3bacc0852cd3d6cd:0x74002b16e5bac856!8m2!3d12.2252841!4d79.0746957!16s%2Fg%2F11bc5bwkxl",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-cheyyar-tamil-nadu",
+  "type": "city",
+  "name": "Cheyyar",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.66275,
+  "lng": 79.53932,
+  "originalId": "1361",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Cheyyar,+Tamil+Nadu+604407/@12.6627478,79.539318,14z/data=!3m1!4b1!4m6!3m5!1s0x3a52d76570ca83f1:0x4a607a60b20bcff4!8m2!3d12.6618258!4d79.543468!16s%2Fg%2F11clt84hj0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tittakudi-tamil-nadu",
+  "type": "city",
+  "name": "Tittakudi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.40609,
+  "lng": 79.11868,
+  "originalId": "1365",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tittakudi,+Tamil+Nadu+606106/@11.4060895,79.1186757,15z/data=!3m1!4b1!4m6!3m5!1s0x3bab3bf0fe6a3d1d:0x9ba996c2a7393a2f!8m2!3d11.4025102!4d79.1205709!16zL20vMGY2aHIz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ooty-tamil-nadu",
+  "type": "city",
+  "name": "Ooty",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.41185,
+  "lng": 76.69342,
+  "originalId": "1383",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ooty,+Tamil+Nadu/@11.4118526,76.6934216,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba8bd84b5f3d78d:0x179bdb14c93e3f42!8m2!3d11.4102038!4d76.6950324!16s%2Fm%2F012n8khs",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-udumalaipettai-tamil-nadu",
+  "type": "city",
+  "name": "Udumalaipettai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.58074,
+  "lng": 77.25622,
+  "originalId": "1385",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Udumalaipettai,+Tamil+Nadu/@10.5807445,77.2562231,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba9cc53593a4a43:0x2a25be82b1f743e9!8m2!3d10.5854779!4d77.2513453!16zL20vMGY2am5w",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-unnamalaikadai-tamil-nadu",
+  "type": "city",
+  "name": "Unnamalaikadai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.30532,
+  "lng": 77.23646,
+  "originalId": "1397",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Unnamalaikadai,+Tamil+Nadu/@8.305318,77.236462,15z/data=!3m1!4b1!4m6!3m5!1s0x3b0455c030e1c0dd:0xfd53fb7a1e221162!8m2!3d8.3007538!4d77.2369211!16zL20vMGY2a2R6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-usilampatti-tamil-nadu",
+  "type": "city",
+  "name": "Usilampatti",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.96254,
+  "lng": 77.79062,
+  "originalId": "1404",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Usilampatti,+Tamil+Nadu+625532/@9.9625358,77.7906228,15z/data=!3m1!4b1!4m6!3m5!1s0x3b07371f05c880a5:0xe172b9691126c4c9!8m2!3d9.9649231!4d77.788508!16zL20vMGY2a3Fw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-uthamapalayam-tamil-nadu",
+  "type": "city",
+  "name": "Uthamapalayam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.80321,
+  "lng": 77.32991,
+  "originalId": "1405",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Uthamapalayam,+Tamil+Nadu+625533/@9.8032118,77.3299087,15z/data=!3m1!4b1!4m6!3m5!1s0x3b0705a83db75171:0x88f139d030148514!8m2!3d9.8063436!4d77.3294827!16zL20vMGY2a3Jy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-uthiramerur-tamil-nadu",
+  "type": "city",
+  "name": "Uthiramerur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.61487,
+  "lng": 79.75937,
+  "originalId": "1406",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Uthiramerur,+Tamil+Nadu+603406/@12.6148731,79.7593693,15z/data=!3m1!4b1!4m6!3m5!1s0x3a52e0195398d045:0xfbe388f2c6d764b8!8m2!3d12.6148734!4d79.7593693!16zL20vMGY2a3Nz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vadakkuvalliyur-tamil-nadu",
+  "type": "city",
+  "name": "Vadakkuvalliyur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.3927,
+  "lng": 77.58629,
+  "originalId": "1408",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vadakkuvalliyur,+Tamil+Nadu/@8.3926989,77.5862884,13z/data=!3m1!4b1!4m6!3m5!1s0x3b04673f72aa8031:0x90589c5c35f6d1aa!8m2!3d8.3966911!4d77.6065361!16zL20vMGY2bDVt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vadalur-tamil-nadu",
+  "type": "city",
+  "name": "Vadalur",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.56879,
+  "lng": 79.55446,
+  "originalId": "1409",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vadalur,+Tamil+Nadu+607303/@11.5687852,79.5544594,15z/data=!3m1!4b1!4m6!3m5!1s0x3a54b784de470eff:0x81cc3c3ee8089b45!8m2!3d11.5687854!4d79.5544594!16zL20vMGY2bDZu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vadipatti-tamil-nadu",
+  "type": "city",
+  "name": "Vadipatti",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.08321,
+  "lng": 77.96597,
+  "originalId": "1411",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vadipatti,+Tamil+Nadu+625218/@10.0832059,77.9659742,15z/data=!3m1!4b1!4m6!3m5!1s0x3b00b5014b5db9a7:0x474a49e484b54e87!8m2!3d10.0843179!4d77.9610158!16zL20vMGY2bGJo",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-valparai-tamil-nadu",
+  "type": "city",
+  "name": "Valparai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.32697,
+  "lng": 76.9554,
+  "originalId": "1416",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Valparai,+Tamil+Nadu+642127/@10.3269732,76.9553967,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba8279db1aa1b0f:0x86bc2b6e18667469!8m2!3d10.3269734!4d76.9553967!16zL20vMGY2bG55",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vandavasi-tamil-nadu",
+  "type": "city",
+  "name": "Vandavasi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.50524,
+  "lng": 79.60327,
+  "originalId": "1418",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vandavasi,+Tamil+Nadu+604408/@12.5052399,79.6032747,15z/data=!3m1!4b1!4m6!3m5!1s0x3a53242d29a5ea3f:0x6da6e782783e0381!8m2!3d12.5024906!4d79.6026844!16zL20vMDU0NXhy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vaniyambadi-tamil-nadu",
+  "type": "city",
+  "name": "Vaniyambadi",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.67701,
+  "lng": 78.62204,
+  "originalId": "1419",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vaniyambadi,+Tamil+Nadu/@12.6770088,78.6220403,14z/data=!3m1!4b1!4m6!3m5!1s0x3bada9a399f60b0d:0x8ace6dc0bad6c5cc!8m2!3d12.6784319!4d78.6204676!16zL20vMGMybnI3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vedaranyam-tamil-nadu",
+  "type": "city",
+  "name": "Vedaranyam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.37737,
+  "lng": 79.84946,
+  "originalId": "1426",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vedaranyam,+Tamil+Nadu+614810/@10.3773714,79.8494647,15z/data=!3m1!4b1!4m6!3m5!1s0x3aff894a64379663:0xdfaf4c3d08381fa9!8m2!3d10.3773716!4d79.8494647!16zL20vMGY2bWR3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vellakoil-tamil-nadu",
+  "type": "city",
+  "name": "Vellakoil",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 10.94876,
+  "lng": 77.71045,
+  "originalId": "1427",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vellakoil,+Tamil+Nadu+638111/@10.9487623,77.7104535,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba99aeeee830ff3:0x6322e0170be32a96!8m2!3d10.9459068!4d77.7131261!16zL20vMGY2bXJu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vellore-tamil-nadu",
+  "type": "city",
+  "name": "Vellore",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 12.89931,
+  "lng": 79.11834,
+  "originalId": "1428",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vellore,+Tamil+Nadu/@12.8993087,79.1183423,12z/data=!3m1!4b1!4m6!3m5!1s0x3bad38e61fa68ffb:0xbedda6917d262b5e!8m2!3d12.9235541!4d79.1330768!16zL20vMDJxZnk0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vickramasingapuram-tamil-nadu",
+  "type": "city",
+  "name": "Vickramasingapuram",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 8.71332,
+  "lng": 77.38872,
+  "originalId": "1438",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vickramasingapuram,+Tamil+Nadu/@8.7133153,77.38872,15z/data=!3m1!4b1!4m6!3m5!1s0x3b043a02bcbdc303:0xb595b3aae29452f4!8m2!3d8.7178012!4d77.3841197!16zL20vMGY2bmQy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-viluppuram-tamil-nadu",
+  "type": "city",
+  "name": "Viluppuram",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.93368,
+  "lng": 79.49951,
+  "originalId": "1439",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Viluppuram,+Tamil+Nadu/@11.9336767,79.4995086,14z/data=!3m1!4b1!4m6!3m5!1s0x3a5356c0727b6b77:0x2c8815a4b312e5f3!8m2!3d11.9401378!4d79.4861449!16zL20vMGNtbXZo",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-virudhachalam-tamil-nadu",
+  "type": "city",
+  "name": "Virudhachalam",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 11.51609,
+  "lng": 79.32662,
+  "originalId": "1442",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Virudhachalam,+Tamil+Nadu+606001/@11.5160933,79.3266195,15z/data=!3m1!4b1!4m6!3m5!1s0x3bab4a796cb7ceaf:0xe7cd39ca29dbafb1!8m2!3d11.5160935!4d79.3266195!16zL20vMGY2bnBy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Virudhachalam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-virudhunagar-tamil-nadu",
+  "type": "city",
+  "name": "Virudhunagar",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.57344,
+  "lng": 77.95819,
+  "originalId": "1443",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Virudhunagar,+Tamil+Nadu/@9.5734414,77.9581904,13z/data=!3m1!4b1!4m6!3m5!1s0x3b012c93bcb2b013:0xd717404a42ed026e!8m2!3d9.5680116!4d77.9624435!16zL20vMDVuNTJw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Virudhunagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-viswanatham-tamil-nadu",
+  "type": "city",
+  "name": "Viswanatham",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": null,
+  "lat": 9.43131,
+  "lng": 77.80228,
+  "originalId": "1446",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Viswanatham,+Sivakasi,+Tamil+Nadu/@9.4313065,77.802283,16z/data=!3m1!4b1!4m6!3m5!1s0x3b06cecfdb3e653d:0x25d0c8a84af8c362!8m2!3d9.4286588!4d77.7995573!16zL20vMGY2bndf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Viswanatham"
+  },
+  "sample": false
  }
 ]

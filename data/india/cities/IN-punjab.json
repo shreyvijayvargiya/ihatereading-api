@@ -1,0 +1,869 @@
+[
+ {
+  "id": "city-amritsar-punjab",
+  "type": "city",
+  "name": "Amritsar",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.63354,
+  "lng": 74.87012,
+  "originalId": "44",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Amritsar,+Punjab/@31.6335441,74.8701203,12z/data=!3m1!4b1!4m6!3m5!1s0x391964aa569e7355:0xeea2605bee84ef7d!8m2!3d31.6339793!4d74.8722642!16zL20vMDI5a3B5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Amritsar,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-barnala-punjab",
+  "type": "city",
+  "name": "Barnala",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.3667,
+  "lng": 75.54435,
+  "originalId": "87",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Barnala,+Punjab+148101/@30.3667018,75.5443525,14z/data=!3m1!4b1!4m6!3m5!1s0x3910f21485ea741d:0x262904ff63351750!8m2!3d30.3819446!4d75.5467979!16zL20vMGYwYzl4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Barnala,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-batala-punjab",
+  "type": "city",
+  "name": "Batala",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.8186,
+  "lng": 75.20343,
+  "originalId": "89",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Batala,+Punjab/@31.8186009,75.2034261,14z/data=!3m1!4b1!4m6!3m5!1s0x391bc2565c6556b1:0x5597b03d1be5405b!8m2!3d31.8195248!4d75.2035876!16zL20vMDd2NWdo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Batala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bathinda-punjab",
+  "type": "city",
+  "name": "Bathinda",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.20877,
+  "lng": 74.95869,
+  "originalId": "90",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bathinda,+Punjab/@30.2087701,74.9586868,12z/data=!3m1!4b1!4m6!3m5!1s0x39173297173abbcd:0xa00033c0a58a5ac8!8m2!3d30.210994!4d74.9454745!16zL20vMDJzNWsz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bathinda,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dhuri-punjab",
+  "type": "city",
+  "name": "Dhuri",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.37568,
+  "lng": 75.86085,
+  "originalId": "163",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dhuri,+Punjab+148024/@30.3756841,75.860849,14z/data=!3m1!4b1!4m6!3m5!1s0x39105b0ac507db9f:0xabaa53ad9590cba8!8m2!3d30.3692859!4d75.8606548!16zL20vMGRuNTc0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dhuri,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-faridkot-punjab",
+  "type": "city",
+  "name": "Faridkot",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.6755,
+  "lng": 74.74819,
+  "originalId": "175",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Faridkot,+Punjab/@30.6754985,74.7481916,13z/data=!3m1!4b1!4m6!3m5!1s0x391759b7b8b769bd:0x852039c315751a07!8m2!3d30.6774058!4d74.7539266!16s%2Fg%2F11bc57f8z7",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Faridkot,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-fazilka-punjab",
+  "type": "city",
+  "name": "Fazilka",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.40192,
+  "lng": 74.02941,
+  "originalId": "179",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Fazilka,+Punjab+152123/@30.4019228,74.0294114,14z/data=!3m1!4b1!4m6!3m5!1s0x391790807411358b:0x4a7fe151fb3e015d!8m2!3d30.4036478!4d74.0279621!16zL20vMGYxZ3Jt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Fazilka"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ferozepur-cantt-punjab",
+  "type": "city",
+  "name": "Ferozepur Cantt",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.91461,
+  "lng": 74.6159,
+  "originalId": "181",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ferozepur+Cantt,+Punjab/@30.914605,74.615905,14z/data=!3m1!4b1!4m6!3m5!1s0x3919e8380e26bf27:0xef024b3e6cf858f2!8m2!3d30.9107385!4d74.6224755!16zL20vMGYxZ3Zm",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-firozpur-punjab",
+  "type": "city",
+  "name": "Firozpur",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.93194,
+  "lng": 74.62427,
+  "originalId": "182",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Firozpur,+Punjab/@30.9319422,74.6242713,13z/data=!3m1!4b1!4m6!3m5!1s0x3919e837d3c0c5eb:0x40b8914661c171df!8m2!3d30.9331348!4d74.6224755!16zL20vMDgxZjEx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Firozpur,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mandi-gobindgarh-punjab",
+  "type": "city",
+  "name": "Mandi Gobindgarh",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.66736,
+  "lng": 76.29532,
+  "originalId": "192",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mandi+Gobindgarh,+Punjab+147301/@30.6673558,76.2953212,14z/data=!3m1!4b1!4m6!3m5!1s0x39101a60c106367f:0xd1f8938db092c4cf!8m2!3d30.664228!4d76.2913905!16zL20vMGY0eDg5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandi_Gobindgarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gurdaspur-punjab",
+  "type": "city",
+  "name": "Gurdaspur",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 32.04266,
+  "lng": 75.40842,
+  "originalId": "203",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gurdaspur,+Punjab/@32.0426573,75.4084156,14z/data=!3m1!4b1!4m6!3m5!1s0x391b926db4af6e6d:0x2fda9aabada0f98b!8m2!3d32.0413917!4d75.403086!16s%2Fg%2F11bc6lv3z9",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gurdaspur,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-hoshiarpur-punjab",
+  "type": "city",
+  "name": "Hoshiarpur",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.52665,
+  "lng": 75.92029,
+  "originalId": "218",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Hoshiarpur,+Punjab/@31.5266456,75.9202928,13z/data=!3m1!4b1!4m6!3m5!1s0x391ae2d1a5455fb5:0x4d51e31e87ee92da!8m2!3d31.5143178!4d75.911483!16zL20vMDczejQ5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoshiarpur,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jagraon-punjab",
+  "type": "city",
+  "name": "Jagraon",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.791,
+  "lng": 75.47119,
+  "originalId": "229",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jagraon,+Punjab+142026/@30.7909977,75.4711926,14z/data=!3m1!4b1!4m6!3m5!1s0x39109d9b9a6a3257:0xdf3a9c62c027c97d!8m2!3d30.7923337!4d75.4670189!16zL20vMDlqbjln",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jagraon"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jalandhar-cantt-punjab",
+  "type": "city",
+  "name": "Jalandhar Cantt",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.28898,
+  "lng": 75.62071,
+  "originalId": "232",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jalandhar+Cantt,+Jalandhar,+Punjab+144005/@31.2889785,75.6207066,14z/data=!3m1!4b1!4m6!3m5!1s0x391a5be0f6e4a2cd:0x93fe0a8830d35c79!8m2!3d31.2884966!4d75.6203283!16zL20vMGN5ODhr",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jalandhar-punjab",
+  "type": "city",
+  "name": "Jalandhar",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.3224,
+  "lng": 75.57342,
+  "originalId": "233",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jalandhar,+Punjab/@31.3223978,75.5734192,12z/data=!3m1!4b1!4m6!3m5!1s0x391a5a5747a9eb91:0xc74b34c05aa5b4b8!8m2!3d31.3260152!4d75.5761829!16zL20vMDJjYjFq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jalandhar,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kapurthala-punjab",
+  "type": "city",
+  "name": "Kapurthala",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.37652,
+  "lng": 75.39187,
+  "originalId": "518",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kapurthala,+Punjab/@31.3765233,75.3918744,14z/data=!3m1!4b1!4m6!3m5!1s0x391a4854dcaaea2b:0x613bdd0931c8e3c9!8m2!3d31.3722571!4d75.4017654!16zL20vMDZsNGpx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kapurthala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-khanna-punjab",
+  "type": "city",
+  "name": "Khanna",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.70344,
+  "lng": 76.22678,
+  "originalId": "538",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Khanna,+Punjab/@30.7034423,76.2267761,14z/data=!3m1!4b1!4m6!3m5!1s0x3910102a8317bea3:0xcce932b1a3667c8b!8m2!3d30.7070769!4d76.2169907!16s%2Fm%2F03chrz8",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Khanna,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kharar-punjab",
+  "type": "city",
+  "name": "Kharar",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.74677,
+  "lng": 76.65315,
+  "originalId": "540",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kharar,+Punjab+140301/@30.7467653,76.6531527,14z/data=!3m1!4b1!4m6!3m5!1s0x390fe555e7bf2e91:0xffb409b433075d3!8m2!3d30.7498676!4d76.6411094!16zL20vMGY1Nm1m",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kharar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kot-kapura-punjab",
+  "type": "city",
+  "name": "Kot Kapura",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.58235,
+  "lng": 74.81601,
+  "originalId": "551",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kot+Kapura,+Punjab+151204/@30.5823469,74.8160103,14z/data=!3m1!4b1!4m6!3m5!1s0x391751b21cd7963b:0x210983dfccf93487!8m2!3d30.582825!4d74.8150431!16zL20vMGRuNTVz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kot_Kapura"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-longowal-punjab",
+  "type": "city",
+  "name": "Longowal",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.19662,
+  "lng": 75.67936,
+  "originalId": "587",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Longowal,+Punjab+148106/@30.1966237,75.6793642,15z/data=!3m1!4b1!4m6!3m5!1s0x3910ff32b086a77f:0x4a672e03a7d2cd4c!8m2!3d30.2000946!4d75.6755215!16zL20vMGR3NzV0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Longowal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ludhiana-punjab",
+  "type": "city",
+  "name": "Ludhiana",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.90035,
+  "lng": 75.85667,
+  "originalId": "591",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ludhiana,+Punjab/@30.9003452,75.8566733,12z/data=!3m1!4b1!4m6!3m5!1s0x391a837462345a7d:0x681102348ec60610!8m2!3d30.900965!4d75.8572758!16zL20vMDJjN3Ri",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ludhiana,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-malerkotla-punjab",
+  "type": "city",
+  "name": "Malerkotla",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.52735,
+  "lng": 75.88361,
+  "originalId": "628",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Malerkotla,+Punjab+148023/@30.5273468,75.8836078,14z/data=!3m1!4b1!4m6!3m5!1s0x391067c99601339d:0xb329f3e545585a33!8m2!3d30.5245806!4d75.8783443!16zL20vMDVzNmh0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Malerkotla,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-malout-punjab",
+  "type": "city",
+  "name": "Malout",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.19093,
+  "lng": 74.49643,
+  "originalId": "631",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Malout,+Punjab+152107/@30.1909274,74.4964258,14z/data=!3m1!4b1!4m6!3m5!1s0x3917116ad1afa63b:0x1d21521954c5c6f1!8m2!3d30.1890199!4d74.4996955!16zL20vMGY1aHQ4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Malout,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-moga-punjab",
+  "type": "city",
+  "name": "Moga",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.82224,
+  "lng": 75.18793,
+  "originalId": "700",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Moga,+Punjab/@30.8222396,75.1879282,13z/data=!3m1!4b1!4m6!3m5!1s0x391a08620d7489c9:0x17a3d439cd1d10ad!8m2!3d30.8230114!4d75.1734471!16zL20vMGQzbHM1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Moga,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sahibzada-ajit-singh-nagar-punjab",
+  "type": "city",
+  "name": "Sahibzada Ajit Singh Nagar",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.69832,
+  "lng": 76.69738,
+  "originalId": "701",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sahibzada+Ajit+Singh+Nagar,+Punjab/@30.6983214,76.6973804,13z/data=!3m1!4b1!4m6!3m5!1s0x390fee906da6f81f:0x512998f16ce508d8!8m2!3d30.7046486!4d76.7178726!16zL20vMDR0NzI1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sahibzada_Ajit_Singh_Nagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-morinda-punjab",
+  "type": "city",
+  "name": "Morinda",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.79263,
+  "lng": 76.49812,
+  "originalId": "707",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Morinda,+Punjab+140101/@30.7926305,76.4981173,15z/data=!3m1!4b1!4m6!3m5!1s0x390ffda685aa4d49:0x4aad1fbec56611e4!8m2!3d30.791232!4d76.502549!16zL20vMGR0czFi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Morinda"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mukerian-punjab",
+  "type": "city",
+  "name": "Mukerian",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.95186,
+  "lng": 75.62001,
+  "originalId": "717",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mukerian,+Punjab+144211/@31.9518559,75.6200136,14z/data=!3m1!4b1!4m6!3m5!1s0x391b99336ee9ef0b:0x2d0e832e3c1f95cd!8m2!3d31.9501545!4d75.6174525!16zL20vMGY1cDRs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mukerian"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sri-muktsar-sahib-punjab",
+  "type": "city",
+  "name": "Sri Muktsar Sahib",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.47183,
+  "lng": 74.51473,
+  "originalId": "719",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sri+Muktsar+Sahib,+Punjab+152026/@30.4718298,74.5147276,14z/data=!3m1!4b1!4m6!3m5!1s0x391768df2e60fe8b:0x571b6647fca23322!8m2!3d30.4761773!4d74.5121599!16zL20vMGY1cDgw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sri_Muktsar_Sahib"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nabha-punjab",
+  "type": "city",
+  "name": "Nabha",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.37633,
+  "lng": 76.1468,
+  "originalId": "739",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nabha,+Punjab+147201/@30.3763347,76.1467974,14z/data=!3m1!4b1!4m6!3m5!1s0x391039a3f173ff55:0xd3cbaf80556a94e6!8m2!3d30.3730177!4d76.1469551!16zL20vMDhma21x",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nabha,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nakodar-punjab",
+  "type": "city",
+  "name": "Nakodar",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.12565,
+  "lng": 75.48111,
+  "originalId": "761",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nakodar,+Punjab+144040/@31.125654,75.4811111,14z/data=!3m1!4b1!4m6!3m5!1s0x391a69af783a34b5:0x19f0eda5cdcc3017!8m2!3d31.1270186!4d75.4817733!16zL20vMDU2dGRz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nakodar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nangal-punjab",
+  "type": "city",
+  "name": "Nangal",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.3817,
+  "lng": 76.3854,
+  "originalId": "772",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nangal,+Punjab/@31.3817048,76.3853984,14z/data=!3m1!4b1!4m6!3m5!1s0x391acc3ef04b6df1:0x980ff1ab26d05401!8m2!3d31.3832213!4d76.3765753!16zL20vMGQ2bl8x",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nangal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nawanshahr-punjab",
+  "type": "city",
+  "name": "Nawanshahr",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.12432,
+  "lng": 76.11478,
+  "originalId": "799",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nawanshahr,+Punjab+144514/@31.124325,76.114783,14z/data=!3m1!4b1!4m6!3m5!1s0x391abdc68d6a2bff:0x626be8c84ee64252!8m2!3d31.1255583!4d76.118642!16s%2Fg%2F11bc58mhz5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nawanshahr"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pathankot-punjab",
+  "type": "city",
+  "name": "Pathankot",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 32.27032,
+  "lng": 75.65186,
+  "originalId": "896",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pathankot,+Punjab+145001/@32.2703198,75.6518555,14z/data=!3m1!4b1!4m6!3m5!1s0x391c7f5d473c84b3:0x5335739bee705d89!8m2!3d32.2733352!4d75.6522066!16zL20vMDhsXzh6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pathankot,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-patiala-punjab",
+  "type": "city",
+  "name": "Patiala",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.34666,
+  "lng": 76.40905,
+  "originalId": "899",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Patiala,+Punjab/@30.3466551,76.4090539,12z/data=!3m1!4b1!4m6!3m5!1s0x391028935a3313df:0xd5bc56ad3b90bc7f!8m2!3d30.3397809!4d76.3868797!16zL20vMDE4Zzgz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Patiala,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-patran-punjab",
+  "type": "city",
+  "name": "Patran",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 29.95511,
+  "lng": 76.05292,
+  "originalId": "904",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Patran,+Punjab+147105/@29.9551069,76.0529224,14z/data=!3m1!4b1!4m6!3m5!1s0x3911b825113bb703:0x45232965fd71d69d!8m2!3d29.957085!4d76.05234!16zL20vMGY1em0w",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Patran"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-phagwara-punjab",
+  "type": "city",
+  "name": "Phagwara",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.21589,
+  "lng": 75.75885,
+  "originalId": "923",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Phagwara,+Punjab/@31.2158858,75.758852,13z/data=!3m1!4b1!4m6!3m5!1s0x391af4e8654ed27b:0x44f046dd6942ae0d!8m2!3d31.2231589!4d75.7670466!16zL20vMGJnamQ5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Phagwara,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-phillaur-punjab",
+  "type": "city",
+  "name": "Phillaur",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.01432,
+  "lng": 75.78611,
+  "originalId": "926",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Phillaur,+Punjab+144410/@31.0143243,75.7861083,14z/data=!3m1!4b1!4m6!3m5!1s0x391a861e0173b217:0xae53616102954a14!8m2!3d31.0189899!4d75.7879404!16s%2Fg%2F11gl62wj39",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Phillaur,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-qadian-punjab",
+  "type": "city",
+  "name": "Qadian",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.82139,
+  "lng": 75.37822,
+  "originalId": "981",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Qadian,+Punjab+143516/@31.8213948,75.3782218,15z/data=!3m1!4b1!4m6!3m5!1s0x391bbfa98f9bb067:0xd36822b5a23848e0!8m2!3d31.819064!4d75.3791096!16zL20vMDRneXpj",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Qadian"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raikot-punjab",
+  "type": "city",
+  "name": "Raikot",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.64853,
+  "lng": 75.59381,
+  "originalId": "994",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raikot,+Punjab+141109/@30.6485252,75.5938083,14z/data=!3m1!4b1!4m6!3m5!1s0x391085eea7ee5217:0x55337c9d73da5ce7!8m2!3d30.6535618!4d75.5917092!16zL20vMGY2MmN3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Raikot"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajpura-punjab",
+  "type": "city",
+  "name": "Rajpura",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.47892,
+  "lng": 76.59348,
+  "originalId": "1014",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajpura,+Punjab/@30.4789226,76.5934772,13z/data=!3m1!4b1!4m6!3m5!1s0x390fdc7c202e6489:0xf2b1d67562f68349!8m2!3d30.4765796!4d76.5905317!16zL20vMGY2MnFt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajpura"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rampura-phul-punjab",
+  "type": "city",
+  "name": "Rampura Phul",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.27403,
+  "lng": 75.24684,
+  "originalId": "1031",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rampura+Phul,+Punjab/@30.2740261,75.2468401,13z/data=!3m1!4b1!4m6!3m5!1s0x3910c4a116eee22b:0x82b0a16c3795d817!8m2!3d30.2701304!4d75.2398001!16zL20vMGY2MzUy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rampura_Phul"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rupnagar-punjab",
+  "type": "city",
+  "name": "Rupnagar",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.96263,
+  "lng": 76.52467,
+  "originalId": "1079",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rupnagar,+Punjab/@30.9626304,76.5246677,14z/data=!3m1!4b1!4m6!3m5!1s0x390555b542ad06ab:0x6489ccba3c7f2fa7!8m2!3d30.9661003!4d76.5230961!16zL20vMDl0enM1",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-samana-punjab",
+  "type": "city",
+  "name": "Samana",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.15696,
+  "lng": 76.19735,
+  "originalId": "1110",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Samana,+Punjab/@30.1569625,76.1973524,14z/data=!3m1!4b1!4m6!3m5!1s0x3911ccad0b24690d:0xaa035c074d1a9bf3!8m2!3d30.1541376!4d76.1977362!16s%2Fm%2F03bxk05",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sangrur-punjab",
+  "type": "city",
+  "name": "Sangrur",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.24221,
+  "lng": 75.84279,
+  "originalId": "1128",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sangrur,+Punjab/@30.2422132,75.8427858,14z/data=!3m1!4b1!4m6!3m5!1s0x3910510deb4fd6dd:0x72fec26ae33512c8!8m2!3d30.2457963!4d75.8420716!16zL20vMDg1bXNy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sirhind-punjab",
+  "type": "city",
+  "name": "Sirhind",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.61849,
+  "lng": 76.38252,
+  "originalId": "1230",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sirhind,+Punjab+140406/@30.6184865,76.382524,14z/data=!3m1!4b1!4m6!3m5!1s0x39101e9f571e29ed:0xf4625872624ed2c6!8m2!3d30.6245124!4d76.3863018!16zL20vMGY2YjVn",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sunam-udham-singh-wala-punjab",
+  "type": "city",
+  "name": "Sunam Udham Singh Wala",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.12342,
+  "lng": 75.81167,
+  "originalId": "1277",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sunam+Udham+Singh+Wala,+Punjab+148028/@30.1234191,75.8116737,14z/data=!3m1!4b1!4m6!3m5!1s0x391054a8d93b8c2b:0xeaed7c4178929c26!8m2!3d30.1305581!4d75.8013975!16zL20vMGY2Y3cz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-talwara-punjab",
+  "type": "city",
+  "name": "Talwara",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.93064,
+  "lng": 75.89089,
+  "originalId": "1299",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Talwara,+Punjab+144216/@31.9306424,75.89089,15z/data=!3m1!4b1!4m6!3m5!1s0x391b72add44989f3:0xf7ab10580cfb0934!8m2!3d31.9311287!4d75.8940592!16zL20vMGY2ZHB6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tarn-taran-sahib-punjab",
+  "type": "city",
+  "name": "Tarn Taran Sahib",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.45224,
+  "lng": 74.92548,
+  "originalId": "1310",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tarn+Taran+Sahib,+Punjab/@31.4522354,74.9254758,14z/data=!3m1!4b1!4m6!3m5!1s0x3919802983348da5:0x814ba355061d6789!8m2!3d31.4538668!4d74.9267599!16zL20vMDZjNzY4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-urmar-tanda-punjab",
+  "type": "city",
+  "name": "Urmar Tanda",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 31.67482,
+  "lng": 75.63216,
+  "originalId": "1403",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Urmar+Tanda,+Punjab+144204/@31.6748215,75.6321573,14z/data=!3m1!4b1!4m6!3m5!1s0x391ba8cc5b59c363:0x2daa13f3f5c26d00!8m2!3d31.675295!4d75.6339512!16zL20vMGY2a213",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-zira-punjab",
+  "type": "city",
+  "name": "Zira",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.96903,
+  "lng": 74.98624,
+  "originalId": "1478",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Zira,+Punjab/@30.9690345,74.9862447,15z/data=!3m1!4b1!4m6!3m5!1s0x391a1d7528ccf379:0xff8b80d5144946d9!8m2!3d30.9685312!4d74.9880895!16zL20vMGZtOTlx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Zira,_Punjab"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-zirakpur-punjab",
+  "type": "city",
+  "name": "Zirakpur",
+  "aliases": [],
+  "stateId": "IN-punjab",
+  "districtId": null,
+  "lat": 30.65864,
+  "lng": 76.82439,
+  "originalId": "1479",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Zirakpur,+Punjab/@30.658639,76.8243887,14z/data=!3m1!4b1!4m6!3m5!1s0x390feb365ab1fd83:0x4bd8ef389a18e7cc!8m2!3d30.6425496!4d76.8173359!16zL20vMGY2cjIw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Zirakpur"
+  },
+  "sample": false
+ }
+]

@@ -15,6 +15,10 @@ generated: true
 ## Quick facts
 - **Population:** 12,47,953 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
+## Cities in this dataset (3)
+- [Yanam](/cities/city-yanam-puducherry)
+- [Karaikal](/cities/city-karaikal-puducherry)
+- [Mahé](/cities/city-mahe-puducherry)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

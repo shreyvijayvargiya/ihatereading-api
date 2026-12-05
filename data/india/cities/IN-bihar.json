@@ -1,22 +1,1158 @@
 [
  {
+  "id": "city-araria-bihar",
+  "type": "city",
+  "name": "Araria",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.13169,
+  "lng": 87.44546,
+  "originalId": "55",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Araria,+Bihar/@26.1316856,87.4454641,14z/data=!3m1!4b1!4m6!3m5!1s0x39ef8eb5e81b7083:0x2c5f955ef8b784ea!8m2!3d26.1324689!4d87.4528067!16zL20vMDVwbmJz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Araria,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-arrah-bihar",
+  "type": "city",
+  "name": "Arrah",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.55764,
+  "lng": 84.67006,
+  "originalId": "56",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Arrah,+Bihar/@25.5576419,84.6700566,14z/data=!3m1!4b1!4m6!3m5!1s0x398d5f58a0d42be1:0xb802c68a32c1aa04!8m2!3d25.5541358!4d84.6664797!16zL20vMDZ4dmg2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Arrah,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-asarganj-bihar",
+  "type": "city",
+  "name": "Asarganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.14736,
+  "lng": 86.68812,
+  "originalId": "62",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Asarganj,+Bihar+813201/@25.147363,86.6881155,16z/data=!3m1!4b1!4m6!3m5!1s0x39f1bbe7f022ef8f:0x55e232745a444e21!8m2!3d25.1475962!4d86.6875465!16s%2Fg%2F120hnnmv",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Asarganj"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bagaha-bihar",
+  "type": "city",
+  "name": "Bagaha",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 27.1255,
+  "lng": 84.08154,
+  "originalId": "69",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bagaha,+Bihar/@27.1255029,84.0815429,13z/data=!3m1!4b1!4m6!3m5!1s0x39947777f8b27535:0xce546757e2dee9ad!8m2!3d27.1221959!4d84.0722375!16zL20vMGYwOGZo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bagaha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-barh-bihar",
+  "type": "city",
+  "name": "Barh",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.47408,
+  "lng": 85.7067,
+  "originalId": "84",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Barh,+Bihar/@25.4740798,85.7066952,14z/data=!3m1!4b1!4m6!3m5!1s0x39f27bc9c227b881:0x640ed46ff59518fa!8m2!3d25.4722676!4d85.7081842!16zL20vMDliYmR0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Barh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-begusarai-bihar",
+  "type": "city",
+  "name": "Begusarai",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.41787,
+  "lng": 86.12503,
+  "originalId": "91",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Begusarai,+Bihar/@25.4178681,86.1250335,14z/data=!3m1!4b1!4m6!3m5!1s0x39f21acfd71c503d:0xb63ebca77635ae58!8m2!3d25.4181638!4d86.1271542!16zL20vMDRnMGMx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Begusarai,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bettiah-bihar",
+  "type": "city",
+  "name": "Bettiah",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.80087,
+  "lng": 84.51375,
+  "originalId": "96",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bettiah,+Bihar/@26.8008673,84.5137486,14z/data=!3m1!4b1!4m6!3m5!1s0x39936ebc52d7b7fd:0xc4ca14bb8ee79f28!8m2!3d26.8025577!4d84.520147!16zL20vMDVwbnJs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bettiah,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhagalpur-bihar",
+  "type": "city",
+  "name": "Bhagalpur",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.24035,
+  "lng": 86.99181,
+  "originalId": "100",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhagalpur,+Bihar/@25.2403541,86.9918061,13z/data=!3m1!4b1!4m6!3m5!1s0x39f049f79910fbc7:0x9e3efe37aca8e227!8m2!3d25.242453!4d86.9842256!16s%2Fg%2F1pxysx8ng",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhagalpur,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-buxar-bihar",
+  "type": "city",
+  "name": "Buxar",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.57179,
+  "lng": 83.97765,
+  "originalId": "124",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Buxar,+Bihar/@25.57179,83.9776523,14z/data=!3m1!4b1!4m6!3m5!1s0x399275985564a721:0x3c49a62eeb3d93be!8m2!3d25.5647103!4d83.9777482!16s%2Fm%2F027cl9z",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Buxar,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-darbhanga-bihar",
+  "type": "city",
+  "name": "Darbhanga",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.15063,
+  "lng": 85.90318,
+  "originalId": "147",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Darbhanga,+Bihar/@26.1506309,85.9031781,13z/data=!3m1!4b1!4m6!3m5!1s0x39edb835434acdb1:0x70ec31d04822699e!8m2!3d26.1542045!4d85.8918454!16zL20vMDRoYzE2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Darbhanga,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dehri-bihar",
+  "type": "city",
+  "name": "Dehri",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 24.9135,
+  "lng": 84.17629,
+  "originalId": "152",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dehri,+Bihar/@24.9135011,84.1762885,13z/data=!3m1!4b1!4m6!3m5!1s0x398daea6cb84ec61:0xdb566c7ca85caa82!8m2!3d24.9061239!4d84.191193!16zL20vMGYxYzV5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dehri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dumraon-bihar",
+  "type": "city",
+  "name": "Dumraon",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.55799,
+  "lng": 84.1481,
+  "originalId": "168",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dumraon,+Bihar/@25.55799,84.1481001,15z/data=!3m1!4b1!4m6!3m5!1s0x3992788215284d4f:0x5486b28fa068ade5!8m2!3d25.5501128!4d84.1500155!16zL20vMGYxZnQ1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dumraon"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-forbesganj-bihar",
+  "type": "city",
+  "name": "Forbesganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.2986,
+  "lng": 87.26861,
+  "originalId": "183",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pokhar+Basti,+Forbesganj,+Bihar+854318/@26.2986045,87.268613,15z/data=!3m1!4b1!4m6!3m5!1s0x39ef9955ca94dc51:0xb451f994a02322ae!8m2!3d26.2986049!4d87.268613!16zL20vMGYxZ3Zz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Forbesganj"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gaya-bihar",
+  "type": "city",
+  "name": "Gaya",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 24.78332,
+  "lng": 84.98208,
+  "originalId": "188",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gaya,+Bihar/@24.7833162,84.9820808,13z/data=!3m1!4b1!4m6!3m5!1s0x39f32a440a1b3c1f:0xcef6b223bdbf34a6!8m2!3d24.7913957!4d85.0002336!16zL20vMDRyODA2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gaya,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gopalganj-bihar",
+  "type": "city",
+  "name": "Gopalganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.46058,
+  "lng": 84.44025,
+  "originalId": "197",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ward+No.+15,+Gopalganj,+Bihar+841428/@26.4605772,84.4402462,15z/data=!3m1!4b1!4m6!3m5!1s0x39931ace38b4be2b:0xed4849770012e298!8m2!3d26.4605776!4d84.4402462!16zL20vMGJsMzBi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gopalganj,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-hajipur-bihar",
+  "type": "city",
+  "name": "Hajipur",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.68783,
+  "lng": 85.22013,
+  "originalId": "209",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Hajipur,+Bihar/@25.6878277,85.2201292,14z/data=!3m1!4b1!4m6!3m5!1s0x39ed5c1f0e3e9d01:0x34ac550b84f13ad3!8m2!3d25.6924354!4d85.208324!16zL20vMDVwbnJ5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hajipur,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jamalpur-bihar",
+  "type": "city",
+  "name": "Jamalpur",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.31176,
+  "lng": 86.49201,
+  "originalId": "235",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jamalpur,+Bihar+811214/@25.3117648,86.4920139,14z/data=!3m1!4b1!4m6!3m5!1s0x39f1ec6cd21b350f:0x9611f16e589fe6ee!8m2!3d25.3180386!4d86.4934065!16zL20vMDZ6MHl4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jamalpur,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jamui-bihar",
+  "type": "city",
+  "name": "Jamui",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 24.92851,
+  "lng": 86.22392,
+  "originalId": "240",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jamui,+Bihar/@24.9285095,86.2239216,14z/data=!3m1!4b1!4m6!3m5!1s0x39f22a4bc2a74a23:0x90f485e4c6d0eff1!8m2!3d24.9255887!4d86.2258592!16zL20vMDVwbmQ0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jamui"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jehanabad-bihar",
+  "type": "city",
+  "name": "Jehanabad",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.21169,
+  "lng": 84.98957,
+  "originalId": "243",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jehanabad,+Bihar/@25.2116905,84.989569,14z/data=!3m1!4b1!4m6!3m5!1s0x39f2b579d16d21cd:0xa38f8ace26806cfa!8m2!3d25.2132649!4d84.9853322!16zL20vMDNidmp2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jehanabad"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-arwal-sipah-panchayat-bihar",
+  "type": "city",
+  "name": "Arwal Sipah Panchayat",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.24276,
+  "lng": 84.6656,
+  "originalId": "310",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Arwal+Sipah+Panchayat,+Bihar+804401/@25.2427599,84.6655981,15z/data=!3m1!4b1!4m6!3m5!1s0x398d40fff4d1ee23:0x637c5203c2ad2912!8m2!3d25.2427603!4d84.6655981!16s%2Fm%2F05p40p8",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chapra-bihar",
+  "type": "city",
+  "name": "Chapra",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.7806,
+  "lng": 84.74602,
+  "originalId": "385",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chapra,+Bihar/@25.7805956,84.7460246,13z/data=!3m1!4b1!4m6!3m5!1s0x3992bb17fdf6ea1f:0xe3bbfac01f4ab27a!8m2!3d25.7811397!4d84.7543413!16zL20vMDVwbnM4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-katihar-bihar",
+  "type": "city",
+  "name": "Katihar",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.55103,
+  "lng": 87.56887,
+  "originalId": "529",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Katihar,+Bihar/@25.5510336,87.5688708,13z/data=!3m1!4b1!4m6!3m5!1s0x39faa98e3815bc69:0x7415bf2c57ddfb17!8m2!3d25.5540648!4d87.5591073!16zL20vMDVwbmZq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Katihar,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kishanganj-bihar",
+  "type": "city",
+  "name": "Kishanganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.0939,
+  "lng": 87.947,
+  "originalId": "542",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kishanganj,+Bihar+855107/@26.0939021,87.9469978,14z/data=!3m1!4b1!4m6!3m5!1s0x39e516befd097303:0xb171e5facfa2a2d8!8m2!3d26.0982167!4d87.9450379!16zL20vMDVwbmR2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kishanganj,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lakhisarai-bihar",
+  "type": "city",
+  "name": "Lakhisarai",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.17258,
+  "lng": 86.09904,
+  "originalId": "568",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lakhisarai,+Bihar/@25.1725822,86.099042,14z/data=!3m1!4b1!4m6!3m5!1s0x39f2233075850a79:0x3bda95f4b79381ae!8m2!3d25.1571454!4d86.0951592!16zL20vMDVwbmZ3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lakhisarai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lalganj-bihar",
+  "type": "city",
+  "name": "Lalganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.16632,
+  "lng": 80.96561,
+  "originalId": "571",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lalganj,+Uttar+Pradesh+229206/@26.1663187,80.9656119,15z/data=!3m1!4b1!4m6!3m5!1s0x399b82c409ac81f5:0x2cbe1790c948d49a!8m2!3d26.1650564!4d80.9705292!16s%2Fm%2F02p9s43",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lalganj,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-madhepura-bihar",
+  "type": "city",
+  "name": "Madhepura",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.92397,
+  "lng": 86.79464,
+  "originalId": "599",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Madhepura,+Bihar+852113/@25.9239673,86.7946387,15z/data=!3m1!4b1!4m6!3m5!1s0x39ee36d1bffc3331:0x4ceb43c05d2261fb!8m2!3d25.9239677!4d86.7946387!16zL20vMDVwbmg4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Madhepura"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-madhubani-bihar",
+  "type": "city",
+  "name": "Madhubani",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.34603,
+  "lng": 86.0736,
+  "originalId": "600",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Madhubani,+Bihar/@26.3460284,86.0736023,13z/data=!3m1!4b1!4m6!3m5!1s0x39edcd30bc1d5d47:0x8bbe389999d9c709!8m2!3d26.3482938!4d86.0711661!16zL20vMDVwbmc2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Madhubani,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-maharajganj-bihar",
+  "type": "city",
+  "name": "Maharajganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 27.14943,
+  "lng": 83.55359,
+  "originalId": "608",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Maharajganj,+Uttar+Pradesh+273303/@27.1494324,83.5535887,14z/data=!3m1!4b1!4m6!3m5!1s0x3996a9bcad937187:0x50194292f2dc9d6b!8m2!3d27.1446035!4d83.5621737!16s%2Fm%2F02p9s4g",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Maharajganj"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mahnar-bazar-bihar",
+  "type": "city",
+  "name": "Mahnar Bazar",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.60962,
+  "lng": 85.48076,
+  "originalId": "617",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mahnar+Bazar,+Bihar+844506/@25.609622,85.4807568,14z/data=!3m1!4b1!4m6!3m5!1s0x39ed62ce5da93a37:0x59d4ac487259a277!8m2!3d25.6141066!4d85.4865371!16zL20vMGY1Z25w",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahnar_Bazar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-makhdumpur-bihar",
+  "type": "city",
+  "name": "Makhdumpur",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.06655,
+  "lng": 84.97747,
+  "originalId": "621",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Makhdumpur,+Bihar+804422/@25.0665516,84.9774723,15z/data=!3m1!4b1!4m6!3m5!1s0x39f2ccfac3f428e1:0xc7182ea70a547608!8m2!3d25.0655674!4d84.9739521!16zL20vMGY1aDdy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Makhdumpur,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-maner-bihar",
+  "type": "city",
+  "name": "Maner",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.64757,
+  "lng": 84.87521,
+  "originalId": "651",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Maner,+Bihar+801108/@25.6475741,84.8752085,15z/data=!3m1!4b1!4m6!3m5!1s0x3992abbf81f9aeed:0x17cc3505dafabadc!8m2!3d25.6475746!4d84.8752085!16s%2Fm%2F04n1dwj",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Maner,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-manihari-bihar",
+  "type": "city",
+  "name": "Manihari",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.34074,
+  "lng": 87.62769,
+  "originalId": "659",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Manihari,+Bihar+854113/@25.3407365,87.627693,15z/data=!3m1!4b1!4m6!3m5!1s0x39faa40fa7feb711:0xf7debd8a93b1a644!8m2!3d25.3460615!4d87.6226819!16zL20vMGY1azR0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Manihari"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shilowri-bihar",
+  "type": "city",
+  "name": "shilowri",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.96908,
+  "lng": 84.87492,
+  "originalId": "671",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/shilowri,+Bihar/@25.9690796,84.8749208,16z/data=!3m1!4b1!4m6!3m5!1s0x3992ca147dc5abc3:0x8f9f664b4586b79f!8m2!3d25.9701764!4d84.8763365!16zL20vMGY1bDI4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-masaurhi-bihar",
+  "type": "city",
+  "name": "Masaurhi",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.35529,
+  "lng": 85.0324,
+  "originalId": "676",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Masaurhi,+Bihar+804452/@25.3552922,85.0323987,15z/data=!3m1!4b1!4m6!3m5!1s0x39f2b18f933803a5:0x9c3f82a4b76b4f83!8m2!3d25.3512814!4d85.0311411!16zL20vMGY1bGR5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Masaurhi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mirganj-bihar",
+  "type": "city",
+  "name": "Mirganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.3698,
+  "lng": 84.33466,
+  "originalId": "696",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mirganj,+Bihar+841438/@26.3698012,84.3346597,15z/data=!3m1!4b1!4m6!3m5!1s0x3993016b78aa4145:0xfaaae3dad6905642!8m2!3d26.3695853!4d84.3357992!16zL20vMGY1bXRw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mirganj,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mokama-bihar",
+  "type": "city",
+  "name": "Mokama",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.39496,
+  "lng": 85.91781,
+  "originalId": "702",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mokama,+Mokameh+Khas,+Bihar+803302/@25.3949576,85.9178054,16z/data=!3m1!4b1!4m6!3m5!1s0x39f26d39c9084407:0xa2fd3945c00963a0!8m2!3d25.3983988!4d85.9158262!16zL20vMGY1bjhq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mokama"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-motihari-bihar",
+  "type": "city",
+  "name": "Motihari",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.63618,
+  "lng": 84.92027,
+  "originalId": "710",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Motihari,+Bihar/@26.6361762,84.9202742,13z/data=!3m1!4b1!4m6!3m5!1s0x399334f786408169:0x94579e553aba3627!8m2!3d26.6438482!4d84.9040337!16zL20vMDVwbnQ5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Motihari,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-motipur-bihar",
+  "type": "city",
+  "name": "Motipur",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.25549,
+  "lng": 85.16278,
+  "originalId": "711",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Motipur,+Bihar+843111/@26.2554933,85.1627812,15z/data=!3m1!4b1!4m6!3m5!1s0x39ed2690a5e1374b:0x3f9481b092648cb6!8m2!3d26.2525481!4d85.1608985!16s%2Fg%2F11bc62fsfj",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Motipur,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-munger-bihar",
+  "type": "city",
+  "name": "Munger",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.37101,
+  "lng": 86.47344,
+  "originalId": "727",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Munger,+Bihar/@25.3710093,86.4734434,14z/data=!3m1!4b1!4m6!3m5!1s0x39f1eee66aa3ebc7:0x1bcf4fdc391adc06!8m2!3d25.3707993!4d86.4733903!16zL20vMDVwbmdr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Munger"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-murliganj-bihar",
+  "type": "city",
+  "name": "Murliganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.89925,
+  "lng": 86.99402,
+  "originalId": "728",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Murliganj,+Bihar+852122/@25.8992537,86.9940161,15z/data=!3m1!4b1!4m6!3m5!1s0x39efcea48916b24f:0x82ef83105076a86a!8m2!3d25.901024!4d86.9949372!16zL20vMGY1cHlr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Murliganj"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-muzaffarpur-bihar",
+  "type": "city",
+  "name": "Muzaffarpur",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.12045,
+  "lng": 85.38634,
+  "originalId": "735",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Muzaffarpur,+Bihar/@26.1204507,85.3863369,13z/data=!3m1!4b1!4m6!3m5!1s0x39ed10e8a3175529:0x7c2d919680f759d!8m2!3d26.1196607!4d85.390982!16zL20vMDVwbmht",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Muzaffarpur,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-narkatiaganj-bihar",
+  "type": "city",
+  "name": "Narkatiaganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 27.10635,
+  "lng": 84.47499,
+  "originalId": "781",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Narkatiaganj,+Bihar+845455/@27.1063457,84.4749925,15z/data=!3m1!4b1!4m6!3m5!1s0x39949d1f071072ff:0xfaf1b0fbf8316500!8m2!3d27.1063462!4d84.4749925!16zL20vMGY1c2tu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Narkatiaganj"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-naugachhia-bihar",
+  "type": "city",
+  "name": "Naugachhia",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.38865,
+  "lng": 87.10298,
+  "originalId": "792",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Naugachhia,+Bihar+853204/@25.3886478,87.102983,15z/data=!3m1!4b1!4m6!3m5!1s0x39f03ba25d0cd473:0x6457255da78ccc97!8m2!3d25.387344!4d87.0979867!16zL20vMGY1dDIy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Naugachhia"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nawada-bihar",
+  "type": "city",
+  "name": "Nawada",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 24.89058,
+  "lng": 85.53474,
+  "originalId": "798",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nawada,+Bihar/@24.8905787,85.5347443,13z/data=!3m1!4b1!4m6!3m5!1s0x39f2fe5d0812fb2f:0xb560f149532c9e56!8m2!3d24.8866859!4d85.5434572!16zL20vMDVwbmh6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nawada"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nokha-bihar",
+  "type": "city",
+  "name": "Nokha",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 27.55303,
+  "lng": 73.47235,
+  "originalId": "822",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nokha,+Rajasthan+334803/@27.5530324,73.4723528,14z/data=!3m1!4b1!4m6!3m5!1s0x396aa9e6e10c0d53:0xe41ca0ff48b5976a!8m2!3d27.5577947!4d73.4739666!16zL20vMGY1dmdi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nokha"
+  },
+  "sample": false
+ },
+ {
   "id": "city-patna-bihar",
   "type": "city",
   "name": "Patna",
   "aliases": [],
   "stateId": "IN-bihar",
-  "districtId": "dist-patna-bihar",
-  "lat": 25.59,
-  "lng": 85.14,
-  "originalId": "S011",
+  "districtId": null,
+  "lat": 25.60804,
+  "lng": 85.14304,
+  "originalId": "900",
   "original": {
-   "id": "S011",
-   "city": "Patna",
-   "state": "Bihar",
-   "district": "Patna",
-   "latitude": "25.59",
-   "longitude": "85.14"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Patna,+Bihar/@25.6080374,85.1430429,12z/data=!3m1!4b1!4m6!3m5!1s0x39f29937c52d4f05:0x831a0e05f607b270!8m2!3d25.5940947!4d85.1375645!16zL20vMDI3d3Zi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Patna,_Bihar"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-piro-bihar",
+  "type": "city",
+  "name": "Piro",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.32789,
+  "lng": 84.40302,
+  "originalId": "941",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Piro,+Bihar/@25.3278896,84.4030236,15z/data=!3m1!4b1!4m6!3m5!1s0x398d705117b2cb69:0x48a7aee917f5d4d2!8m2!3d25.3258049!4d84.4015075!16s%2Fm%2F026_qc5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Piro,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-purnia-bihar",
+  "type": "city",
+  "name": "Purnia",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.77572,
+  "lng": 87.47912,
+  "originalId": "973",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Purnia,+Bihar/@25.7757221,87.4791151,14z/data=!3m1!4b1!4m6!3m5!1s0x39eff97656feec5f:0xc57dda35d9a83807!8m2!3d25.7771391!4d87.4752551!16zL20vMDdnMjY0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Purnia,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rafiganj-bihar",
+  "type": "city",
+  "name": "Rafiganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 24.82098,
+  "lng": 84.63846,
+  "originalId": "986",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rafiganj,+Bihar+824125/@24.8209769,84.6384573,15z/data=!3m1!4b1!4m6!3m5!1s0x398d20738f72b0fb:0x80a1d6d90f847950!8m2!3d24.8184507!4d84.6343104!16zL20vMGY2MjRf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rafiganj,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajgir-bihar",
+  "type": "city",
+  "name": "Rajgir",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.01121,
+  "lng": 85.42407,
+  "originalId": "1010",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajgir,+Bihar+803116/@25.0112116,85.4240701,13z/data=!3m1!4b1!4m6!3m5!1s0x39f2eff4cd5ebae5:0xb1784d0c433cd2b7!8m2!3d25.0261746!4d85.4173739!16zL20vMDN0aHlx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajgir,_Bihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ramnagar-bihar",
+  "type": "city",
+  "name": "Ramnagar",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 29.39751,
+  "lng": 79.12372,
+  "originalId": "1026",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ramnagar,+Uttarakhand+244715/@29.3975143,79.1237163,15z/data=!3m1!4b1!4m6!3m5!1s0x390a139dca30a92d:0x61ad11a71c820859!8m2!3d29.3947643!4d79.1264997!16zL20vMGt3Nzdo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramnagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raxaul-bihar",
+  "type": "city",
+  "name": "Raxaul",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.98057,
+  "lng": 84.84654,
+  "originalId": "1055",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raxaul,+Bihar/@26.9805737,84.8465377,14z/data=!3m1!4b1!4m6!3m5!1s0x3993515252feb2fb:0x98334e294cd62157!8m2!3d26.9797677!4d84.8515804!16zL20vMGYyOF81",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-revelganj-bihar",
+  "type": "city",
+  "name": "Revelganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.76545,
+  "lng": 84.67552,
+  "originalId": "1065",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Revelganj,+Bihar/@25.7654475,84.6755178,13z/data=!3m1!4b1!4m6!3m5!1s0x3992bd0fbc1da1d5:0xcbd8e51c37e85c1b!8m2!3d25.7609295!4d84.6740642!16zL20vMGY2NDBt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rosera-bihar",
+  "type": "city",
+  "name": "Rosera",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.75494,
+  "lng": 86.0308,
+  "originalId": "1075",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rosera,+Bihar+848210/@25.7549364,86.0307995,14z/data=!3m1!4b1!4m6!3m5!1s0x39edf19cf276d7b7:0xdeb0b5414656e5a5!8m2!3d25.7567857!4d86.0274622!16zL20vMGY2NDlf",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-saharsa-bihar",
+  "type": "city",
+  "name": "Saharsa",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.8787,
+  "lng": 86.59975,
+  "originalId": "1093",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Saharsa,+Bihar/@25.8787017,86.5997516,13z/data=!3m1!4b1!4m6!3m5!1s0x39ee3d95ae7b8dcf:0x90bcd0f521fe86e5!8m2!3d25.8773651!4d86.5927887!16zL20vMDVwbmtw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-samastipur-bihar",
+  "type": "city",
+  "name": "Samastipur",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.85603,
+  "lng": 85.78682,
+  "originalId": "1111",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Samastipur,+Bihar+848101/@25.8560267,85.7868233,15z/data=!3m1!4b1!4m6!3m5!1s0x39ed9090fb42bddd:0x67bcdbb585743bbd!8m2!3d25.8560271!4d85.7868233!16zL20vMDVwbmww",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sasaram-bihar",
+  "type": "city",
+  "name": "Sasaram",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 24.95286,
+  "lng": 84.00896,
+  "originalId": "1138",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sasaram,+Bihar/@24.9528597,84.0089583,14z/data=!3m1!4b1!4m6!3m5!1s0x398db0cc8035805f:0x186db1ffca1ea333!8m2!3d24.9538803!4d84.0142866!16zL20vMDVsMjds",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sheikhpura-bihar",
+  "type": "city",
+  "name": "Sheikhpura",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.13849,
+  "lng": 85.85004,
+  "originalId": "1177",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sheikhpura,+Bihar+811105/@25.1384858,85.8500432,15z/data=!3m1!4b1!4m6!3m5!1s0x39f241577b68efe3:0xba1bf1c5da27bbcd!8m2!3d25.1391653!4d85.8392151!16zL20vMDVwbmxx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sheohar-bihar",
+  "type": "city",
+  "name": "Sheohar",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.51428,
+  "lng": 85.29442,
+  "originalId": "1181",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sheohar,+Bihar+843329/@26.5142823,85.2944184,16z/data=!3m1!4b1!4m6!3m5!1s0x39ece7c4f0ba8c81:0x45ca2b8674957dba!8m2!3d26.5145872!4d85.2942313!16zL20vMDVwbmxj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sherghati-bihar",
+  "type": "city",
+  "name": "Sherghati",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 24.56392,
+  "lng": 84.79306,
+  "originalId": "1183",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sherghati,+Bihar+824211/@24.5639173,84.7930608,14z/data=!3m1!4b1!4m6!3m5!1s0x398ccf6963c174d1:0x2fac6c447a00e13f!8m2!3d24.5595131!4d84.7994271!16zL20vMGMxenNz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-silao-bihar",
+  "type": "city",
+  "name": "Silao",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.08317,
+  "lng": 85.4296,
+  "originalId": "1216",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Silao,+Bihar+803117/@25.0831694,85.4296017,16z/data=!3m1!4b1!4m6!3m5!1s0x39f2ee2f809a30a9:0xaf3fa141cf669c66!8m2!3d25.0816948!4d85.42853!16zL20vMDdyc2Y5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sitamarhi-bihar",
+  "type": "city",
+  "name": "Sitamarhi",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.58156,
+  "lng": 85.50271,
+  "originalId": "1239",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sitamarhi,+Bihar/@26.5815622,85.502714,14z/data=!3m1!4b1!4m6!3m5!1s0x39ecf0d7d039429d:0x25381a43016ecd04!8m2!3d26.5886976!4d85.5012971!16zL20vMDNfbndf",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-siwan-bihar",
+  "type": "city",
+  "name": "Siwan",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.22282,
+  "lng": 84.35982,
+  "originalId": "1245",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Siwan,+Bihar/@26.2228182,84.3598212,14z/data=!3m1!4b1!4m6!3m5!1s0x3992fc0166e38983:0x623c6c1cb7d5211f!8m2!3d26.2243204!4d84.3599953!16zL20vMDgwZjh0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sonepur-bihar",
+  "type": "city",
+  "name": "Sonepur",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 20.84394,
+  "lng": 83.90286,
+  "originalId": "1252",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sonepur,+Odisha/@20.8439422,83.9028579,15z/data=!3m1!4b1!4m6!3m5!1s0x3a23e79b78a49e59:0x82bbced0e562f35!8m2!3d20.8410126!4d83.8973977!16zL20vMDduN3Jm",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sugauli-bihar",
+  "type": "city",
+  "name": "Sugauli",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.74507,
+  "lng": 84.7358,
+  "originalId": "1268",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sugauli,+Bihar/@26.7450722,84.735799,13z/data=!3m1!4b1!4m6!3m5!1s0x399347021bb465af:0x7217b466bec38d69!8m2!3d26.7584464!4d84.7420032!16s%2Fm%2F0g5spf9",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sultanganj-bihar",
+  "type": "city",
+  "name": "Sultanganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.24213,
+  "lng": 86.7438,
+  "originalId": "1272",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sultanganj,+Bihar+813213/@25.2421345,86.7437975,14z/data=!3m1!4b1!4m6!3m5!1s0x39f1b7fe715e97a7:0x221c47e081fcfbaf!8m2!3d25.2401294!4d86.7404395!16zL20vMGY2Y3I5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-supaul-bihar",
+  "type": "city",
+  "name": "Supaul",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 26.12337,
+  "lng": 86.60451,
+  "originalId": "1280",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Supaul,+Bihar+852131/@26.1233713,86.6045134,15z/data=!3m1!4b1!4m6!3m5!1s0x39ee420d81dec4f3:0xf98cd033dbf39432!8m2!3d26.1233718!4d86.6045134!16zL20vMDVwbm0x",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-warisaliganj-bihar",
+  "type": "city",
+  "name": "Warisaliganj",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": null,
+  "lat": 25.00861,
+  "lng": 85.63757,
+  "originalId": "1462",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Warisaliganj,+Bihar+805130/@25.0086148,85.6375695,14z/data=!3m1!4b1!4m6!3m5!1s0x39f2579a1e854917:0x1487d95e274bbfe0!8m2!3d25.0125217!4d85.6383484!16zL20vMGY2cGpw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Warisaliganj"
+  },
+  "sample": false
  }
 ]

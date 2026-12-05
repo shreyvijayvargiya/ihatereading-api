@@ -1,22 +1,1175 @@
 [
  {
+  "id": "city-adalaj-gujarat",
+  "type": "city",
+  "name": "Adalaj",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.17134,
+  "lng": 72.57892,
+  "originalId": "16",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Adalaj,+Gujarat+382421/@23.1713414,72.5789199,15z/data=!3m1!4b1!4m6!3m5!1s0x395c29db1c848045:0x7154d15ddf63b270!8m2!3d23.1667043!4d72.58095!16zL20vMGRfcHEy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Adalaj"
+  },
+  "sample": false
+ },
+ {
   "id": "city-ahmedabad-gujarat",
   "type": "city",
   "name": "Ahmedabad",
   "aliases": [],
   "stateId": "IN-gujarat",
-  "districtId": "dist-ahmedabad-gujarat",
-  "lat": 23.02,
-  "lng": 72.57,
-  "originalId": "S007",
+  "districtId": null,
+  "lat": 23.02024,
+  "lng": 72.57974,
+  "originalId": "26",
   "original": {
-   "id": "S007",
-   "city": "Ahmedabad",
-   "state": "Gujarat",
-   "district": "Ahmedabad",
-   "latitude": "23.02",
-   "longitude": "72.57"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ahmedabad,+Gujarat/@23.0202434,72.5797426,11z/data=!3m1!4b1!4m6!3m5!1s0x395e848aba5bd449:0x4fcedd11614f6516!8m2!3d23.022505!4d72.5713621!16zL20vMDFkODhj",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ahmedabad,_Gujarat"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-amreli-gujarat",
+  "type": "city",
+  "name": "Amreli",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.5994,
+  "lng": 71.22105,
+  "originalId": "43",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Amreli,+Gujarat+365601/@21.5993963,71.2210508,14z/data=!3m1!4b1!4m6!3m5!1s0x395880c72d516845:0x4e950cffb505bb12!8m2!3d21.6015242!4d71.2203555!16zL20vMDhzXzM0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Amreli"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-anjar-gujarat",
+  "type": "city",
+  "name": "Anjar",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.11924,
+  "lng": 70.02819,
+  "originalId": "51",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Anjar,+Gujarat+370110/@23.1192439,70.0281907,14z/data=!3m1!4b1!4m6!3m5!1s0x3950c0b4b1cbc21f:0xd09bb95bbeff6aba!8m2!3d23.1166716!4d70.0281023!16zL20vMDRzZjZn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Anjar,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ankleshwar-gujarat",
+  "type": "city",
+  "name": "Ankleshwar",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.62676,
+  "lng": 73.01946,
+  "originalId": "52",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ankleshwar,+Gujarat/@21.6267627,73.019456,13z/data=!3m1!4b1!4m6!3m5!1s0x3be023c4bdb37025:0x3412fc29e488a375!8m2!3d21.6264236!4d73.0151984!16zL20vMDJzd2N4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ankleshwar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bharuch-gujarat",
+  "type": "city",
+  "name": "Bharuch",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.72706,
+  "lng": 73.00363,
+  "originalId": "103",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bharuch,+Gujarat/@21.7270585,73.0036299,13z/data=!3m1!4b1!4m6!3m5!1s0x3be020a2b22ac421:0xa4116c424622fd2a!8m2!3d21.7051358!4d72.9958748!16zL20vMDMwOTI4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bharuch,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhavnagar-gujarat",
+  "type": "city",
+  "name": "Bhavnagar",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.76529,
+  "lng": 72.16232,
+  "originalId": "105",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhavnagar,+Gujarat/@21.7652893,72.1623232,13z/data=!3m1!4b1!4m6!3m5!1s0x395f5081abb84e2f:0xf676d64c6e13716c!8m2!3d21.7644725!4d72.1519304!16zL20vMDRwbHky",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhavnagar,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhuj-gujarat",
+  "type": "city",
+  "name": "Bhuj",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.25074,
+  "lng": 69.66892,
+  "originalId": "116",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhuj,+Gujarat/@23.2507395,69.6689201,13z/data=!3m1!4b1!4m6!3m5!1s0x3950e209000b6f17:0x7077f358af0774a6!8m2!3d23.2419997!4d69.6669324!16zL20vMDQ1ZDdq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhuj"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-deesa-gujarat",
+  "type": "city",
+  "name": "Deesa",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 24.25388,
+  "lng": 72.1918,
+  "originalId": "150",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Deesa,+Gujarat+385535/@24.2538812,72.1918026,14z/data=!3m1!4b1!4m6!3m5!1s0x395cbcfdb6d1fd5b:0x667f643c949708e3!8m2!3d24.2585055!4d72.1906739!16zL20vMGYxYzR4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Deesa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dhoraji-gujarat",
+  "type": "city",
+  "name": "Dhoraji",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.72874,
+  "lng": 70.46028,
+  "originalId": "160",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dhoraji,+Gujarat/@21.7287447,70.460279,14z/data=!3m1!4b1!4m6!3m5!1s0x39581e16560474af:0x3bd763433745a173!8m2!3d21.7398165!4d70.4491417!16zL20vMGYxZHg0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dhoraji"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gandhinagar-gujarat",
+  "type": "city",
+  "name": "Gandhinagar",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.22071,
+  "lng": 72.64555,
+  "originalId": "185",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gandhinagar,+Gujarat/@23.2207097,72.6455481,13z/data=!3m1!4b1!4m6!3m5!1s0x395c2b987c6d6809:0xf86f06a7873e0391!8m2!3d23.2156354!4d72.6369415!16zL20vMDFkM213",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gandhinagar,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-godhra-gujarat",
+  "type": "city",
+  "name": "Godhra",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.7844,
+  "lng": 73.62479,
+  "originalId": "193",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Godhra,+Gujarat/@22.784396,73.624793,14z/data=!3m1!4b1!4m6!3m5!1s0x39609a4e398e5463:0x950bf4526c2cb4c8!8m2!3d22.7788044!4d73.6142795!16zL20vMDNmYjVu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Godhra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jamnagar-gujarat",
+  "type": "city",
+  "name": "Jamnagar",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.4741,
+  "lng": 70.0543,
+  "originalId": "238",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jamnagar,+Gujarat/@22.4740999,70.0543006,12z/data=!3m1!4b1!4m6!3m5!1s0x3957154934c04597:0xe8b7dd81a49b75ca!8m2!3d22.4707019!4d70.05773!16zL20vMDRfNXlf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jamnagar,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kapadvanj-gujarat",
+  "type": "city",
+  "name": "Kapadvanj",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.01689,
+  "lng": 73.0752,
+  "originalId": "517",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kapadvanj,+Gujarat+387620/@23.0168949,73.0752035,14z/data=!3m1!4b1!4m6!3m5!1s0x395e6d58936de175:0xb72304f8191d7c71!8m2!3d23.0200163!4d73.0700421!16zL20vMGY1NDZ2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kapadvanj"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-keshod-gujarat",
+  "type": "city",
+  "name": "Keshod",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.30047,
+  "lng": 70.25365,
+  "originalId": "534",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Keshod,+Gujarat+362220/@21.30047,70.2536506,14z/data=!3m1!4b1!4m6!3m5!1s0x3bfd50a24eaded65:0x1eec6354fd65b4b8!8m2!3d21.3011821!4d70.2498866!16zL20vMGY1NXY3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Keshod"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-khambhat-gujarat",
+  "type": "city",
+  "name": "Khambhat",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.32102,
+  "lng": 72.63153,
+  "originalId": "536",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Khambhat,+Gujarat/@22.3210165,72.6315258,14z/data=!3m1!4b1!4m6!3m5!1s0x395f06a6b5ea46af:0x4dec950277e0854d!8m2!3d22.3180817!4d72.6189845!16zL20vMDV0dzJw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Khambhat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-limbdi-gujarat",
+  "type": "city",
+  "name": "Limbdi",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.56826,
+  "lng": 71.80228,
+  "originalId": "581",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Limbdi,+Gujarat+363421/@22.5682622,71.8022818,14z/data=!3m1!4b1!4m6!3m5!1s0x3959305518234c5f:0xaa1f2b4b12ab4753!8m2!3d22.5687621!4d71.801943!16zL20vMDR5ZmNx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Limbdi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lunawada-gujarat",
+  "type": "city",
+  "name": "Lunawada",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.13001,
+  "lng": 73.61087,
+  "originalId": "593",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Voharwad,+Lunawada,+Gujarat+389230/@23.1300106,73.61087,15z/data=!3m1!4b1!4m6!3m5!1s0x3960afab35e3d779:0x2ec65b1e01a44790!8m2!3d23.130011!4d73.61087!16zL20vMDl2eWhr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lunawada"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mahemdavad-gujarat",
+  "type": "city",
+  "name": "Mahemdavad",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.81107,
+  "lng": 72.75048,
+  "originalId": "613",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mahemdavad,+Gujarat+387130/@22.8110742,72.7504777,14z/data=!3m1!4b1!4m6!3m5!1s0x395e6063c0bd21fd:0x62a7332fc1aa4864!8m2!3d22.8255649!4d72.7570789!16zL20vMGY1Z2p4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahemdavad"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mehsana-gujarat",
+  "type": "city",
+  "name": "Mehsana",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.58987,
+  "lng": 72.38298,
+  "originalId": "615",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mehsana,+Gujarat/@23.589872,72.3829789,13z/data=!3m1!4b1!4m6!3m5!1s0x395c422caf789ef5:0x170bbc90b8be8bdc!8m2!3d23.5879607!4d72.3693252!16zL20vMDRwa3R6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mehsana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mahuva-gujarat",
+  "type": "city",
+  "name": "Mahuva",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.08737,
+  "lng": 71.75965,
+  "originalId": "618",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mahuva,+Gujarat+364290/@21.0873717,71.7596484,14z/data=!3m1!4b1!4m6!3m5!1s0x3be224d58c3b1179:0x8dde306fade682f7!8m2!3d21.0921598!4d71.7704631!16zL20vMGY1Z3du",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahuva"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-manavadar-gujarat",
+  "type": "city",
+  "name": "Manavadar",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.49524,
+  "lng": 70.13758,
+  "originalId": "636",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Manavadar,+Gujarat+362630/@21.4952384,70.1375769,14z/data=!3m1!4b1!4m6!3m5!1s0x3957e6ad57f6ed83:0xb47b973c83162356!8m2!3d21.493179!4d70.1366499!16s%2Fm%2F025t0k1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Manavadar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mandvi-gujarat",
+  "type": "city",
+  "name": "Mandvi",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.83999,
+  "lng": 69.36282,
+  "originalId": "648",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mandvi,+Gujarat+370465/@22.8399907,69.3628196,14z/data=!3m1!4b1!4m6!3m5!1s0x3951343013ba3e0b:0x82bab0ffed3de10f!8m2!3d22.833334!4d69.3554783!16zL20vMDU1NHMz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandvi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mangrol-gujarat",
+  "type": "city",
+  "name": "Mangrol",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.11785,
+  "lng": 70.11522,
+  "originalId": "656",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mangrol,+Gujarat/@21.1178547,70.1152235,14z/data=!3m1!4b1!4m6!3m5!1s0x3bfd417d586d07cb:0x7693e30eff476757!8m2!3d21.1225405!4d70.1168209!16zL20vMGY1azJx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangrol,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mansa-gujarat",
+  "type": "city",
+  "name": "Mansa",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 29.99902,
+  "lng": 75.39992,
+  "originalId": "663",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mansa,+Punjab+151505/@29.9990193,75.3999209,14z/data=!3m1!4b1!4m6!3m5!1s0x3911192957c7b6b9:0x4b08cdb2f5434ebe!8m2!3d29.9995069!4d75.3936808!16zL20vMDdqeTh2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mansa,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-modasa-gujarat",
+  "type": "city",
+  "name": "Modasa",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.46249,
+  "lng": 73.30045,
+  "originalId": "698",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Modasa,+Gujarat+383315/@23.4624878,73.3004506,14z/data=!3m1!4b1!4m6!3m5!1s0x395df035f8e1c0eb:0x658fe8b26fb2369b!8m2!3d23.464311!4d73.2987578!16zL20vMDV0bjRt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Modasa,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-morbi-gujarat",
+  "type": "city",
+  "name": "Morbi",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.80498,
+  "lng": 70.8568,
+  "originalId": "709",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Morbi,+Gujarat/@22.8049781,70.8567953,13z/data=!3m1!4b1!4m6!3m5!1s0x39598cd96ce15487:0x294863999340c94e!8m2!3d22.8251874!4d70.8490809!16zL20vMDhnY2d5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Morbi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nadiad-gujarat",
+  "type": "city",
+  "name": "Nadiad",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.69581,
+  "lng": 72.85873,
+  "originalId": "741",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nadiad,+Gujarat/@22.6958139,72.8587262,13z/data=!3m1!4b1!4m6!3m5!1s0x395e5b060b242c55:0xc415d383e5344e08!8m2!3d22.6915853!4d72.8633635!16zL20vMDJzYzEx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nadiad,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-navsari-gujarat",
+  "type": "city",
+  "name": "Navsari",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 20.94442,
+  "lng": 72.94472,
+  "originalId": "796",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Navsari,+Gujarat/@20.9444242,72.944716,13z/data=!3m1!4b1!4m6!3m5!1s0x3be0f795909b2c77:0x1494cfa5f558f3dd!8m2!3d20.9467019!4d72.9520348!16s%2Fm%2F025slrv",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Navsari,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-padra-gujarat",
+  "type": "city",
+  "name": "Padra",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.24255,
+  "lng": 73.08285,
+  "originalId": "843",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Padra,+Gujarat+391440/@22.2425461,73.0828517,15z/data=!3m1!4b1!4m6!3m5!1s0x395fb87e03b10aeb:0x3ceda32018c5dd51!8m2!3d22.2411608!4d73.085595!16zL20vMDl2cnQ3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Padra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palanpur-gujarat",
+  "type": "city",
+  "name": "Palanpur",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 24.17353,
+  "lng": 72.43131,
+  "originalId": "852",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palanpur,+Gujarat+385001/@24.1735289,72.4313137,13z/data=!3m1!4b1!4m6!3m5!1s0x395ce9433aa83189:0x36a408833757b857!8m2!3d24.1724338!4d72.434581!16zL20vMDZyOWc3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palanpur,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palitana-gujarat",
+  "type": "city",
+  "name": "Palitana",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.52385,
+  "lng": 71.82441,
+  "originalId": "858",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palitana,+Gujarat+364270/@21.5238466,71.8244076,14z/data=!3m1!4b1!4m6!3m5!1s0x3be206940dd2779f:0xce74ddd24575d861!8m2!3d21.5346305!4d71.8274846!16zL20vMDY2MjRf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palitana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-killa-pardi-gujarat",
+  "type": "city",
+  "name": "Killa-pardi",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 20.51566,
+  "lng": 72.94878,
+  "originalId": "886",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Killa-pardi,+Gujarat+396125/@20.5156556,72.9487842,14z/data=!3m1!4b1!4m6!3m5!1s0x3be0c47ea26447ff:0xc5abf864b23ca9b9!8m2!3d20.5124532!4d72.947993!16zL20vMDl4cXMw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-patan-gujarat",
+  "type": "city",
+  "name": "Patan",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.84818,
+  "lng": 72.12233,
+  "originalId": "894",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Patan,+Gujarat/@23.8481837,72.1223259,14z/data=!3m1!4b1!4m6!3m5!1s0x395c87925f115695:0x6f1db1097c4ff9ce!8m2!3d23.8500156!4d72.1210274!16zL20vMDRyMjR4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Patan,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-petlad-gujarat",
+  "type": "city",
+  "name": "Petlad",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.48166,
+  "lng": 72.80717,
+  "originalId": "922",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Petlad,+Gujarat/@22.4816588,72.807169,14z/data=!3m1!4b1!4m6!3m5!1s0x395e549cb23e779d:0xd649903e308644ab!8m2!3d22.4836145!4d72.801351!16zL20vMGY1X2t4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Petlad"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-porbandar-gujarat",
+  "type": "city",
+  "name": "Porbandar",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.63546,
+  "lng": 69.63029,
+  "originalId": "951",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Porbandar,+Gujarat/@21.6354606,69.6302858,13z/data=!3m1!4b1!4m6!3m5!1s0x3956345051c2f8e5:0x9e2165b8de9bd8ca!8m2!3d21.6416979!4d69.6293059!16zL20vMDI2eWZt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Porbandar,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-radhanpur-gujarat",
+  "type": "city",
+  "name": "Radhanpur",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.82616,
+  "lng": 71.61363,
+  "originalId": "984",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Radhanpur,+Gujarat+385340/@23.8261585,71.6136288,14z/data=!3m1!4b1!4m6!3m5!1s0x395b74ee813661c1:0xe41aac92518f9e29!8m2!3d23.8286354!4d71.6139348!16zL20vMDl0d2Q5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Radhanpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajkot-gujarat",
+  "type": "city",
+  "name": "Rajkot",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.27349,
+  "lng": 70.8213,
+  "originalId": "1011",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajkot,+Gujarat/@22.2734869,70.8212963,12z/data=!3m1!4b1!4m6!3m5!1s0x3959c98ac71cdf0f:0x76dd15cfbe93ad3b!8m2!3d22.3038945!4d70.8021599!16zL20vMDNnbWxx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajkot,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajpipla-gujarat",
+  "type": "city",
+  "name": "Rajpipla",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.86741,
+  "lng": 73.51082,
+  "originalId": "1013",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajpipla,+Gujarat+393145/@21.8674077,73.5108197,15z/data=!3m1!4b1!4m6!3m5!1s0x3960072da364e483:0x7c18bc4a968faabe!8m2!3d21.8715143!4d73.5030517!16zL20vMDVwbnlr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajpipla"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajula-gujarat",
+  "type": "city",
+  "name": "Rajula",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.03649,
+  "lng": 71.44472,
+  "originalId": "1016",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajula,+Gujarat+365560/@21.0364889,71.4447163,14z/data=!3m1!4b1!4m6!3m5!1s0x3be245b0dd36dd5b:0x4e0088ad844b5d37!8m2!3d21.0411065!4d71.4488241!16zL20vMGY2MnJu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajula"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ranavav-gujarat",
+  "type": "city",
+  "name": "Ranavav",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.68558,
+  "lng": 69.74421,
+  "originalId": "1035",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ranavav,+Gujarat+360550/@21.685577,69.7442089,15z/data=!3m1!4b1!4m6!3m5!1s0x3957ca3933cdb5b5:0xb472cd713e454b4b!8m2!3d21.6833775!4d69.7435857!16zL20vMGY2Mzdq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ranavav"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rapar-gujarat",
+  "type": "city",
+  "name": "Rapar",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.56997,
+  "lng": 70.6447,
+  "originalId": "1042",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rapar,+Gujarat+370165/@23.5699664,70.6446951,15z/data=!3m1!4b1!4m6!3m5!1s0x395a635c95bd4bfd:0xe51f91f26ded0e91!8m2!3d23.5729757!4d70.6447369!16zL20vMGY2M2Ri",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-salaya-gujarat",
+  "type": "city",
+  "name": "Salaya",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.30984,
+  "lng": 69.60246,
+  "originalId": "1105",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Salaya,+Gujarat/@22.3098419,69.6024594,16z/data=!3m1!4b1!4m6!3m5!1s0x3956e3ba0aa183a9:0xdbb2b157ef53cdab!8m2!3d22.3104713!4d69.6011772!16zL20vMGY2NWM1",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sanand-gujarat",
+  "type": "city",
+  "name": "Sanand",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.9919,
+  "lng": 72.37836,
+  "originalId": "1117",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sanand,+Gujarat+382110/@22.9919012,72.3783607,14z/data=!3m1!4b1!4m6!3m5!1s0x395e99aa4b50bed5:0x95e5fe19fa36396d!8m2!3d22.9919637!4d72.3772986!16zL20vMDl2djBq",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-salangpur-gujarat",
+  "type": "city",
+  "name": "Salangpur",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.15541,
+  "lng": 71.77003,
+  "originalId": "1133",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Salangpur,+Gujarat/@22.1554062,71.770028,16z/data=!3m1!4b1!4m6!3m5!1s0x3958d00f6c0348dd:0x7bf2837a0dbd4a4d!8m2!3d22.1572526!4d71.7711448!16s%2Fm%2F0640n8j",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-savar-kundla-gujarat",
+  "type": "city",
+  "name": "Savar Kundla",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.33687,
+  "lng": 71.30633,
+  "originalId": "1150",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Savar+Kundla,+Gujarat+364515/@21.336875,71.3063335,14z/data=!3m1!4b1!4m6!3m5!1s0x3be264b8a4450ed3:0x9ac59ef4498fa3d8!8m2!3d21.3376984!4d71.3052383!16zL20vMGY2N2J2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-siddhpur-gujarat",
+  "type": "city",
+  "name": "Siddhpur",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.929,
+  "lng": 72.36343,
+  "originalId": "1208",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Siddhpur,+Gujarat+384151/@23.9290008,72.363435,14z/data=!3m1!4b1!4m6!3m5!1s0x395cf4fdb8907cdb:0xb588efce07ef80e5!8m2!3d23.9308631!4d72.3621359!16zL20vMGRtbjUz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sihor-gujarat",
+  "type": "city",
+  "name": "Sihor",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.71609,
+  "lng": 71.95908,
+  "originalId": "1210",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sihor,+Gujarat+364240/@21.7160868,71.959076,14z/data=!3m1!4b1!4m6!3m5!1s0x395f54a15587f03d:0x9f5dc5dbb6daae5!8m2!3d21.7197378!4d71.9597023!16zL20vMGY2OTl4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-songadh-gujarat",
+  "type": "city",
+  "name": "Songadh",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.16167,
+  "lng": 73.56509,
+  "originalId": "1253",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Songadh,+Gujarat/@21.1616743,73.565095,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdfd12d4f80c745:0x73fde8295ed2933!8m2!3d21.166359!4d73.5645054!16zL20vMGY2Ynlu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-surat-gujarat",
+  "type": "city",
+  "name": "Surat",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.1592,
+  "lng": 72.82229,
+  "originalId": "1283",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Surat,+Gujarat/@21.1592002,72.8222859,12z/data=!3m1!4b1!4m6!3m5!1s0x3be04e59411d1563:0xfe4558290938b042!8m2!3d21.1702401!4d72.8310607!16zL20vMDFoMWhu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-talaja-gujarat",
+  "type": "city",
+  "name": "Talaja",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.35539,
+  "lng": 72.03203,
+  "originalId": "1293",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Talaja,+Gujarat+364140/@21.3553875,72.0320292,15z/data=!3m1!4b1!4m6!3m5!1s0x3be1f6a5de34cd9b:0xd980e662b055280b!8m2!3d21.3514348!4d72.0327247!16zL20vMGY2ZGR6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thangadh-gujarat",
+  "type": "city",
+  "name": "Thangadh",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.572,
+  "lng": 71.19638,
+  "originalId": "1324",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thangadh,+Gujarat+363530/@22.5720041,71.1963845,13z/data=!3m1!4b1!4m6!3m5!1s0x39590a64e7505421:0x4efba31267e294f5!8m2!3d22.5761472!4d71.2009861!16zL20vMDY0MXk0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tharad-gujarat",
+  "type": "city",
+  "name": "Tharad",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 24.39273,
+  "lng": 71.62941,
+  "originalId": "1326",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tharad,+Gujarat+385565/@24.3927274,71.6294122,15z/data=!3m1!4b1!4m6!3m5!1s0x395b490a211b9931:0x1c95049042972715!8m2!3d24.396687!4d71.6271514!16zL20vMGY2Zm5m",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-umargam-gujarat",
+  "type": "city",
+  "name": "Umargam",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 20.17568,
+  "lng": 72.76979,
+  "originalId": "1392",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Umargam,+Gujarat/@20.1756782,72.7697859,14z/data=!3m1!4b1!4m6!3m5!1s0x3be72bbd0c9770ad:0x1f5510cab168bf4b!8m2!3d20.1737489!4d72.7640566!16zL20vMGY2azB5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-umreth-gujarat",
+  "type": "city",
+  "name": "Umreth",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.699,
+  "lng": 73.11326,
+  "originalId": "1394",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Umreth,+Gujarat+388220/@22.6990046,73.1132626,15z/data=!3m1!4b1!4m6!3m5!1s0x395e384300f99a3b:0xacdb1537caf6c2fe!8m2!3d22.698717!4d73.1143067!16s%2Fm%2F01334hs_",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-una-gujarat",
+  "type": "city",
+  "name": "Una",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 31.47073,
+  "lng": 76.26884,
+  "originalId": "1395",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Una,+Himachal+Pradesh+174303/@31.4707283,76.268843,14z/data=!3m1!4b1!4m6!3m5!1s0x391ad053bccff95d:0x4be9fd7ce7d7390e!8m2!3d31.4684649!4d76.2708152!16zL20vMDhrOHE0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-unjha-gujarat",
+  "type": "city",
+  "name": "Unjha",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.80497,
+  "lng": 72.38912,
+  "originalId": "1396",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Unjha,+Gujarat+384170/@23.8049703,72.3891192,15z/data=!3m1!4b1!4m6!3m5!1s0x395c5e92a90bc923:0x8c46edde038af419!8m2!3d23.8035004!4d72.3902277!16zL20vMGY2a2N5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-upleta-gujarat",
+  "type": "city",
+  "name": "Upleta",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.74812,
+  "lng": 70.28336,
+  "originalId": "1399",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Upleta,+Gujarat+360490/@21.7481183,70.2833621,14z/data=!3m1!4b1!4m6!3m5!1s0x3957f2f98d9e8dd3:0xed194a2c5e1e33b6!8m2!3d21.7395387!4d70.2795033!16zL20vMGY2a2Zu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vadnagar-gujarat",
+  "type": "city",
+  "name": "Vadnagar",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.78255,
+  "lng": 72.63027,
+  "originalId": "1412",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vadnagar,+Gujarat+384355/@23.782554,72.630273,15z/data=!3m1!4b1!4m6!3m5!1s0x395c5394dd4c4059:0x1d57746f51140a43!8m2!3d23.7757259!4d72.6165643!16zL20vMGY2bGM1",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vadodara-gujarat",
+  "type": "city",
+  "name": "Vadodara",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.3221,
+  "lng": 73.17309,
+  "originalId": "1413",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vadodara,+Gujarat/@22.3221027,73.1730862,12z/data=!3m1!4b1!4m6!3m5!1s0x395fc8ab91a3ddab:0xac39d3bfe1473fb8!8m2!3d22.3000395!4d73.2064994!16zL20vMDJrZnhr",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-valsad-gujarat",
+  "type": "city",
+  "name": "Valsad",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 20.6067,
+  "lng": 72.92996,
+  "originalId": "1417",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Valsad,+Gujarat/@20.6067037,72.9299637,13z/data=!3m1!4b1!4m6!3m5!1s0x3be0e8208249a6cf:0xf6b629fd4c95a813!8m2!3d20.5992349!4d72.9342451!16zL20vMDU0NXp0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vapi-gujarat",
+  "type": "city",
+  "name": "Vapi",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 20.37953,
+  "lng": 72.91637,
+  "originalId": "1420",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vapi,+Gujarat/@20.3795317,72.9163658,12z/data=!3m1!4b1!4m6!3m5!1s0x3be0ce2c01246603:0xca6d49eb7baace15!8m2!3d20.3893155!4d72.9106202!16zL20vMDVxZ3hs",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-veraval-gujarat",
+  "type": "city",
+  "name": "Veraval",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 20.91745,
+  "lng": 70.35915,
+  "originalId": "1430",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Veraval,+Gujarat+362265/@20.9174478,70.3591501,14z/data=!3m1!4b1!4m6!3m5!1s0x3bfd32308996ab5b:0xf285471b09bfa777!8m2!3d20.9158979!4d70.3628516!16zL20vMGJkY2w0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vijapur-gujarat",
+  "type": "city",
+  "name": "Vijapur",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.56007,
+  "lng": 72.74567,
+  "originalId": "1433",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vijapur,+Gujarat/@23.5600722,72.7456712,15z/data=!3m1!4b1!4m6!3m5!1s0x395db56e2f3d16a9:0x480f5022b1db7329!8m2!3d23.5609405!4d72.7510921!16zL20vMGY2bjd5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-viramgam-gujarat",
+  "type": "city",
+  "name": "Viramgam",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.12727,
+  "lng": 72.04944,
+  "originalId": "1441",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Viramgam,+Gujarat+382150/@23.1272668,72.0494372,14z/data=!3m1!4b1!4m6!3m5!1s0x395c0188c9f753cb:0x95d3aabed6c60880!8m2!3d23.1249646!4d72.0535829!16zL20vMGY2bm4w",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Viramgam,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-visnagar-gujarat",
+  "type": "city",
+  "name": "Visnagar",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 23.69874,
+  "lng": 72.5424,
+  "originalId": "1445",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Visnagar,+Gujarat+384315/@23.6987396,72.5424017,14z/data=!3m1!4b1!4m6!3m5!1s0x395c4fe0be5bfbab:0xfc8dd1ffd166b43b!8m2!3d23.7023775!4d72.5425606!16zL20vMGY2bnZ5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Visnagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vyara-gujarat",
+  "type": "city",
+  "name": "Vyara",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 21.11272,
+  "lng": 73.39681,
+  "originalId": "1450",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vyara,+Gujarat/@21.1127186,73.3968129,14z/data=!3m1!4b1!4m6!3m5!1s0x3be07ec9264d5987:0x86d1310e63bf285a!8m2!3d21.1104293!4d73.3861266!16zL20vMGY2bl9n",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Vyara"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-wadhwan-gujarat",
+  "type": "city",
+  "name": "Wadhwan",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.71236,
+  "lng": 71.66694,
+  "originalId": "1452",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Wadhwan,+Surendranagar,+Gujarat/@22.7123555,71.666945,15z/data=!3m1!4b1!4m6!3m5!1s0x39594736f9d14e25:0x5ba22c3ad20b982f!8m2!3d22.711454!4d71.6732681!16zL20vMDZrejR0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadhwan,_Gujarat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-wankaner-gujarat",
+  "type": "city",
+  "name": "Wankaner",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": null,
+  "lat": 22.62658,
+  "lng": 70.95356,
+  "originalId": "1457",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Wankaner,+Gujarat+363621/@22.6265808,70.9535623,14z/data=!3m1!4b1!4m6!3m5!1s0x395996311bc629a5:0x2f2a2a32a4622135!8m2!3d22.623634!4d70.9616056!16zL20vMGY2cGM0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Wankaner"
+  },
+  "sample": false
  }
 ]

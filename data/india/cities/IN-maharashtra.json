@@ -1,23 +1,938 @@
 [
  {
+  "id": "city-achalpur-maharashtra",
+  "type": "city",
+  "name": "Achalpur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.2574,
+  "lng": 77.50922,
+  "originalId": "14",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Achalpur,+Maharashtra/@21.257396,77.5092155,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd6f3ae8144093f:0x9e6bc58e04be9a09!8m2!3d21.2550057!4d77.509621!16zL20vMGRfcGs3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Achalpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ahmadnagar-maharashtra",
+  "type": "city",
+  "name": "Ahmadnagar",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.11032,
+  "lng": 74.74267,
+  "originalId": "27",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ahmadnagar,+Maharashtra/@19.1103224,74.7426734,12z/data=!3m1!4b1!4m6!3m5!1s0x3bdcb05d46788921:0x6677e92c1a5181b6!8m2!3d19.0948287!4d74.7479789!16zL20vMDFwNjNx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ahmadnagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-akola-maharashtra",
+  "type": "city",
+  "name": "Akola",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.70209,
+  "lng": 77.02552,
+  "originalId": "30",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Akola,+Maharashtra/@20.7020941,77.0255243,13z/data=!3m1!4b1!4m6!3m5!1s0x3bd73192c32a5df1:0xcfa72a91e826b253!8m2!3d20.7002159!4d77.0081678!16zL20vMDNsNDVr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Akola,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-akot-maharashtra",
+  "type": "city",
+  "name": "Akot",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.09579,
+  "lng": 77.05578,
+  "originalId": "31",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Akot,+Maharashtra+444101/@21.0957895,77.055776,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd71a35534dcdeb:0x715fdee40a774d06!8m2!3d21.0972769!4d77.0537986!16zL20vMGRfemJ6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Akot"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-amalner-maharashtra",
+  "type": "city",
+  "name": "Amalner",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.04286,
+  "lng": 75.0595,
+  "originalId": "39",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Amalner,+Maharashtra+425401/@21.0428646,75.0595029,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd92dd5424bc0e5:0x277a74549702f415!8m2!3d21.0448207!4d75.0639567!16zL20vMDZ4cDlf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Amalner"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ambajogai-maharashtra",
+  "type": "city",
+  "name": "Ambajogai",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.72928,
+  "lng": 76.38613,
+  "originalId": "40",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ambajogai,+Maharashtra/@18.7292799,76.386135,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc55dea80fc844b:0x832ed2ba02646203!8m2!3d18.7271336!4d76.3810922!16zL20vMGdweXZs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ambajogai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-amravati-maharashtra",
+  "type": "city",
+  "name": "Amravati",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.90409,
+  "lng": 77.76175,
+  "originalId": "42",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Amravati,+Maharashtra/@20.9040872,77.7617455,12z/data=!3m1!4b1!4m6!3m5!1s0x3bd6a4a67774bc15:0x3c7b3f78ca4f9635!8m2!3d20.9319821!4d77.7523039!16zL20vMDM3dm1y",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Amravati,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-anjangaon-maharashtra",
+  "type": "city",
+  "name": "Anjangaon",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.16358,
+  "lng": 77.31249,
+  "originalId": "50",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Anjangaon,+Maharashtra+444705/@21.1635801,77.312495,13z/data=!3m1!4b1!4m6!3m5!1s0x3bd6e4c2449f0a9f:0x975ba3b1bebb274a!8m2!3d21.1670988!4d77.3152116!16s%2Fg%2F11c53cpt9m",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Anjangaon"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chhatrapati-sambhajinagar-maharashtra",
+  "type": "city",
+  "name": "Chhatrapati Sambhajinagar",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.8701,
+  "lng": 75.3052,
+  "originalId": "66",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chhatrapati+Sambhajinagar,+Maharashtra/@19.8700962,75.3052014,12z/data=!3m1!4b1!4m6!3m5!1s0x3bdb9815a369bc63:0x712d538b29a2a73e!8m2!3d19.875754!4d75.3393195!16zL20vMDJucGs1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chhatrapati_Sambhajinagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhiwandi-maharashtra",
+  "type": "city",
+  "name": "Bhiwandi",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.28178,
+  "lng": 73.06147,
+  "originalId": "111",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhiwandi,+Maharashtra/@19.2817792,73.0614721,13z/data=!3m1!4b1!4m6!3m5!1s0x3be7bd101e824aa3:0x5970a572c6d931ae!8m2!3d19.2812547!4d73.0482912!16s%2Fm%2F026ly6t",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhiwandi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dhule-maharashtra",
+  "type": "city",
+  "name": "Dhule",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.88573,
+  "lng": 74.76386,
+  "originalId": "162",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dhule,+Maharashtra/@20.8857252,74.7638608,13z/data=!3m1!4b1!4m6!3m5!1s0x3bdec5f2c571bb47:0x5827ae11b9d7cb1c!8m2!3d20.9042201!4d74.7748979!16zL20vMDJucGhx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dhule,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ichalkaranji-maharashtra",
+  "type": "city",
+  "name": "Ichalkaranji",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 16.70431,
+  "lng": 74.46404,
+  "originalId": "222",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ichalkaranji,+Maharashtra/@16.7043104,74.4640446,13z/data=!3m1!4b1!4m6!3m5!1s0x3bc0e265ba450af7:0x671b0ba88c556c2!8m2!3d16.688621!4d74.4593101!16zL20vMGY0XzF3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ichalkaranji"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-karjat-maharashtra",
+  "type": "city",
+  "name": "Karjat",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.9113,
+  "lng": 73.32819,
+  "originalId": "522",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Karjat,+Maharashtra+410201/@18.9112989,73.328189,14z/data=!3m1!4b1!4m6!3m5!1s0x3be7fb9cd0a4ab33:0x24c28f0e92e5594f!8m2!3d18.9102069!4d73.3282612!16zL20vMDRydDg5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Karjat,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-latur-maharashtra",
+  "type": "city",
+  "name": "Latur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.40316,
+  "lng": 76.56697,
+  "originalId": "579",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Latur,+Maharashtra/@18.4031599,76.5669676,13z/data=!3m1!4b1!4m6!3m5!1s0x3bcf83bd7132cd29:0x83629bac5848da3e!8m2!3d18.4087934!4d76.5603828!16s%2Fm%2F05zx_k2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Latur,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lonar-maharashtra",
+  "type": "city",
+  "name": "Lonar",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.98318,
+  "lng": 76.49749,
+  "originalId": "585",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lonar,+Maharashtra/@19.9831758,76.4974926,11z/data=!3m1!4b1!4m6!3m5!1s0x3bd082d95aca273d:0x2d4bdff49efa7edc!8m2!3d19.9866108!4d76.5225105!16s%2Fg%2F11c53cqmn2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lonar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lonavala-maharashtra",
+  "type": "city",
+  "name": "Lonavala",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.75737,
+  "lng": 73.41172,
+  "originalId": "586",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lonavala,+Maharashtra/@18.7573658,73.4117229,13z/data=!3m1!4b1!4m6!3m5!1s0x3be801098bdf8145:0x696b4a60a5e28658!8m2!3d18.7557237!4d73.4090757!16zL20vMDM4ZDR6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lonavala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mahad-maharashtra",
+  "type": "city",
+  "name": "Mahad",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.08094,
+  "lng": 73.42298,
+  "originalId": "606",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mahad,+Maharashtra+402301/@18.0809367,73.4229826,15z/data=!3m1!4b1!4m6!3m5!1s0x3be82ad6b978dfad:0xe7c39807d8fa91be!8m2!3d18.0820208!4d73.422441!16zL20vMGQydHI4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahad,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-malegaon-maharashtra",
+  "type": "city",
+  "name": "Malegaon",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.55756,
+  "lng": 74.53589,
+  "originalId": "627",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Malegaon,+Maharashtra/@20.5575648,74.5358854,13z/data=!3m1!4b1!4m6!3m5!1s0x3bde99b980a72691:0x2670392bc1c3ce16!8m2!3d20.5579034!4d74.5089457!16zL20vMDZjYmZs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Malegaon"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-malkapur-maharashtra",
+  "type": "city",
+  "name": "Malkapur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.88145,
+  "lng": 76.20302,
+  "originalId": "630",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Malkapur,+Maharashtra/@20.8814489,76.203017,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd9e9bfd0251ab7:0xc59efac091e42d8e!8m2!3d20.8843273!4d76.2026077!16zL20vMGY1aGtt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Malkapur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mangalwedha-maharashtra",
+  "type": "city",
+  "name": "Mangalwedha",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 17.51879,
+  "lng": 75.45287,
+  "originalId": "654",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mangalwedha,+Maharashtra+413305/@17.5187944,75.4528696,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc42755ca5b80d3:0xff24dbbe8c90f444!8m2!3d17.5109871!4d75.4519516!16zL20vMGY1anlk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangalwedha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mangrulpir-maharashtra",
+  "type": "city",
+  "name": "Mangrulpir",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.31291,
+  "lng": 77.3392,
+  "originalId": "658",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mangrulpir,+Maharashtra+444403/@20.3129148,77.339201,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd1230eb8bb1317:0x3e55eed83931a836!8m2!3d20.3148721!4d77.3419417!16zL20vMGY1azNz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangrulpir"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-majalgaon-maharashtra",
+  "type": "city",
+  "name": "Majalgaon",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.16241,
+  "lng": 76.20254,
+  "originalId": "660",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Majalgaon,+Maharashtra/@19.1624118,76.2025372,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdab16b30af1cbd:0x1980c5e59bf0e277!8m2!3d19.1646654!4d76.2044549!16zL20vMGY1a2Mx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Majalgaon"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-manmad-maharashtra",
+  "type": "city",
+  "name": "Manmad",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.25331,
+  "lng": 74.43959,
+  "originalId": "662",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Manmad,+Maharashtra+423104/@20.2533131,74.4395935,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdc25a5dd31c439:0x7d36266981985572!8m2!3d20.2606546!4d74.4394646!16zL20vMDN6NzVw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Manmad,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-manwath-maharashtra",
+  "type": "city",
+  "name": "Manwath",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.3044,
+  "lng": 76.49603,
+  "originalId": "667",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Manwath,+Maharashtra+431505/@19.3044043,76.4960286,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd0085249f6790b:0x7130673f371df4fb!8m2!3d19.3060901!4d76.4967919!16zL20vMGY1a3Ju",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Manwath"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mehkar-maharashtra",
+  "type": "city",
+  "name": "Mehkar",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.14977,
+  "lng": 76.57589,
+  "originalId": "688",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mehkar,+Maharashtra+443301/@20.1497711,76.5758872,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd098de98898eeb:0x75e82f4abfb761ec!8m2!3d20.1477543!4d76.571318!16zL20vMDQ4eW1j",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mehkar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mhaswad-maharashtra",
+  "type": "city",
+  "name": "Mhaswad",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 17.6427,
+  "lng": 74.78466,
+  "originalId": "691",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mhaswad,+Maharashtra+415509/@17.6426972,74.7846567,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc3faa922728b85:0x6634febd3aac08bb!8m2!3d17.6334395!4d74.7871061!16zL20vMGY1bWxn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mhaswad"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mira-bhayandar-maharashtra",
+  "type": "city",
+  "name": "Mira Bhayandar",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.27859,
+  "lng": 72.85842,
+  "originalId": "695",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mira+Bhayandar,+Maharashtra/@19.2785917,72.858421,13z/data=!3m1!4b1!4m6!3m5!1s0x3be7b05931cfcaf1:0x747d46e84f49bcf1!8m2!3d19.2952325!4d72.8543897!16zL20vMGY1bXM5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mira_Bhayandar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-morshi-maharashtra",
+  "type": "city",
+  "name": "Morshi",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.33,
+  "lng": 78.00688,
+  "originalId": "708",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Morshi,+Maharashtra+444905/@21.3300041,78.006878,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd42bfd2253eb87:0xa2e5644959b5ae2a!8m2!3d21.3241951!4d78.0138306!16zL20vMGY1bnAy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Morshi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mukhed-maharashtra",
+  "type": "city",
+  "name": "Mukhed",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.70578,
+  "lng": 77.37129,
+  "originalId": "718",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mukhed,+Maharashtra+431715/@18.7057812,77.3712859,15z/data=!3m1!4b1!4m6!3m5!1s0x3bce4886fe11d285:0x8093eb7c905bdaac!8m2!3d18.706939!4d77.3697672!16zL20vMDV6Z19o",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mukhed"
+  },
+  "sample": false
+ },
+ {
   "id": "city-mumbai-maharashtra",
   "type": "city",
   "name": "Mumbai",
   "aliases": [],
   "stateId": "IN-maharashtra",
-  "districtId": "dist-mumbai-maharashtra",
-  "lat": 19.08,
-  "lng": 72.88,
-  "originalId": "S001",
+  "districtId": null,
+  "lat": 19.08256,
+  "lng": 72.87894,
+  "originalId": "723",
   "original": {
-   "id": "S001",
-   "city": "Mumbai",
-   "state": "Maharashtra",
-   "district": "Mumbai",
-   "latitude": "19.08",
-   "longitude": "72.88"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mumbai,+Maharashtra/@19.0825555,72.8789412,11z/data=!3m1!4b1!4m6!3m5!1s0x3be7c6306644edc1:0x5da4ed8f8d648c69!8m2!3d18.9581934!4d72.8320729!16zL20vMDR2bXA",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mumbai,_Maharashtra"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-murtizapur-maharashtra",
+  "type": "city",
+  "name": "Murtizapur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.73192,
+  "lng": 77.3568,
+  "originalId": "730",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Murtizapur,+Maharashtra+444107/@20.7319176,77.3567963,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd6d1e35d207caf:0xcfa7fde8025b627a!8m2!3d20.7232674!4d77.369906!16zL20vMDd6NzBy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Murtizapur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nagpur-maharashtra",
+  "type": "city",
+  "name": "Nagpur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.16109,
+  "lng": 79.07251,
+  "originalId": "752",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nagpur,+Maharashtra/@21.1610858,79.0725101,12z/data=!3m1!4b1!4m6!3m5!1s0x3bd4c0a5a31faf13:0x19b37d06d0bb3e2b!8m2!3d21.1458004!4d79.0881546!16zL20vMDJjOTht",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagpur,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nanded-maharashtra",
+  "type": "city",
+  "name": "Nanded",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.14726,
+  "lng": 77.31585,
+  "originalId": "766",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nanded,+Maharashtra/@19.1472643,77.315855,12z/data=!3m1!4b1!4m6!3m5!1s0x3bd1d66bb9d31721:0x43892c180155daf1!8m2!3d19.1485289!4d77.3191471!16zL20vMDU5bmoz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanded"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nandura-maharashtra",
+  "type": "city",
+  "name": "Nandura",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.83351,
+  "lng": 76.45629,
+  "originalId": "769",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nandura,+Maharashtra+443404/@20.8335094,76.4562928,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd758a8f5d71393:0x8c4862b1f1dd9c7e!8m2!3d20.8307334!4d76.4505243!16zL20vMGY1cnJf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nandura"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nandurbar-maharashtra",
+  "type": "city",
+  "name": "Nandurbar",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.3692,
+  "lng": 74.24733,
+  "originalId": "770",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nandurbar,+Maharashtra+425412/@21.3691978,74.24733,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdf09953058e561:0x7d3b72c42f40546a!8m2!3d21.3700906!4d74.240336!16s%2Fg%2F11cr_ysjdt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nandurbar,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-narkhed-maharashtra",
+  "type": "city",
+  "name": "Narkhed",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.46968,
+  "lng": 78.5316,
+  "originalId": "782",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Narkhed,+Maharashtra+441304/@21.4696803,78.5315989,16z/data=!3m1!4b1!4m6!3m5!1s0x3bd5acb7e1310b67:0x4e8e880ef9d281ff!8m2!3d21.4691505!4d78.5291706!16zL20vMGY1c2xi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Narkhed"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nashik-maharashtra",
+  "type": "city",
+  "name": "Nashik",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.99096,
+  "lng": 73.80348,
+  "originalId": "788",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nashik,+Maharashtra/@19.9909631,73.8034808,12z/data=!3m1!4b1!4m6!3m5!1s0x3bddd290b09914b3:0xcb07845d9d28215c!8m2!3d19.9993217!4d73.7900188!16zL20vMDM3dmtr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nashik,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-navapur-maharashtra",
+  "type": "city",
+  "name": "Navapur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.15876,
+  "lng": 73.78905,
+  "originalId": "800",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Navapur,+Maharashtra/@21.1587567,73.7890482,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdfc97fcade6367:0xef6494ff6b16d3e9!8m2!3d21.1616527!4d73.7946403!16s%2Fg%2F11_yydx73",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Navapur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nilanga-maharashtra",
+  "type": "city",
+  "name": "Nilanga",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.12334,
+  "lng": 76.75591,
+  "originalId": "814",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nilanga,+Maharashtra+413521/@18.123343,76.7559135,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcf6c4fb84a6161:0x5002cdf50953e3b0!8m2!3d18.1258753!4d76.750966!16zL20vMGY1djN4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nilanga"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dharashiv-osmanabad-maharashtra",
+  "type": "city",
+  "name": "Dharashiv (Osmanabad)",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.19282,
+  "lng": 76.04443,
+  "originalId": "835",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dharashiv+(Osmanabad),+Maharashtra/@18.1928203,76.0444315,13z/data=!3m1!4b1!4m6!3m5!1s0x3bc5a22b89c9a693:0x8aec87add8bfeebc!8m2!3d18.185332!4d76.0419642!16s%2Fm%2F02wvb2s",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ojhar-maharashtra",
+  "type": "city",
+  "name": "Ojhar",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.10227,
+  "lng": 73.9336,
+  "originalId": "837",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ojhar,+Maharashtra/@20.1022723,73.933599,14z/data=!3m1!4b1!4m6!3m5!1s0x3bddc38f7b50f5ef:0x960cf895f1b4138!8m2!3d20.0997268!4d73.9284549!16zL20vMGY1d2s5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pachora-maharashtra",
+  "type": "city",
+  "name": "Pachora",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.6645,
+  "lng": 75.34856,
+  "originalId": "839",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pachora,+Maharashtra+424201/@20.6644963,75.3485601,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd968059ad2eead:0xa121437c0d189780!8m2!3d20.6588865!4d75.3491798!16zL20vMGY1d25y",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pachora,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-paithan-maharashtra",
+  "type": "city",
+  "name": "Paithan",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.47685,
+  "lng": 75.38831,
+  "originalId": "845",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Paithan,+Maharashtra+431107/@19.4768533,75.3883124,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdb1374b42b1545:0x8a476a8210ea75c3!8m2!3d19.4776906!4d75.3849382!16zL20vMDNiejNf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Paithan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palghar-maharashtra",
+  "type": "city",
+  "name": "Palghar",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.6942,
+  "lng": 72.76904,
+  "originalId": "854",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palghar,+Maharashtra/@19.6942008,72.7690427,14z/data=!3m1!4b1!4m6!3m5!1s0x3be71cdea3ddc177:0xdb2b913629961d24!8m2!3d19.6967136!4d72.769885!16zL20vMDNwOXQ0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palghar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pandharkawada-maharashtra",
+  "type": "city",
+  "name": "Pandharkawada",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.02154,
+  "lng": 78.55227,
+  "originalId": "870",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pandharkawada,+Maharashtra+445302/@20.0215437,78.5522652,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd3ac69911bdc51:0x73a7605285744ee9!8m2!3d20.0229705!4d78.5490494!16zL20vMGY1eTNz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pandharkawada"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pandharpur-maharashtra",
+  "type": "city",
+  "name": "Pandharpur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 17.67748,
+  "lng": 75.3186,
+  "originalId": "871",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pandharpur,+Maharashtra+413304/@17.6774774,75.3186034,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc4181b8db52943:0x1ab147f5432da578!8m2!3d17.6805816!4d75.3155035!16zL20vMDV2N2Q3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pandharpur,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-panvel-maharashtra",
+  "type": "city",
+  "name": "Panvel",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.98896,
+  "lng": 73.11436,
+  "originalId": "878",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Panvel,+Navi+Mumbai,+Maharashtra/@18.9889566,73.114357,13z/data=!3m1!4b1!4m6!3m5!1s0x3be7e83e1f23f23d:0xe3a106c431e3fd0a!8m2!3d18.9894007!4d73.1175162!16zL20vMDV2eF94",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Panvel"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-parbhani-maharashtra",
+  "type": "city",
+  "name": "Parbhani",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.2596,
+  "lng": 76.78182,
+  "originalId": "885",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Parbhani,+Maharashtra/@19.2596042,76.7818166,13z/data=!3m1!4b1!4m6!3m5!1s0x3bd018326e0f9865:0xcb2bf94fef760970!8m2!3d19.2608384!4d76.774776!16zL20vMDk3YnNr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Parbhani,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-parli-vaijnath-maharashtra",
+  "type": "city",
+  "name": "Parli Vaijnath",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.85587,
+  "lng": 76.52346,
+  "originalId": "888",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Parli+Vaijnath,+Maharashtra/@18.85587,76.5234608,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcff717c0941cbd:0x9c71be16af97bd3d!8m2!3d18.8453169!4d76.5198462!16s%2Fm%2F02r2vnq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Parli_Vaijnath"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-partur-maharashtra",
+  "type": "city",
+  "name": "Partur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.5887,
+  "lng": 76.21538,
+  "originalId": "889",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Partur,+Maharashtra+431501/@19.5887,76.2153769,14z/data=!3m1!4b1!4m6!3m5!1s0x3bda9233eea8e9a9:0x11430a9aec88c4f3!8m2!3d19.5857562!4d76.213349!16zL20vMGY1eXlt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Partur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pathardi-maharashtra",
+  "type": "city",
+  "name": "Pathardi",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.1739,
+  "lng": 75.17147,
+  "originalId": "897",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pathardi,+Maharashtra+414102/@19.1739002,75.1714697,15z/data=!3m1!4b1!4m6!3m5!1s0x3bdb456a9de4d11f:0x75b47c938e8ce9e4!8m2!3d19.1761399!4d75.1749671!16zL20vMGY1ejhf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pathardi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-patur-maharashtra",
+  "type": "city",
+  "name": "Patur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.4615,
+  "lng": 76.94101,
+  "originalId": "906",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Patur,+Maharashtra+444501/@20.4615049,76.9410111,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd0cedc4cf27767:0xc9a7edfc4f8cac40!8m2!3d20.4627965!4d76.938379!16zL20vMGY1enEz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Patur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pauni-maharashtra",
+  "type": "city",
+  "name": "Pauni",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.78958,
+  "lng": 79.63341,
+  "originalId": "907",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pauni,+Maharashtra+441910/@20.7895782,79.6334124,15z/data=!3m1!4b1!4m6!3m5!1s0x3a2b58afa3dcc853:0x8b4f90c73de6335f!8m2!3d20.7938803!4d79.6368375!16zL20vMGY1enI0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pauni"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-phaltan-maharashtra",
+  "type": "city",
+  "name": "Phaltan",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 17.98526,
+  "lng": 74.43338,
+  "originalId": "925",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Phaltan,+Maharashtra+415523/@17.9852628,74.4333815,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc3a536389a5081:0xa82576e60258a6bf!8m2!3d17.9902457!4d74.4345441!16zL20vMDl2ejB4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Phaltan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pulgaon-maharashtra",
+  "type": "city",
+  "name": "Pulgaon",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.72047,
+  "lng": 78.31872,
+  "originalId": "963",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pulgaon,+Maharashtra+442302/@20.7204722,78.3187209,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd4751704618f21:0xab1f7e0cacdf8e04!8m2!3d20.7237577!4d78.3216329!16zL20vMGY2MWJj",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pulgaon"
+  },
+  "sample": false
  },
  {
   "id": "city-pune-maharashtra",
@@ -25,18 +940,950 @@
   "name": "Pune",
   "aliases": [],
   "stateId": "IN-maharashtra",
-  "districtId": "dist-pune-maharashtra",
-  "lat": 18.52,
-  "lng": 73.86,
-  "originalId": "S008",
+  "districtId": null,
+  "lat": 18.52462,
+  "lng": 73.86297,
+  "originalId": "967",
   "original": {
-   "id": "S008",
-   "city": "Pune",
-   "state": "Maharashtra",
-   "district": "Pune",
-   "latitude": "18.52",
-   "longitude": "73.86"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pune,+Maharashtra/@18.5246164,73.8629674,12z/data=!3m1!4b1!4m6!3m5!1s0x3bc2bf2e67461101:0x828d43bf9d9ee343!8m2!3d18.5246091!4d73.8786239!16zL20vMDE1eTJx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pune,_Maharashtra"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-purna-maharashtra",
+  "type": "city",
+  "name": "Purna",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.18172,
+  "lng": 77.03014,
+  "originalId": "972",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Purna,+Maharashtra+431511/@19.1817202,77.0301385,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd028a35b2cc93f:0xe475681b3d2ca42c!8m2!3d19.1790258!4d77.030539!16zL20vMGY2MWxf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Purna"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pusad-maharashtra",
+  "type": "city",
+  "name": "Pusad",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.90928,
+  "lng": 77.56335,
+  "originalId": "977",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pusad,+Maharashtra/@19.9092832,77.5633478,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd1754ee1c7bba1:0x4fa254d0a0f7568e!8m2!3d19.9104257!4d77.568649!16zL20vMGI2bnRz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pusad,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rahuri-maharashtra",
+  "type": "city",
+  "name": "Rahuri",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.39429,
+  "lng": 74.65069,
+  "originalId": "991",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rahuri,+Maharashtra+413705/@19.3942901,74.6506922,15z/data=!3m1!4b1!4m6!3m5!1s0x3bdc9380dd9e68db:0x4a78017caf21059a!8m2!3d19.3950986!4d74.6520835!16zL20vMGY2MmJo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rahuri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajura-maharashtra",
+  "type": "city",
+  "name": "Rajura",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.77821,
+  "lng": 79.36403,
+  "originalId": "1017",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajura,+Maharashtra+442905/@19.7782129,79.3640328,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd2cd26cfa5b62f:0x3707bdcc92b7a127!8m2!3d19.7774571!4d79.3662675!16zL20vMGY2MnNi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajura"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ramtek-maharashtra",
+  "type": "city",
+  "name": "Ramtek",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.3959,
+  "lng": 79.33187,
+  "originalId": "1033",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ramtek,+Maharashtra+441106/@21.3959,79.3318676,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd4d39e615dc34d:0xc91ff4b4db2787f8!8m2!3d21.3928618!4d79.3268397!16zL20vMGY2MzY0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramtek"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ratnagiri-maharashtra",
+  "type": "city",
+  "name": "Ratnagiri",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 16.99394,
+  "lng": 73.32522,
+  "originalId": "1049",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ratnagiri,+Maharashtra/@16.9939387,73.3252189,13z/data=!3m1!4b1!4m6!3m5!1s0x3bea0d1839a6bb7f:0x63ab969b79bf6561!8m2!3d16.990215!4d73.3120233!16zL20vMDM0bjBx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raver-maharashtra",
+  "type": "city",
+  "name": "Raver",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.2446,
+  "lng": 76.0332,
+  "originalId": "1052",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raver,+Maharashtra+425508/@21.2446023,76.0331958,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd9b4e0b8574991:0x5ef32e0c9d07899c!8m2!3d21.2400311!4d76.0333885!16s%2Fm%2F02qlwcb",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-risod-maharashtra",
+  "type": "city",
+  "name": "Risod",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.97726,
+  "lng": 76.78276,
+  "originalId": "1069",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Risod,+Maharashtra+444506/@19.9772607,76.7827606,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd08cf965cbe9bb:0x59c3db34fab97416!8m2!3d19.9778398!4d76.782702!16zL20vMGY2NDR2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-selu-maharashtra",
+  "type": "city",
+  "name": "Selu",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.45629,
+  "lng": 76.43516,
+  "originalId": "1101",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Selu,+Maharashtra+431503/@19.4562884,76.4351623,14z/data=!3m1!4b1!4m6!3m5!1s0x3bda9f92adbc5b17:0x7a7ec766ca6faaf4!8m2!3d19.4532003!4d76.4389549!16zL20vMGY2NTVw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sangamner-maharashtra",
+  "type": "city",
+  "name": "Sangamner",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.57613,
+  "lng": 74.2081,
+  "originalId": "1123",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sangamner,+Maharashtra+422605/@19.5761254,74.2080974,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdd01d0a9ebab79:0x46dd52016aa8be88!8m2!3d19.5761174!4d74.2070191!16zL20vMGY2NXZk",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sangli-maharashtra",
+  "type": "city",
+  "name": "Sangli",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 16.85428,
+  "lng": 74.5841,
+  "originalId": "1126",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sangli,+Maharashtra/@16.8542823,74.5841002,13z/data=!3m1!4b1!4m6!3m5!1s0x3bc10c8187f060eb:0x37911f53cdc1ddb3!8m2!3d16.8523973!4d74.5814773!16zL20vMDJucG1k",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sangola-maharashtra",
+  "type": "city",
+  "name": "Sangola",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 17.43727,
+  "lng": 75.19006,
+  "originalId": "1127",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sangola,+Maharashtra+413307/@17.4372737,75.1900649,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc6a7ad31ab73c3:0x16bd05730c981724!8m2!3d17.4340512!4d75.1953934!16zL20vMGY2NXl3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-saswad-maharashtra",
+  "type": "city",
+  "name": "Saswad",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.35003,
+  "lng": 74.03303,
+  "originalId": "1139",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Saswad,+Maharashtra+412301/@18.3500327,74.033029,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc2ef88682aff03:0x8f1183045ce2366!8m2!3d18.3463128!4d74.0301826!16zL20vMGY2Nnpt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-satana-maharashtra",
+  "type": "city",
+  "name": "Satana",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.59836,
+  "lng": 74.20617,
+  "originalId": "1140",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Satana,+Maharashtra+423301/@20.5983601,74.2061663,15z/data=!3m1!4b1!4m6!3m5!1s0x3bde628b95653e59:0x1de2eda26552534f!8m2!3d20.598224!4d74.2032581!16s%2Fm%2F0274cdy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-satara-maharashtra",
+  "type": "city",
+  "name": "Satara",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 17.67454,
+  "lng": 74.01826,
+  "originalId": "1141",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Satara,+Maharashtra/@17.6745373,74.0182614,13z/data=!3m1!4b1!4m6!3m5!1s0x3bc239be08d96bbd:0x5f4adf559fb4b19a!8m2!3d17.688671!4d74.005667!16zL20vMDNoNXIz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-saoner-maharashtra",
+  "type": "city",
+  "name": "Saoner",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.38552,
+  "lng": 78.92112,
+  "originalId": "1151",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Saoner,+Maharashtra+441107/@21.3855205,78.9211249,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd4e4040c23010d:0xfcd41377a601a19e!8m2!3d21.3855542!4d78.9217522!16s%2Fm%2F0273zny",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sawantwadi-maharashtra",
+  "type": "city",
+  "name": "Sawantwadi",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 15.90625,
+  "lng": 73.82104,
+  "originalId": "1153",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sawantwadi,+Maharashtra+416510/@15.9062506,73.8210428,15z/data=!3m1!4b1!4m6!3m5!1s0x3bbff55db3fde143:0xd218c3cfe9f48ec0!8m2!3d15.9052627!4d73.8213213!16zL20vMGIyNWcy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shegaon-maharashtra",
+  "type": "city",
+  "name": "Shegaon",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.78777,
+  "lng": 76.68915,
+  "originalId": "1176",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shegaon,+Maharashtra+444203/@20.7877667,76.6891515,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd745a444fa9447:0x2791161465d1bb15!8m2!3d20.7929874!4d76.6910458!16zL20vMDN2cTZ4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shendurjana-ghat-maharashtra",
+  "type": "city",
+  "name": "Shendurjana Ghat",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.52766,
+  "lng": 78.28906,
+  "originalId": "1178",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shendurjana+Ghat,+Maharashtra/@21.52766,78.2890602,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd5ca09e287ce1b:0xf78e5b6f55a72b4b!8m2!3d21.5283974!4d78.2846303!16zL20vMGY2OGp0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shirdi-maharashtra",
+  "type": "city",
+  "name": "Shirdi",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.76056,
+  "lng": 74.47653,
+  "originalId": "1191",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shirdi,+Maharashtra/@19.7605632,74.4765329,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdc5ba7461768af:0xd802d2c2943c99c!8m2!3d19.7645364!4d74.4762124!16zL20vMDI5djcw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shirpur-warwade-maharashtra",
+  "type": "city",
+  "name": "Shirpur-Warwade",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.36894,
+  "lng": 74.87626,
+  "originalId": "1192",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shirpur-Warwade,+Maharashtra+425405/@21.3689399,74.8762599,13z/data=!3m1!4b1!4m6!3m5!1s0x3bdf321da57a4579:0x40f7ce9283aa423a!8m2!3d21.370536!4d74.8682569!16zL20vMGY2OHIw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shirur-maharashtra",
+  "type": "city",
+  "name": "Shirur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.82656,
+  "lng": 74.37804,
+  "originalId": "1193",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shirur,+Maharashtra+412210/@18.8265602,74.3780423,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc32dc0efa412e9:0x17e0b68940e44c24!8m2!3d18.8249767!4d74.3775524!16zL20vMGY2OHJx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shrigonda-maharashtra",
+  "type": "city",
+  "name": "Shrigonda",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.61724,
+  "lng": 74.69628,
+  "originalId": "1200",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shrigonda,+Maharashtra+413701/@18.6172385,74.696281,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc343dab849c157:0xef28b33db8ed6649!8m2!3d18.6175439!4d74.6981267!16zL20vMGNzcHQ5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shrirampur-maharashtra",
+  "type": "city",
+  "name": "Shrirampur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.61846,
+  "lng": 74.65855,
+  "originalId": "1201",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shrirampur,+Maharashtra/@19.61846,74.6585463,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdc8a4c0551c1f3:0x5cbde337360f776!8m2!3d19.6194767!4d74.6567407!16zL20vMGY2OTIz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sillod-maharashtra",
+  "type": "city",
+  "name": "Sillod",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.30719,
+  "lng": 75.64697,
+  "originalId": "1220",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sillod,+Maharashtra+431112/@20.3071866,75.6469728,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdbcd87b78044a5:0x91dd7271c3685bd6!8m2!3d20.3079382!4d75.6528116!16zL20vMGR5X19i",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sinnar-maharashtra",
+  "type": "city",
+  "name": "Sinnar",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.85034,
+  "lng": 73.99398,
+  "originalId": "1227",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sinnar,+Maharashtra/@19.8503386,73.9939809,15z/data=!3m1!4b1!4m6!3m5!1s0x3bddba5b07fccb4d:0xd1a086a9b031bc72!8m2!3d19.8479813!4d73.9889645!16s%2Fm%2F025rwgs",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-solapur-maharashtra",
+  "type": "city",
+  "name": "Solapur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 17.66147,
+  "lng": 75.91862,
+  "originalId": "1250",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Solapur,+Maharashtra/@17.6614693,75.9186173,13z/data=!3m1!4b1!4m6!3m5!1s0x3bc5d082b54ac5d5:0x3c719de6c83710d0!8m2!3d17.6700736!4d75.9010467!16zL20vMDJucGpk",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-soygaon-maharashtra",
+  "type": "city",
+  "name": "Soygaon",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.55162,
+  "lng": 74.51606,
+  "originalId": "1258",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Soygaon,+Malegaon,+Maharashtra+423203/@20.5516205,74.516063,15z/data=!3m1!4b1!4m6!3m5!1s0x3bde99f1f38a14f3:0xc3f14314b4f3fead!8m2!3d20.5528189!4d74.512637!16s%2Fg%2F12j3sls0y",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-talegaon-dabhade-maharashtra",
+  "type": "city",
+  "name": "Talegaon Dabhade",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.73022,
+  "lng": 73.68072,
+  "originalId": "1295",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Talegaon+Dabhade,+Maharashtra/@18.7302222,73.6807157,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc2b18c9f6f28ab:0xf54abf78a676fa6d!8m2!3d18.7375763!4d73.6746626!16zL20vMGY2ZGoy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-taloda-maharashtra",
+  "type": "city",
+  "name": "Taloda",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.55971,
+  "lng": 74.21484,
+  "originalId": "1298",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Taloda,+Maharashtra+425413/@21.5597144,74.2148351,15z/data=!3m1!4b1!4m6!3m5!1s0x3bdf9e03a3aadfdd:0x416a5b4b5893e982!8m2!3d21.5628085!4d74.2135303!16s%2Fg%2F11cr__4nlx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tasgaon-maharashtra",
+  "type": "city",
+  "name": "Tasgaon",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 17.03223,
+  "lng": 74.60787,
+  "originalId": "1311",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tasgaon,+Maharashtra+416312/@17.0322316,74.6078749,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc13fd00fa89ad1:0xcb39627bb039ebc0!8m2!3d17.0295253!4d74.6078344!16zL20vMGY2ZHp6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thane-maharashtra",
+  "type": "city",
+  "name": "Thane",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.21389,
+  "lng": 73.00102,
+  "originalId": "1322",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thane,+Maharashtra/@19.2138919,73.0010176,12z/data=!3m1!4b1!4m6!3m5!1s0x3be7b8fcfe76fd59:0xcf367d85f7c50283!8m2!3d19.2122949!4d72.9771661!16zL20vMDE2bXA5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tirora-maharashtra",
+  "type": "city",
+  "name": "Tirora",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.40886,
+  "lng": 79.92648,
+  "originalId": "1347",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tirora,+Maharashtra+441911/@21.4088563,79.9264813,15z/data=!3m1!4b1!4m6!3m5!1s0x3a2b0529dcdad859:0x755fd55e4fb69cc6!8m2!3d21.4068321!4d79.9309055!16zL20vMGY2aDhi",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tuljapur-maharashtra",
+  "type": "city",
+  "name": "Tuljapur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.00736,
+  "lng": 76.07284,
+  "originalId": "1371",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tuljapur,+Maharashtra+413601/@18.0073649,76.0728416,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc5be0a40876f91:0x57fb8af728b88e9d!8m2!3d18.0087239!4d76.0708812!16zL20vMGNjMjBj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tumsar-maharashtra",
+  "type": "city",
+  "name": "Tumsar",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.3806,
+  "lng": 79.7456,
+  "originalId": "1374",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tumsar,+Maharashtra+441912/@21.3805952,79.7455957,15z/data=!3m1!4b1!4m6!3m5!1s0x3a2b18692cbd60b1:0x4d7150bd2aabd342!8m2!3d21.3808404!4d79.7455956!16zL20vMGY2ajVi",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-uchgaon-maharashtra",
+  "type": "city",
+  "name": "Uchgaon",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 16.69593,
+  "lng": 74.27418,
+  "originalId": "1378",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Uchgaon,+Kolhapur,+Maharashtra/@16.6959289,74.274181,16z/data=!3m1!4b1!4m6!3m5!1s0x3bc101c94a137257:0x581b4a97f7c0d84f!8m2!3d16.6973432!4d74.2735159!16zL20vMGY2amM5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-udgir-maharashtra",
+  "type": "city",
+  "name": "Udgir",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.39076,
+  "lng": 77.1199,
+  "originalId": "1382",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Udgir,+Maharashtra+413517/@18.3907621,77.1199036,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcfaa22e181bc55:0x9e23d9d4a431145!8m2!3d18.3942882!4d77.1126009!16zL20vMGNwcjB2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-omerga-maharashtra",
+  "type": "city",
+  "name": "Omerga",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 17.83646,
+  "lng": 76.62563,
+  "originalId": "1389",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Omerga,+Maharashtra+413606/@17.8364616,76.6256334,15z/data=!3m1!4b1!4m6!3m5!1s0x3bcf5b3b4125d513:0x7fe41f5051387c44!8m2!3d17.8397675!4d76.6222433!16zL20vMGY2ano1",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-umarkhed-maharashtra",
+  "type": "city",
+  "name": "Umarkhed",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.60322,
+  "lng": 77.68793,
+  "originalId": "1391",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Umarkhed,+Maharashtra+445206/@19.6032151,77.6879311,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd193b786030963:0x5ee57e98e6c75778!8m2!3d19.5975885!4d77.6916128!16zL20vMGY2anpq",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-umred-maharashtra",
+  "type": "city",
+  "name": "Umred",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.8488,
+  "lng": 79.32728,
+  "originalId": "1393",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Umred,+Maharashtra+441203/@20.8488044,79.3272754,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd4ab885b4138c9:0x516dc1f36e595f60!8m2!3d20.8474101!4d79.3246931!16zL20vMGY2azI5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-uran-islampur-maharashtra",
+  "type": "city",
+  "name": "Uran Islampur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 17.05984,
+  "lng": 74.27182,
+  "originalId": "1400",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Uran+Islampur,+Maharashtra/@17.0598397,74.2718159,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc10b45d99a1f49:0x5c5d788ae54de814!8m2!3d17.0499403!4d74.2652471!16zL20vMGY2a2sy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-uran-maharashtra",
+  "type": "city",
+  "name": "Uran",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 18.87992,
+  "lng": 72.93679,
+  "originalId": "1401",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Uran,+Navi+Mumbai,+Maharashtra/@18.8799152,72.9367898,13z/data=!3m1!4b1!4m6!3m5!1s0x3be7da47634ac5bf:0x51f27845111437ea!8m2!3d18.8772346!4d72.9283391!16zL20vMDNmbTFo",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-peth-vadgaon-maharashtra",
+  "type": "city",
+  "name": "Peth Vadgaon",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 16.82913,
+  "lng": 74.30472,
+  "originalId": "1410",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Peth+Vadgaon,+Maharashtra/@16.829125,74.3047199,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc1067a3617f6a7:0x60b64ebfd2872855!8m2!3d16.8356756!4d74.3101557!16zL20vMGY2bDhy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vaijapur-maharashtra",
+  "type": "city",
+  "name": "Vaijapur",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.92447,
+  "lng": 74.73408,
+  "originalId": "1414",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vaijapur,+Maharashtra+423701/@19.9244723,74.7340848,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdc6e9191c26243:0xf294bd15ea05a35c!8m2!3d19.9256818!4d74.7284812!16zL20vMGY2bGdf",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vasai-virar-maharashtra",
+  "type": "city",
+  "name": "Vasai-Virar",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 19.37735,
+  "lng": 72.82091,
+  "originalId": "1424",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vasai-Virar,+Maharashtra/@19.3773504,72.8209078,13z/data=!3m1!4b1!4m6!3m5!1s0x3be7ae956bc1587b:0x864f53a94baa5145!8m2!3d19.3919275!4d72.8397317!16zL20vMDZja3Q4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-wadgaon-road-maharashtra",
+  "type": "city",
+  "name": "Wadgaon Road",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.37491,
+  "lng": 78.10859,
+  "originalId": "1451",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Wadgaon+Road,+Maharashtra/@20.3749149,78.108585,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd3e61f87b69bf7:0x9a3130e34d04267e!8m2!3d20.3717825!4d78.1079763!16zL20vMGY2cDA0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadgaon_Road"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-wai-maharashtra",
+  "type": "city",
+  "name": "Wai",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 17.94789,
+  "lng": 73.8863,
+  "originalId": "1454",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Wai,+Maharashtra+412803/@17.9478903,73.8862967,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc25cd890d331ed:0x45b24a8c0a83bf70!8m2!3d17.9527562!4d73.8885528!16zL20vMDhic3ps",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Wai,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-wani-maharashtra",
+  "type": "city",
+  "name": "Wani",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.05665,
+  "lng": 78.95257,
+  "originalId": "1456",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Wani,+Maharashtra+445304/@20.0566548,78.9525711,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd31eea31e24bf1:0x64115081c258a472!8m2!3d20.0560751!4d78.9525208!16s%2Fm%2F026jcby",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Wani,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-wardha-maharashtra",
+  "type": "city",
+  "name": "Wardha",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.74889,
+  "lng": 78.61269,
+  "originalId": "1460",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Wardha,+Maharashtra/@20.7488892,78.6126858,13z/data=!3m1!4b1!4m6!3m5!1s0x3bd47f04f15aa69d:0xe76e35b13382a66c!8m2!3d20.745319!4d78.6021946!16zL20vMDRibWxy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Wardha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-warora-maharashtra",
+  "type": "city",
+  "name": "Warora",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.24032,
+  "lng": 79.01171,
+  "originalId": "1463",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Warora,+Maharashtra/@20.2403182,79.0117065,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd316327f18af8b:0xa9dc35f0b433aa9c!8m2!3d20.250596!4d79.0163018!16zL20vMDk3MnM3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Warora"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-warud-maharashtra",
+  "type": "city",
+  "name": "Warud",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.47332,
+  "lng": 78.26746,
+  "originalId": "1464",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Warud,+Maharashtra+444906/@21.473317,78.2674599,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd5ca942d208c47:0x1096416ee5560128!8m2!3d21.4712098!4d78.2647004!16zL20vMGY2cGxy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Warud"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-washim-maharashtra",
+  "type": "city",
+  "name": "Washim",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.11397,
+  "lng": 77.12413,
+  "originalId": "1465",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Washim,+Maharashtra+444505/@20.1139688,77.1241307,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd0e3a62192cac5:0xaff70c028eb32b0b!8m2!3d20.111238!4d77.1303079!16zL20vMDRmaHQz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Washim,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-yavatmal-maharashtra",
+  "type": "city",
+  "name": "Yavatmal",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.38835,
+  "lng": 78.11889,
+  "originalId": "1470",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Yavatmal,+Maharashtra/@20.3883527,78.1188869,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd3e8cc8bb44edd:0x4877adea41ecbee0!8m2!3d20.3899385!4d78.1306846!16zL20vMDZ3OTht",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Yavatmal,_Maharashtra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-yawal-maharashtra",
+  "type": "city",
+  "name": "Yawal",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 21.16937,
+  "lng": 75.69728,
+  "originalId": "1471",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Yawal,+Maharashtra+425301/@21.169369,75.6972814,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd900bd71484f67:0x3dacfee8b53de167!8m2!3d21.168089!4d75.6991717!16zL20vMGY2cTEy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Yawal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-yeola-maharashtra",
+  "type": "city",
+  "name": "Yeola",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": null,
+  "lat": 20.04291,
+  "lng": 74.48207,
+  "originalId": "1475",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Yeola,+Maharashtra+423401/@20.0429088,74.4820689,14z/data=!3m1!4b1!4m6!3m5!1s0x3bdc38c7b8e87a6f:0x14012fc485b23564!8m2!3d20.0432004!4d74.4839523!16zL20vMGIxa18z",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Yeola"
+  },
+  "sample": false
  }
 ]

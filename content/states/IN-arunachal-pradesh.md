@@ -15,6 +15,9 @@ generated: true
 ## Quick facts
 - **Population:** 13,83,727 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
+## Cities in this dataset (2)
+- [Naharlagun](/cities/city-naharlagun-arunachal-pradesh)
+- [Pasighat](/cities/city-pasighat-arunachal-pradesh)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

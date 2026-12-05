@@ -15,6 +15,11 @@ generated: true
 ## Quick facts
 - **Population:** 28,55,794 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
+## Cities in this dataset (4)
+- [Imphal](/cities/city-imphal-manipur)
+- [Mayang Imphal](/cities/city-mayang-imphal-manipur)
+- [Lilong](/cities/city-lilong-manipur)
+- [Thoubal](/cities/city-thoubal-manipur)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

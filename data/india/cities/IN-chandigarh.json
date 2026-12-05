@@ -5,18 +5,15 @@
   "name": "Chandigarh",
   "aliases": [],
   "stateId": "IN-chandigarh",
-  "districtId": "dist-chandigarh-chandigarh",
-  "lat": 30.73,
-  "lng": 76.78,
-  "originalId": "S015",
+  "districtId": null,
+  "lat": 30.73228,
+  "lng": 76.77071,
+  "originalId": "129",
   "original": {
-   "id": "S015",
-   "city": "Chandigarh",
-   "state": "Chandigarh",
-   "district": "Chandigarh",
-   "latitude": "30.73",
-   "longitude": "76.78"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chandigarh/@30.7322804,76.7707136,12z/data=!3m1!4b1!4m6!3m5!1s0x390fed0be66ec96b:0xa5ff67f9527319fe!8m2!3d30.7333148!4d76.7794179!16zL20vMDFmMXE4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chandigarh"
   },
-  "sample": true
+  "sample": false
  }
 ]

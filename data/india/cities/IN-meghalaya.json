@@ -1,0 +1,53 @@
+[
+ {
+  "id": "city-nongstoin-meghalaya",
+  "type": "city",
+  "name": "Nongstoin",
+  "aliases": [],
+  "stateId": "IN-meghalaya",
+  "districtId": null,
+  "lat": 25.52039,
+  "lng": 91.26953,
+  "originalId": "824",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nongstoin,+Meghalaya+793119/@25.5203949,91.2695266,14z/data=!3m1!4b1!4m6!3m5!1s0x3750ac5a98b3549f:0xfd9dbddce416387f!8m2!3d25.5195364!4d91.2673166!16zL20vMDVwOXJy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nongstoin"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shillong-meghalaya",
+  "type": "city",
+  "name": "Shillong",
+  "aliases": [],
+  "stateId": "IN-meghalaya",
+  "districtId": null,
+  "lat": 25.58969,
+  "lng": 91.89244,
+  "originalId": "1189",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shillong,+Meghalaya/@25.5896865,91.8924371,12z/data=!3m1!4b1!4m6!3m5!1s0x37507e8f34bd207f:0x62482df7108f882b!8m2!3d25.5787726!4d91.8932535!16zL20vMDNjajZj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tura-meghalaya",
+  "type": "city",
+  "name": "Tura",
+  "aliases": [],
+  "stateId": "IN-meghalaya",
+  "districtId": null,
+  "lat": 25.52536,
+  "lng": 90.19715,
+  "originalId": "1377",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tura,+Meghalaya/@25.5253585,90.1971531,13z/data=!3m1!4b1!4m6!3m5!1s0x3757f19939e6d7e3:0xfa4f2010043e8c41!8m2!3d25.5142986!4d90.204142!16zL20vMGRkejht",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ }
+]

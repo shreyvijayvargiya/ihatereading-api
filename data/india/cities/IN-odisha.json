@@ -1,22 +1,580 @@
 [
  {
+  "id": "city-balangir-odisha",
+  "type": "city",
+  "name": "Balangir",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.69891,
+  "lng": 83.48418,
+  "originalId": "75",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Balangir,+Odisha/@20.6989079,83.4841834,14z/data=!3m1!4b1!4m6!3m5!1s0x3a240e97b2bb4bf7:0x82d2178de3f7edb7!8m2!3d20.7011108!4d83.4846069!16zL20vMGJ6bDN0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Balangir"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-balasore-odisha",
+  "type": "city",
+  "name": "Balasore",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 21.48941,
+  "lng": 86.91916,
+  "originalId": "76",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Balasore,+Odisha/@21.4894075,86.9191593,13z/data=!3m1!4b1!4m6!3m5!1s0x3a1c5f84f036e035:0x5cd332bf1c70157c!8m2!3d21.501168!4d86.9178152!16zL20vMDUyeW5t",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Balasore"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-barbil-odisha",
+  "type": "city",
+  "name": "Barbil",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 22.11082,
+  "lng": 85.37694,
+  "originalId": "82",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Barbil,+Odisha/@22.1108186,85.3769412,14z/data=!3m1!4b1!4m6!3m5!1s0x3a1fb90f792e4fab:0xb97c5d5208c8d248!8m2!3d22.1112096!4d85.3858538!16zL20vMGYwYngz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Barbil"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bargarh-odisha",
+  "type": "city",
+  "name": "Bargarh",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 21.33762,
+  "lng": 83.63041,
+  "originalId": "83",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bargarh,+Odisha/@21.337625,83.6304137,14z/data=!3m1!4b1!4m6!3m5!1s0x3a214a88434a0e43:0x27a43bbe4f9940a7!8m2!3d21.3470154!4d83.6320212!16zL20vMDQ2a2ts",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bargarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-baripada-odisha",
+  "type": "city",
+  "name": "Baripada",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 21.93261,
+  "lng": 86.75637,
+  "originalId": "85",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Baripada,+Odisha/@21.932611,86.7563724,13z/data=!3m1!4b1!4m6!3m5!1s0x3a1db1e509f4e7a1:0x952bf9e41e2cbd8a!8m2!3d21.9319838!4d86.7465928!16zL20vMDN3anA3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Baripada"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhadrak-odisha",
+  "type": "city",
+  "name": "Bhadrak",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 21.05116,
+  "lng": 86.50262,
+  "originalId": "99",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhadrak,+Odisha/@21.0511629,86.5026176,14z/data=!3m1!4b1!4m6!3m5!1s0x3a1bf587cd8ce1f1:0x820d86656eae5320!8m2!3d21.0573616!4d86.4962996!16s%2Fm%2F025t0m8",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhadrak,_Odisha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhawanipatna-odisha",
+  "type": "city",
+  "name": "Bhawanipatna",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 19.91051,
+  "lng": 83.16365,
+  "originalId": "106",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhawanipatna,+Odisha/@19.9105057,83.1636546,14z/data=!3m1!4b1!4m6!3m5!1s0x3a24ebfe82486fb3:0x917ee4e1adc84544!8m2!3d19.9074279!4d83.1641562!16zL20vMGNtbGJk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhawanipatna"
+  },
+  "sample": false
+ },
+ {
   "id": "city-bhubaneswar-odisha",
   "type": "city",
   "name": "Bhubaneswar",
   "aliases": [],
   "stateId": "IN-odisha",
-  "districtId": "dist-khordha-odisha",
-  "lat": 20.3,
-  "lng": 85.82,
-  "originalId": "S016",
+  "districtId": null,
+  "lat": 20.30088,
+  "lng": 85.82045,
+  "originalId": "115",
   "original": {
-   "id": "S016",
-   "city": "Bhubaneswar",
-   "state": "Odisha",
-   "district": "Khordha",
-   "latitude": "20.30",
-   "longitude": "85.82"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhubaneswar,+Odisha/@20.3008841,85.8204532,12z/data=!3m1!4b1!4m6!3m5!1s0x3a1909d2d5170aa5:0xfc580e2b68b33fa8!8m2!3d20.2959847!4d85.8246101!16zL20vMDNjenFz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhubaneswar,_Odisha"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-brahmapur-odisha",
+  "type": "city",
+  "name": "Brahmapur",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 19.30825,
+  "lng": 84.80826,
+  "originalId": "123",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Brahmapur,+Odisha/@19.3082451,84.808257,13z/data=!3m1!4b1!4m6!3m5!1s0x3a3d500ef1cb60ad:0x5b75778874294ff!8m2!3d19.3149618!4d84.7940911!16zL20vMDRiZmI0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Brahmapur,_Odisha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-byasanagar-odisha",
+  "type": "city",
+  "name": "Byasanagar",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.94761,
+  "lng": 86.12285,
+  "originalId": "125",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Byasanagar,+Odisha/@20.9476128,86.1228466,14z/data=!3m1!4b1!4m6!3m5!1s0x3a19518f39d6ac5d:0xf14bc4140cb31b7c!8m2!3d20.9550552!4d86.1271048!16zL20vMGYwbG10",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Byasanagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-cuttack-odisha",
+  "type": "city",
+  "name": "Cuttack",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.46311,
+  "lng": 85.86775,
+  "originalId": "145",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Cuttack,+Odisha/@20.4631074,85.8677458,12z/data=!3m1!4b1!4m6!3m5!1s0x3a190d832223af81:0x22f5fa1c913be52e!8m2!3d20.462521!4d85.8829895!16zL20vMDV3MGtu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Cuttack,_Odisha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dhenkanal-odisha",
+  "type": "city",
+  "name": "Dhenkanal",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.65487,
+  "lng": 85.59997,
+  "originalId": "159",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dhenkanal,+Odisha/@20.65487,85.5999662,13z/data=!3m1!4b1!4m6!3m5!1s0x3a18dffbd38b1513:0x4fe423769b5f1ee7!8m2!3d20.6584466!4d85.5964935!16zL20vMGQzbGI4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dhenkanal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jatni-odisha",
+  "type": "city",
+  "name": "Jatni",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.16122,
+  "lng": 85.71331,
+  "originalId": "242",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jatni,+Odisha/@20.16122,85.7133149,13z/data=!3m1!4b1!4m6!3m5!1s0x3a19aeebde7f58a9:0xdabf38c38d4a1d35!8m2!3d20.1622811!4d85.7012527!16zL20vMGY1MHpk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jatni"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jharsuguda-odisha",
+  "type": "city",
+  "name": "Jharsuguda",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 21.86902,
+  "lng": 84.01804,
+  "originalId": "246",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jharsuguda,+Odisha/@21.8690197,84.0180408,13z/data=!3m1!4b1!4m6!3m5!1s0x3a20e41df3d3ce1f:0x1d0ba6a51cb673ed!8m2!3d21.8554375!4d84.0061661!16zL20vMGNtbDBk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jharsuguda,_Odisha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kendrapara-odisha",
+  "type": "city",
+  "name": "Kendrapara",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.49896,
+  "lng": 86.42078,
+  "originalId": "532",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kendrapara,+Odisha/@20.4989571,86.4207787,13z/data=!3m1!4b1!4m6!3m5!1s0x3a1bc54e52b89a33:0x597abb0008ff5db7!8m2!3d20.5035436!4d86.4199321!16s%2Fm%2F025t0lx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kendrapara,_Odisha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-keonjhar-odisha",
+  "type": "city",
+  "name": "Keonjhar",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 21.64737,
+  "lng": 85.60229,
+  "originalId": "533",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Keonjhar,+Odisha/@21.647372,85.602293,13z/data=!3m1!4b1!4m6!3m5!1s0x3a1f0282788c88bb:0xcac8ecd818b3fa4d!8m2!3d21.6392783!4d85.605494!16zL20vMGNta2Zu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Keonjhar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-malkangiri-odisha",
+  "type": "city",
+  "name": "Malkangiri",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 18.35048,
+  "lng": 81.88837,
+  "originalId": "629",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Malkangiri,+Odisha+764045/@18.3504815,81.8883691,14z/data=!3m1!4b1!4m6!3m5!1s0x3a3093600f574dd1:0xecd97ede5338a005!8m2!3d18.3435863!4d81.8825279!16zL20vMGNtbGNm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Malkangiri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nowrangpur-odisha",
+  "type": "city",
+  "name": "Nowrangpur",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 19.23021,
+  "lng": 82.54518,
+  "originalId": "738",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nowrangpur,+Odisha+764059/@19.2302114,82.54518,15z/data=!3m1!4b1!4m6!3m5!1s0x3a3ab7f6f07ffdfd:0x159e09168f08dcee!8m2!3d19.2277163!4d82.5490885!16zL20vMDduN2w2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nowrangpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-paradeep-odisha",
+  "type": "city",
+  "name": "Paradeep",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.28574,
+  "lng": 86.65707,
+  "originalId": "880",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Paradeep,+Odisha/@20.2857422,86.6570663,13z/data=!3m1!4b1!4m6!3m5!1s0x3a1bb53b22b48f0f:0xc9fd18f3b98dbbbc!8m2!3d20.3165523!4d86.6113628!16zL20vMDdkNHZ6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Paradeep"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-paralakhemundi-odisha",
+  "type": "city",
+  "name": "Paralakhemundi",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 18.7824,
+  "lng": 84.09375,
+  "originalId": "887",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Paralakhemundi,+Odisha/@18.7824041,84.0937542,14z/data=!3m1!4b1!4m6!3m5!1s0x3a3cf7668133b44d:0x6927ee72ce774946!8m2!3d18.7782929!4d84.0936483!16s%2Fg%2F11c5395mvh",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Paralakhemundi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pattamundai-odisha",
+  "type": "city",
+  "name": "Pattamundai",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.58864,
+  "lng": 86.56842,
+  "originalId": "902",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pattamundai,+Odisha+754215/@20.5886446,86.5684215,14z/data=!3m1!4b1!4m6!3m5!1s0x3a1bc0b2287b53df:0x9ed99e22a6f61a79!8m2!3d20.5854927!4d86.5661006!16zL20vMGY1emdo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pattamundai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-phulbani-odisha",
+  "type": "city",
+  "name": "Phulbani",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.47301,
+  "lng": 84.23492,
+  "originalId": "927",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Phulbani,+Odisha/@20.4730116,84.2349243,14z/data=!3m1!4b1!4m6!3m5!1s0x3a23b30174c7d8e7:0x4aad9c2b13fed970!8m2!3d20.4797108!4d84.2331485!16zL20vMGY1X3Bw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Phulbani"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-puri-odisha",
+  "type": "city",
+  "name": "Puri",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 19.8088,
+  "lng": 85.82155,
+  "originalId": "971",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Puri,+Odisha/@19.8088019,85.8215511,14z/data=!3m1!4b1!4m6!3m5!1s0x3a19c4180256e495:0x496a9d8b30c1fad7!8m2!3d19.8134554!4d85.8312359!16zL20vMDR0cTUy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Puri,_Odisha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rairangpur-odisha",
+  "type": "city",
+  "name": "Rairangpur",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 22.26916,
+  "lng": 86.17406,
+  "originalId": "996",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rairangpur,+Odisha/@22.2691596,86.1740595,14z/data=!3m1!4b1!4m6!3m5!1s0x3a1e0b8c8112b947:0xedc8748b383e1d9!8m2!3d22.2709322!4d86.1700894!16zL20vMDdsazE3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rairangpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajgangpur-odisha",
+  "type": "city",
+  "name": "Rajgangpur",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 22.19128,
+  "lng": 84.58206,
+  "originalId": "999",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajgangpur,+Odisha+770017/@22.191282,84.5820566,14z/data=!3m1!4b1!4m6!3m5!1s0x3a206ae0f1b913bd:0x883387bcaa35fc4c!8m2!3d22.189616!4d84.5867542!16zL20vMGRsOHB5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajgangpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rourkela-odisha",
+  "type": "city",
+  "name": "Rourkela",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 22.21326,
+  "lng": 84.82415,
+  "originalId": "1051",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rourkela,+Odisha/@22.2132569,84.8241521,12z/data=!3m1!4b1!4m6!3m5!1s0x3a20199b4c94c2a5:0xb4a4e62e77879624!8m2!3d22.260423!4d84.8535844!16zL20vMDR0N3Zq",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rayagada-odisha",
+  "type": "city",
+  "name": "Rayagada",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 19.17498,
+  "lng": 83.40932,
+  "originalId": "1058",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rayagada,+Odisha/@19.1749824,83.409319,14z/data=!3m1!4b1!4m6!3m5!1s0x3a3b44a592805fc7:0x19c6cb5c9327a19d!8m2!3d19.1714939!4d83.4116756!16zL20vMDQyMDJf",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sambalpur-odisha",
+  "type": "city",
+  "name": "Sambalpur",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 21.4704,
+  "lng": 83.97288,
+  "originalId": "1112",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sambalpur,+Odisha/@21.470398,83.9728832,13z/data=!3m1!4b1!4m6!3m5!1s0x3a21167f047cd9b5:0x7660a40be684d655!8m2!3d21.4668716!4d83.9811665!16zL20vMGNtbHBo",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-soro-odisha",
+  "type": "city",
+  "name": "Soro",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 21.28143,
+  "lng": 86.69508,
+  "originalId": "1256",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Soro,+Odisha/@21.28143,86.69508,13z/data=!3m1!4b1!4m6!3m5!1s0x3a1c6e4937d9faed:0xa1b158619dda6cd4!8m2!3d21.2814867!4d86.6917887!16s%2Fm%2F02pwpcn",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sunabeda-odisha",
+  "type": "city",
+  "name": "Sunabeda",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 18.73324,
+  "lng": 82.82855,
+  "originalId": "1276",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sunabeda,+Odisha/@18.7332396,82.8285456,14z/data=!3m1!4b1!4m6!3m5!1s0x3a3afecf900ad2f7:0x15eeb94505533724!8m2!3d18.7361387!4d82.8348087!16zL20vMDZzdG52",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sundargarh-odisha",
+  "type": "city",
+  "name": "Sundargarh",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 22.12685,
+  "lng": 84.03993,
+  "originalId": "1278",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sundargarh,+Odisha/@22.1268515,84.0399276,14z/data=!3m1!4b1!4m6!3m5!1s0x3a20ecb7d754fb5f:0xd431eb46fe14636c!8m2!3d22.120021!4d84.037224!16zL20vMGNta3Ro",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-talcher-odisha",
+  "type": "city",
+  "name": "Talcher",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.95159,
+  "lng": 85.19998,
+  "originalId": "1294",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Talcher,+Odisha/@20.9515896,85.1999785,14z/data=!3m1!4b1!4m6!3m5!1s0x3a18b43a290e2e79:0xe39b02a42188ae12!8m2!3d20.9501027!4d85.216816!16zL20vMGY2ZGdx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tarbha-odisha",
+  "type": "city",
+  "name": "Tarbha",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.73093,
+  "lng": 83.67378,
+  "originalId": "1308",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tarbha,+Odisha+767016/@20.7309301,83.6737847,16z/data=!3m1!4b1!4m6!3m5!1s0x3a23f6d3cff86ae9:0x956e044bdac392e1!8m2!3d20.7317002!4d83.6734049!16zL20vMGY2ZHh4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-titilagarh-odisha",
+  "type": "city",
+  "name": "Titilagarh",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": null,
+  "lat": 20.29114,
+  "lng": 83.15248,
+  "originalId": "1364",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Titilagarh,+Odisha+767033/@20.291142,83.152484,14z/data=!3m1!4b1!4m6!3m5!1s0x3a245956d460ab3d:0xeb5bdd8d2c0d9c95!8m2!3d20.2916998!4d83.1528038!16zL20vMGY2aHBk",
+   "wikipediaUrl": null
+  },
+  "sample": false
  }
 ]

@@ -1,31 +1,11 @@
 {
- "files": {
-  "sample-cities.csv": {
-   "rows": 18,
-   "columns": [
-    "id",
-    "city",
-    "state",
-    "district",
-    "latitude",
-    "longitude"
-   ],
-   "detected": {
-    "id": "id",
-    "name": "city",
-    "state": "state",
-    "district": "district",
-    "lat": "latitude",
-    "lng": "longitude"
-   }
-  }
- },
+ "files": {},
  "rejected": [],
  "summary": {
-  "cities": 18,
-  "districts": 18,
-  "withCoordinates": 18,
+  "cities": 1147,
+  "districts": 0,
+  "withCoordinates": 1147,
   "unassignedState": 0,
-  "sample": true
+  "sample": false
  }
 }

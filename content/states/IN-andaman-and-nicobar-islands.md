@@ -15,6 +15,8 @@ generated: true
 ## Quick facts
 - **Population:** 3,80,581 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
+## Cities in this dataset (1)
+- [Sri Vijaya Puram](/cities/city-sri-vijaya-puram-andaman-and-nicobar-islands)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

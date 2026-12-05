@@ -15,6 +15,14 @@ generated: true
 ## Quick facts
 - **Population:** 68,64,602 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
+## Cities in this dataset (7)
+- [Mandi](/cities/city-mandi-himachal-pradesh)
+- [Palampur](/cities/city-palampur-himachal-pradesh)
+- [Nahan](/cities/city-nahan-himachal-pradesh)
+- [Shimla](/cities/city-shimla-himachal-pradesh)
+- [Solan](/cities/city-solan-himachal-pradesh)
+- [Sujanpur Tira](/cities/city-sujanpur-tira-himachal-pradesh)
+- [Sundar Nagar](/cities/city-sundar-nagar-himachal-pradesh)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

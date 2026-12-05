@@ -29,6 +29,9 @@ const popOf = (id) => st.observations.find((o) => o.entityId === id && o.indicat
 const extraRefs = (id) => (wiki(id) ? ['wikipedia'] : []);
 const authored = fs.existsSync('data/authored') ? Object.assign({}, ...fs.readdirSync('data/authored').filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync('data/authored/' + f, 'utf8')).notes)) : {};
 const notesSection = (id) => { const n = authored[id]; return n ? `## Notes by category\n> **AI-authored draft, not sourced.** Written by Claude from general knowledge, contains no statistics and has not been checked against primary sources (confidence D, unverified). [^claude-authored]\n\n${CATEGORIES.filter((c) => n[c.id]).map((c) => `- **[${c.name}](/categories/${c.id}):** ${n[c.id]}`).join('\n')}\n\n` : ''; };
+const slimById = fs.existsSync('data/india/source/kaggle-locations.json') ? new Map(JSON.parse(fs.readFileSync('data/india/source/kaggle-locations.json', 'utf8')).map((r) => [r.id, r])) : new Map();
+const wikiSections = (id) => { const r = slimById.get(id); if (!r?.intro) return ''; const l = (r.wikipediaUrl ? `[Wikipedia](${r.wikipediaUrl})` : 'Wikipedia');
+  return `## Overview\n${r.intro.split('\n\n')[0]}\n\n_Source: ${l}, CC BY-SA 4.0._ [^kaggle-india-locations]\n\n## Details by category\n_Sentences from the article above, sorted into categories automatically by keyword. Not fact-checked._\n\n${CATEGORIES.map((c) => (r.sections[c.id]?.length ? `### [${c.name}](/categories/${c.id})\n${r.sections[c.id].map((x) => `- ${x}`).join('\n')}\n` : '')).join('\n')}\n`; };
 const sampleBanner = (e) => (e.sample ? '> **Development sample record.** This place comes from a labelled sample, not the full dataset.\n\n' : '');
 
 emit('india/index.md', { id: 'IN', title: 'India', entityType: 'country', categories: CATEGORIES.map((c) => c.id), references: [], lastUpdated: today() },
@@ -56,16 +59,16 @@ ${notes(s.id)}${wiki(s.id) ? '\n[^wikipedia]: Wikipedia contributors, *Wikipedia
 }
 for (const c of st.cities) {
   const s = st.entities.get(c.stateId);
-  emit(`cities/${c.id}.md`, { id: c.id, title: c.name, entityType: 'city', state: s?.name ?? null, district: c.districtId ? st.entities.get(c.districtId)?.name ?? null : null, coordinates: c.lat != null ? { lat: c.lat, lng: c.lng } : null, categories: [...new Set(obsFor(c.id).map((o) => st.indicators.find((i) => i.id === o.indicatorId)?.category))].filter(Boolean), references: [...refs(c.id), ...extraRefs(c.id), ...(authored[c.id] ? ['claude-authored'] : [])], lastUpdated: today() },
+  emit(`cities/${c.id}.md`, { id: c.id, title: c.name, entityType: 'city', state: s?.name ?? null, district: c.districtId ? st.entities.get(c.districtId)?.name ?? null : null, coordinates: c.lat != null ? { lat: c.lat, lng: c.lng } : null, categories: [...new Set(obsFor(c.id).map((o) => st.indicators.find((i) => i.id === o.indicatorId)?.category))].filter(Boolean), references: [...new Set([...refs(c.id), ...extraRefs(c.id), ...(authored[c.id] ? ['claude-authored'] : []), ...(slimById.get(c.id)?.intro ? ['kaggle-india-locations'] : [])])], lastUpdated: today() },
 `${sampleBanner(c)}**${c.name}** is a city${s ? ` in [${s.name}](/states/${s.id})` : ''}.${c.lat != null ? ` Location: ${c.lat}°N, ${c.lng}°E.` : ''}
 
-${overview(c.id)}${notesSection(c.id)}## Quick facts
+${slimById.get(c.id)?.intro ? wikiSections(c.id) : overview(c.id)}${notesSection(c.id)}## Quick facts
 ${facts(c.id) || '_No city-level statistics collected yet. City figures are never inferred from state totals._'}
 
 ## Not yet collected
 ${gaps(c.id)}
 
-${notes(c.id)}${authored[c.id] ? '\n[^claude-authored]: Claude (AI assistant), unsourced general-knowledge notes. See [sources](/sources).' : ''}${wiki(c.id) ? '\n[^wikipedia]: Wikipedia contributors, *Wikipedia*, CC BY-SA 4.0. <https://en.wikipedia.org/>' : ''}`);
+${notes(c.id)}${slimById.get(c.id)?.intro ? '\n[^kaggle-india-locations]: Wikipedia contributors via the supplied locations dataset, CC BY-SA 4.0.' : ''}${authored[c.id] ? '\n[^claude-authored]: Claude (AI assistant), unsourced general-knowledge notes. See [sources](/sources).' : ''}${wiki(c.id) ? '\n[^wikipedia]: Wikipedia contributors, *Wikipedia*, CC BY-SA 4.0. <https://en.wikipedia.org/>' : ''}`);
 }
 for (const d of st.districts) {
   const s = st.entities.get(d.stateId);

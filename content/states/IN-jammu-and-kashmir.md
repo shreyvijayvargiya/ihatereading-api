@@ -15,6 +15,11 @@ generated: true
 ## Quick facts
 - **Population:** 1,25,41,302 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
+## Cities in this dataset (4)
+- [Anantnag](/cities/city-anantnag-jammu-and-kashmir)
+- [Jammu](/cities/city-jammu-jammu-and-kashmir)
+- [Sopore](/cities/city-sopore-jammu-and-kashmir)
+- [Udhampur](/cities/city-udhampur-jammu-and-kashmir)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

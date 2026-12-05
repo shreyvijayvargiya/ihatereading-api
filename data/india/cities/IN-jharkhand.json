@@ -1,0 +1,461 @@
+[
+ {
+  "id": "city-adityapur-jharkhand",
+  "type": "city",
+  "name": "Adityapur",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 22.78101,
+  "lng": 86.15082,
+  "originalId": "18",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Adityapur,+Jamshedpur,+Jharkhand/@22.7810126,86.1508205,14z/data=!3m1!4b1!4m6!3m5!1s0x39f5e4bc5e8ba913:0xc6059e37d017d3d5!8m2!3d22.7866185!4d86.165969!16zL20vMGRfeXRi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Adityapur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bokaro-steel-city-jharkhand",
+  "type": "city",
+  "name": "Bokaro Steel City",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.66747,
+  "lng": 86.11912,
+  "originalId": "121",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bokaro+Steel+City,+Jharkhand/@23.6674677,86.1191224,13z/data=!3m1!4b1!4m6!3m5!1s0x39f4230341010871:0xf89f21d9001d5036!8m2!3d23.6692956!4d86.151112!16zL20vMDZxZF92",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bokaro_Steel_City,_Jharkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chaibasa-jharkhand",
+  "type": "city",
+  "name": "Chaibasa",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 22.54932,
+  "lng": 85.80392,
+  "originalId": "126",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chaibasa,+Jharkhand/@22.5493154,85.803923,15z/data=!3m1!4b1!4m6!3m5!1s0x3a1e27763d261b3b:0x2f74b3e3ac79f64d!8m2!3d22.5474364!4d85.8025373!16zL20vMDVwOW16",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chaibasa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chatra-jharkhand",
+  "type": "city",
+  "name": "Chatra",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 24.20494,
+  "lng": 84.87219,
+  "originalId": "132",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chatra,+Jharkhand+825401/@24.2049384,84.8721886,14z/data=!3m1!4b1!4m6!3m5!1s0x398cadcc35c80d87:0x8fb7fba2937f01f8!8m2!3d24.206475!4d84.8718433!16s%2Fm%2F0bmg4tf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chatra,_Jharkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chirkunda-jharkhand",
+  "type": "city",
+  "name": "Chirkunda",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.74171,
+  "lng": 86.78568,
+  "originalId": "140",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chirkunda,+Jharkhand/@23.7417067,86.7856836,14z/data=!3m1!4b1!4m6!3m5!1s0x39f6dd834a66b9e9:0xd4e0c38020aa3342!8m2!3d23.747887!4d86.7868768!16zL20vMGYwcHN5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chirkunda"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-deoghar-jharkhand",
+  "type": "city",
+  "name": "Deoghar",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 24.474,
+  "lng": 86.70021,
+  "originalId": "154",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Deoghar,+Jharkhand/@24.4739974,86.700207,13z/data=!3m1!4b1!4m6!3m5!1s0x39f116280f130f01:0xed8ba5a38d873e4b!8m2!3d24.485179!4d86.694785!16zL20vMDVrZm1u",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Deoghar,_Jharkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dhanbad-jharkhand",
+  "type": "city",
+  "name": "Dhanbad",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.80205,
+  "lng": 86.43425,
+  "originalId": "156",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dhanbad,+Jharkhand/@23.8020526,86.4342498,13z/data=!3m1!4b1!4m6!3m5!1s0x39f6a30804ccfc6d:0xfa151e1b85f764e7!8m2!3d23.7956531!4d86.4303859!16zL20vMDN2cG1i",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dhanbad,_Jharkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dumka-jharkhand",
+  "type": "city",
+  "name": "Dumka",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 24.27559,
+  "lng": 87.25685,
+  "originalId": "167",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dumka,+Jharkhand/@24.2755858,87.2568512,12z/data=!3m1!4b1!4m6!3m5!1s0x39f0b7b4985d6179:0x9c3a3b726f103305!8m2!3d24.2684794!4d87.2488088!16zL20vMDVtcjRf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dumka,_Jharkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-giridih-jharkhand",
+  "type": "city",
+  "name": "Giridih",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 24.18985,
+  "lng": 86.28945,
+  "originalId": "189",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Giridih,+Jharkhand/@24.18985,86.28945,14z/data=!3m1!4b1!4m6!3m5!1s0x39f155d71e2ff95d:0xa5bea10ff8ed8188!8m2!3d24.19135!4d86.2996368!16zL20vMDVrZHNw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Giridih,_Jharkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gumia-jharkhand",
+  "type": "city",
+  "name": "Gumia",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.80238,
+  "lng": 85.82734,
+  "originalId": "200",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gumia,+Jharkhand/@23.8023847,85.8273411,14z/data=!3m1!4b1!4m6!3m5!1s0x39f46952da49b1d1:0xf506cf424285d8a1!8m2!3d23.8012672!4d85.8238938!16s%2Fm%2F02w5tb_",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gumia"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-hazaribagh-jharkhand",
+  "type": "city",
+  "name": "Hazaribagh",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.99385,
+  "lng": 85.36529,
+  "originalId": "215",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Hazaribagh,+Jharkhand/@23.9938505,85.3652931,13z/data=!3m1!4b1!4m6!3m5!1s0x39f49c114f26548f:0xbd45e868bb61961f!8m2!3d23.9924669!4d85.3636758!16zL20vMDVrZHZ0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hazaribagh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jamshedpur-jharkhand",
+  "type": "city",
+  "name": "Jamshedpur",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 22.78403,
+  "lng": 86.17577,
+  "originalId": "239",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jamshedpur,+Jharkhand/@22.7840284,86.1757708,12z/data=!3m1!4b1!4m6!3m5!1s0x39f5e31989f0e2b5:0xeeec8e81ce9b344!8m2!3d22.8045665!4d86.2028754!16zL20vMDF0dGp4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jamshedpur,_Jharkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jhumri-telaiya-jharkhand",
+  "type": "city",
+  "name": "Jhumri Telaiya",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 24.4346,
+  "lng": 85.53151,
+  "originalId": "247",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jhumri+Telaiya,+Jharkhand+825409/@24.4345974,85.5315149,14z/data=!3m1!4b1!4m6!3m5!1s0x39f37497f9fdfef1:0x995e83c0bc7a9456!8m2!3d24.4314764!4d85.5309898!16s%2Fm%2F025ry7g",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jhumri_Telaiya"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lohardaga-jharkhand",
+  "type": "city",
+  "name": "Lohardaga",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.4394,
+  "lng": 84.6829,
+  "originalId": "584",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lohardaga,+Jharkhand+835302/@23.4394037,84.6828962,13z/data=!3m1!4b1!4m6!3m5!1s0x398b2386df480857:0xbcee8b3365518bb1!8m2!3d23.4415776!4d84.6869722!16zL20vMDVsNzh0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lohardaga,_Jharkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-madhupur-jharkhand",
+  "type": "city",
+  "name": "Madhupur",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 24.26903,
+  "lng": 86.63988,
+  "originalId": "602",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Madhupur,+Jharkhand+815353/@24.269035,86.63988,14z/data=!3m1!4b1!4m6!3m5!1s0x39f137b3fa2eb0c7:0xe0befc726ee00150!8m2!3d24.2659039!4d86.6467108!16zL20vMGY1ZzRf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Madhupur,_Jharkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-medininagar-jharkhand",
+  "type": "city",
+  "name": "Medininagar",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 24.04756,
+  "lng": 84.07966,
+  "originalId": "685",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Medininagar,+Jharkhand/@24.0475629,84.0796617,14z/data=!3m1!4b1!4m6!3m5!1s0x398c77d07575bf15:0x6cb6ce98e26ce7fe!8m2!3d24.0465121!4d84.0768462!16zL20vMDVwOW5u",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Medininagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mihijam-jharkhand",
+  "type": "city",
+  "name": "Mihijam",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.84825,
+  "lng": 86.87456,
+  "originalId": "694",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mihijam,+Jharkhand/@23.8482549,86.87456,14z/data=!3m1!4b1!4m6!3m5!1s0x39f6d8c2f902c6d9:0xcc66c6993eceeeb1!8m2!3d23.8472995!4d86.8824997!16zL20vMGY1bW53",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mihijam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-musabani-jharkhand",
+  "type": "city",
+  "name": "Musabani",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 22.50616,
+  "lng": 86.45675,
+  "originalId": "732",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Musabani,+Jharkhand+832104/@22.5061624,86.4567493,14z/data=!3m1!4b1!4m6!3m5!1s0x3a1df720fddb8ebf:0x22e9c571d26345e!8m2!3d22.5119159!4d86.4579996!16zL20vMGY1cTM2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Musabani"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pakur-jharkhand",
+  "type": "city",
+  "name": "Pakur",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 24.63704,
+  "lng": 87.84235,
+  "originalId": "846",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pakur,+Jharkhand+816107/@24.6370396,87.8423511,14z/data=!3m1!4b1!4m6!3m5!1s0x39fa69dc01f44f89:0x6b12858f9271bea2!8m2!3d24.6336908!4d87.8500644!16zL20vMDVsYnNo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pakur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-patratu-jharkhand",
+  "type": "city",
+  "name": "Patratu",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.6372,
+  "lng": 85.29682,
+  "originalId": "901",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Patratu,+Jharkhand/@23.6372033,85.2968216,13z/data=!3m1!4b1!4m6!3m5!1s0x39f4eae076d9f151:0x2ccfa41ff46ad675!8m2!3d23.6599802!4d85.3060865!16zL20vMGY1emZn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Patratu,_Jharkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-phusro-jharkhand",
+  "type": "city",
+  "name": "Phusro",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.76487,
+  "lng": 85.99257,
+  "originalId": "930",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Phusro,+Jharkhand/@23.7648731,85.9925652,14z/data=!3m1!4b1!4m6!3m5!1s0x39f41435e3d34db1:0x5e736fc75976c192!8m2!3d23.7622641!4d86.0020693!16zL20vMGY1X3Nz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Phusro"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ramgarh-cantonment-jharkhand",
+  "type": "city",
+  "name": "Ramgarh Cantonment",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.6352,
+  "lng": 85.51344,
+  "originalId": "1025",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ramgarh+Cantonment,+Jharkhand/@23.6351965,85.5134368,13z/data=!3m1!4b1!4m6!3m5!1s0x39f4f3f4a5cf98fd:0xcf187bf27b7bc4e9!8m2!3d23.6362593!4d85.5124209!16zL20vMGY2Mnpr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramgarh_Cantonment"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ranchi-jharkhand",
+  "type": "city",
+  "name": "Ranchi",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.3432,
+  "lng": 85.32133,
+  "originalId": "1036",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ranchi,+Jharkhand/@23.3432048,85.3213263,12z/data=!3m1!4b1!4m6!3m5!1s0x39f4e104aa5db7dd:0xdc09d49d6899f43e!8m2!3d23.3440997!4d85.309562!16zL20vMDF0dHQ2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ranchi,_Jharkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sahibganj-jharkhand",
+  "type": "city",
+  "name": "Sahibganj",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 25.22893,
+  "lng": 87.64453,
+  "originalId": "1097",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sahibganj,+Jharkhand+816109/@25.2289337,87.6445269,14z/data=!3m1!4b1!4m6!3m5!1s0x39fa98bec5af6b6d:0x5089fa939ad49fa3!8m2!3d25.2381216!4d87.6453592!16zL20vMDVtMjZz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-saunda-basti-jharkhand",
+  "type": "city",
+  "name": "Saunda Basti",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.66337,
+  "lng": 85.33508,
+  "originalId": "1146",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Saunda+Basti,+Jharkhand/@23.6633724,85.3350807,14z/data=!3m1!4b1!4m6!3m5!1s0x39f4eb6ca6536a1b:0xebefa179e53ed31f!8m2!3d23.6586435!4d85.3444725!16zL20vMGY2NzZw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-simdega-jharkhand",
+  "type": "city",
+  "name": "Simdega",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 22.61652,
+  "lng": 84.49381,
+  "originalId": "1222",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Simdega,+Jharkhand+835223/@22.6165213,84.4938111,14z/data=!3m1!4b1!4m6!3m5!1s0x398a9c0d304f6c6f:0xadf300f7c2365b46!8m2!3d22.6133396!4d84.5018278!16zL20vMDVtMmZu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kathara-jharkhand",
+  "type": "city",
+  "name": "Kathara",
+  "aliases": [],
+  "stateId": "IN-jharkhand",
+  "districtId": null,
+  "lat": 23.7566,
+  "lng": 85.86298,
+  "originalId": "1316",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kathara,+Jharkhand/@23.7566,85.8629801,13z/data=!3m1!4b1!4m6!3m5!1s0x39f46bccb985454b:0x4eddae7f40f624ba!8m2!3d23.761681!4d85.8639766!16zL20vMGY2Zjd5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "id": "city-anantnag-jammu-and-kashmir",
+  "type": "city",
+  "name": "Anantnag",
+  "aliases": [],
+  "stateId": "IN-jammu-and-kashmir",
+  "districtId": null,
+  "lat": 33.72789,
+  "lng": 75.14824,
+  "originalId": "49",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Anantnag/@33.7278866,75.1482386,14z/data=!3m1!4b1!4m6!3m5!1s0x38e20581aa138051:0xb2b35f161f9b2444!8m2!3d33.7311255!4d75.1487007!16s%2Fm%2F02p8px5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Anantnag,_Jammu and Kashmir"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jammu-jammu-and-kashmir",
+  "type": "city",
+  "name": "Jammu",
+  "aliases": [],
+  "stateId": "IN-jammu-and-kashmir",
+  "districtId": null,
+  "lat": 32.71467,
+  "lng": 74.85996,
+  "originalId": "237",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jammu/@32.7146742,74.859964,12z/data=!3m1!4b1!4m6!3m5!1s0x391e84bf169d3525:0xf233488eeb8fd8d!8m2!3d32.7266016!4d74.8570259!16s%2Fm%2F051zvy9",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jammu,_Jammu and Kashmir"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sopore-jammu-and-kashmir",
+  "type": "city",
+  "name": "Sopore",
+  "aliases": [],
+  "stateId": "IN-jammu-and-kashmir",
+  "districtId": null,
+  "lat": 34.28902,
+  "lng": 74.46373,
+  "originalId": "1255",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sopore+193201/@34.2890175,74.4637346,14z/data=!3m1!4b1!4m6!3m5!1s0x38e1092499ffa89d:0x71784e3de429923f!8m2!3d34.2867629!4d74.4624013!16zL20vMGN3aDhy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-udhampur-jammu-and-kashmir",
+  "type": "city",
+  "name": "Udhampur",
+  "aliases": [],
+  "stateId": "IN-jammu-and-kashmir",
+  "districtId": null,
+  "lat": 32.91583,
+  "lng": 75.14254,
+  "originalId": "1384",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Udhampur+182101/@32.9158338,75.1425378,15z/data=!3m1!4b1!4m6!3m5!1s0x391dd2bf6294ee91:0xe536574cfe583d14!8m2!3d32.9159847!4d75.1416173!16zL20vMDV6aDJj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ }
+]

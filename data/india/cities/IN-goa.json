@@ -1,22 +1,70 @@
 [
  {
+  "id": "city-mapusa-goa",
+  "type": "city",
+  "name": "Mapusa",
+  "aliases": [],
+  "stateId": "IN-goa",
+  "districtId": null,
+  "lat": 15.60212,
+  "lng": 73.81652,
+  "originalId": "668",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mapusa,+Goa/@15.6021195,73.8165202,14z/data=!3m1!4b1!4m6!3m5!1s0x3bbfeae2fae1f7d9:0x7017bd171e9745a4!8m2!3d15.5901641!4d73.809958!16zL20vMDZ0d3l6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mapusa,_Goa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-madgaon-goa",
+  "type": "city",
+  "name": "Madgaon",
+  "aliases": [],
+  "stateId": "IN-goa",
+  "districtId": null,
+  "lat": 15.28112,
+  "lng": 73.96908,
+  "originalId": "669",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Madgaon,+Goa/@15.2811237,73.9690767,14z/data=!3m1!4b1!4m6!3m5!1s0x3bbfb3e651007787:0x17665ce1d538c84a!8m2!3d15.2859239!4d73.9786914!16zL20vMDRqczhr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Madgaon"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mormugao-goa",
+  "type": "city",
+  "name": "Mormugao",
+  "aliases": [],
+  "stateId": "IN-goa",
+  "districtId": null,
+  "lat": 15.38843,
+  "lng": 73.8137,
+  "originalId": "675",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mormugao,+Goa/@15.388435,73.8136958,14z/data=!3m1!4b1!4m6!3m5!1s0x3bbfc7c0c176ee89:0xb48eedcdc59d630d!8m2!3d15.3889087!4d73.8165668!16zL20vMGJsNHFu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mormugao"
+  },
+  "sample": false
+ },
+ {
   "id": "city-panaji-goa",
   "type": "city",
   "name": "Panaji",
   "aliases": [],
   "stateId": "IN-goa",
-  "districtId": "dist-north-goa-goa",
-  "lat": 15.5,
-  "lng": 73.83,
-  "originalId": "S017",
+  "districtId": null,
+  "lat": 15.47885,
+  "lng": 73.81781,
+  "originalId": "866",
   "original": {
-   "id": "S017",
-   "city": "Panaji",
-   "state": "Goa",
-   "district": "North Goa",
-   "latitude": "15.50",
-   "longitude": "73.83"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Panaji,+Goa/@15.4788491,73.8178122,14z/data=!3m1!4b1!4m6!3m5!1s0x3bbfc0a93361ccd9:0xdd98120b24e5be61!8m2!3d15.5009538!4d73.8293928!16zL20vMDFyanQ0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Panaji,_Goa"
   },
-  "sample": true
+  "sample": false
  }
 ]

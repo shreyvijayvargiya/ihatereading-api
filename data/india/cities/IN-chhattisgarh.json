@@ -1,0 +1,325 @@
+[
+ {
+  "id": "city-ambikapur-chhattisgarh",
+  "type": "city",
+  "name": "Ambikapur",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 23.1265,
+  "lng": 83.17809,
+  "originalId": "41",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ambikapur,+Chhattisgarh+497001/@23.1265004,83.1780909,13z/data=!3m1!4b1!4m6!3m5!1s0x3989a3c866b98cf5:0xdf4f2308f91a9450!8m2!3d23.1294374!4d83.1861138!16zL20vMDR0azF4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ambikapur,_Chhattisgarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhilai-chhattisgarh",
+  "type": "city",
+  "name": "Bhilai",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 21.19527,
+  "lng": 81.33808,
+  "originalId": "108",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhilai,+Chhattisgarh/@21.1952679,81.338075,12z/data=!3m1!4b1!4m6!3m5!1s0x3a293cccec49ed45:0x2b3ff3bd73c91877!8m2!3d21.1938475!4d81.3509416!16zL20vMDdid3Fq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhilai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bilaspur-chhattisgarh",
+  "type": "city",
+  "name": "Bilaspur",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 22.07965,
+  "lng": 82.14092,
+  "originalId": "118",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bilaspur,+Chhattisgarh+495001/@22.0796541,82.1409152,15z/data=!3m1!4b1!4m6!3m5!1s0x3a280b117b9ab6a7:0xc6f3f89d9eac7caf!8m2!3d22.0796545!4d82.1409152!16zL20vMDZoNnZn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bilaspur,_Chhattisgarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chirimiri-chhattisgarh",
+  "type": "city",
+  "name": "Chirimiri",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 23.20264,
+  "lng": 82.35899,
+  "originalId": "141",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chirimiri,+Chhattisgarh/@23.2026406,82.3589916,12z/data=!3m1!4b1!4m6!3m5!1s0x39887d6160b979fb:0x4c20e752d22bbba2!8m2!3d23.1879502!4d82.354162!16zL20vMGYwcHQ4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chirimiri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dalli-rajhara-chhattisgarh",
+  "type": "city",
+  "name": "Dalli Rajhara",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 20.58266,
+  "lng": 81.07166,
+  "originalId": "146",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dalli+Rajhara,+Chhattisgarh+491228/@20.5826624,81.0716557,14z/data=!3m1!4b1!4m6!3m5!1s0x3a2eb95581c91879:0xcc31896ecf336c81!8m2!3d20.5814845!4d81.0711219!16zL20vMGYxYmh3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalli_Rajhara"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dhamtari-chhattisgarh",
+  "type": "city",
+  "name": "Dhamtari",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 20.70217,
+  "lng": 81.54975,
+  "originalId": "155",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dhamtari,+Chhattisgarh/@20.7021676,81.5497457,14z/data=!3m1!4b1!4m6!3m5!1s0x3a2f287afc831f2f:0xa497a5e6b6a755b4!8m2!3d20.7101344!4d81.5489077!16zL20vMDg1enl6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dhamtari,_Chhattisgarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-durg-chhattisgarh",
+  "type": "city",
+  "name": "Durg",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 21.19238,
+  "lng": 81.28292,
+  "originalId": "169",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Durg,+Chhattisgarh/@21.1923787,81.2829208,13z/data=!3m1!4b1!4m6!3m5!1s0x3a29231ae815e213:0xbf7f1c7892db4907!8m2!3d21.1904494!4d81.2849169!16s%2Fg%2F11c53gpx4h",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Durg,_Chhattisgarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jagdalpur-chhattisgarh",
+  "type": "city",
+  "name": "Jagdalpur",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 19.086,
+  "lng": 82.02489,
+  "originalId": "227",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jagdalpur,+Chhattisgarh+494001/@19.0859954,82.024888,14z/data=!3m1!4b1!4m6!3m5!1s0x3a30126bc5ae6beb:0xcae4d4ac10952ba7!8m2!3d19.0861377!4d82.0188426!16zL20vMDl4OG4z",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jagdalpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhatapara-chhattisgarh",
+  "type": "city",
+  "name": "Bhatapara",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 21.73634,
+  "lng": 81.94831,
+  "originalId": "354",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhatapara,+Chhattisgarh+493118/@21.7363372,81.9483102,14z/data=!3m1!4b1!4m6!3m5!1s0x3a28615c54b848dd:0x8d577f28004e851e!8m2!3d21.7370549!4d81.947318!16zL20vMGYwZ2N2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhatapara"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-korba-chhattisgarh",
+  "type": "city",
+  "name": "Korba",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 22.33431,
+  "lng": 82.74684,
+  "originalId": "550",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Korba,+Chhattisgarh/@22.3343142,82.7468448,12z/data=!3m1!4b1!4m6!3m5!1s0x3a278f26de2eba65:0x3048cc6dcbdadff4!8m2!3d22.3594501!4d82.7500595!16zL20vMDZsa3dn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Korba,_Chhattisgarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mahasamund-chhattisgarh",
+  "type": "city",
+  "name": "Mahasamund",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 21.11241,
+  "lng": 82.09596,
+  "originalId": "610",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mahasamund,+Chhattisgarh+493445/@21.1124064,82.095962,15z/data=!3m1!4b1!4m6!3m5!1s0x3a28a58eeaded2a5:0x6a1dc472a931541d!8m2!3d21.1124067!4d82.095962!16zL20vMDg2ZHd3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahasamund"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-manendragarh-chhattisgarh",
+  "type": "city",
+  "name": "Manendragarh",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 23.21339,
+  "lng": 82.19367,
+  "originalId": "650",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Manendragarh,+Chhattisgarh+497442/@23.2133885,82.1936679,15z/data=!3m1!4b1!4m6!3m5!1s0x39862a984d6ce117:0xd72f0495bf74f5ce!8m2!3d23.2133889!4d82.1936679!16zL20vMGM3Z3N3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Manendragarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mungeli-chhattisgarh",
+  "type": "city",
+  "name": "Mungeli",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 22.06484,
+  "lng": 81.68635,
+  "originalId": "726",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mungeli,+Chhattisgarh+495334/@22.0648401,81.6863537,15z/data=!3m1!4b1!4m6!3m5!1s0x3a28378670031c5b:0x26740cc9444608ef!8m2!3d22.0661963!4d81.6839125!16zL20vMGY1cHE2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mungeli"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-naila-chhattisgarh",
+  "type": "city",
+  "name": "Naila",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 22.01829,
+  "lng": 82.56532,
+  "originalId": "757",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Naila,+Janjgir,+Chhattisgarh+495668/@22.0182894,82.5653243,16z/data=!3m1!4b1!4m6!3m5!1s0x3a27bf7eefecbdc3:0x87e495d0a377c5fd!8m2!3d22.0193063!4d82.5699766!16zL20vMGY1cjNu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Naila"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raigarh-chhattisgarh",
+  "type": "city",
+  "name": "Raigarh",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 21.89499,
+  "lng": 83.39508,
+  "originalId": "993",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raigarh,+Chhattisgarh+496001/@21.8949934,83.3950763,14z/data=!3m1!4b1!4m6!3m5!1s0x3a27253cf3eb615d:0x29629b8b0a92e6e!8m2!3d21.8974003!4d83.3949632!16zL20vMDk1X254",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Raigarh,_Chhattisgarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raipur-chhattisgarh",
+  "type": "city",
+  "name": "Raipur",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 21.26191,
+  "lng": 81.61907,
+  "originalId": "995",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raipur,+Chhattisgarh/@21.2619056,81.6190733,12z/data=!3m1!4b1!4m6!3m5!1s0x3a28dda23be28229:0x163ee1204ff9e240!8m2!3d21.2513844!4d81.6296413!16zL20vMDJ0NXM0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Raipur,_Chhattisgarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajnandgaon-chhattisgarh",
+  "type": "city",
+  "name": "Rajnandgaon",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 21.09755,
+  "lng": 81.03149,
+  "originalId": "1012",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajnandgaon,+Chhattisgarh+491441/@21.0975457,81.0314891,14z/data=!3m1!4b1!4m6!3m5!1s0x3a294452f4f47145:0xe6b0ebabb2989a0b!8m2!3d21.0976046!4d81.0337066!16zL20vMDR5ZmI5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajnandgaon,_Chhattisgarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sakti-chhattisgarh",
+  "type": "city",
+  "name": "Sakti",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 22.0193,
+  "lng": 82.96054,
+  "originalId": "1104",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sakti,+Chhattisgarh+495689/@22.0192982,82.9605443,15z/data=!3m1!4b1!4m6!3m5!1s0x3a270bafd96c04db:0x3b44c31c98918f54!8m2!3d22.0237859!4d82.9602387!16s%2Fm%2F02p3s6x",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tilda-newra-chhattisgarh",
+  "type": "city",
+  "name": "Tilda Newra",
+  "aliases": [],
+  "stateId": "IN-chhattisgarh",
+  "districtId": null,
+  "lat": 21.55139,
+  "lng": 81.80039,
+  "originalId": "1342",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tilda+Newra,+Chhattisgarh+493114/@21.5513875,81.800389,15z/data=!3m1!4b1!4m6!3m5!1s0x3a28f38c837c25a3:0xe45db4eb8dabd529!8m2!3d21.5513879!4d81.800389!16zL20vMGY2aDBt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ }
+]

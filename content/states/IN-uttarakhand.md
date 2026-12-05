@@ -15,8 +15,22 @@ generated: true
 ## Quick facts
 - **Population:** 1,00,86,292 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset (1)
+## Cities in this dataset (15)
+- [Haridwar](/cities/city-haridwar-uttarakhand)
 - [Dehradun](/cities/city-dehradun-uttarakhand)
+- [Kashipur](/cities/city-kashipur-uttarakhand)
+- [Nainital](/cities/city-nainital-uttarakhand)
+- [Mussoorie](/cities/city-mussoorie-uttarakhand)
+- [Pauri](/cities/city-pauri-uttarakhand)
+- [Bageshwar](/cities/city-bageshwar-uttarakhand)
+- [Haldwani](/cities/city-haldwani-uttarakhand)
+- [Manglaur](/cities/city-manglaur-uttarakhand)
+- [New Tehri](/cities/city-new-tehri-uttarakhand)
+- [Pithoragarh](/cities/city-pithoragarh-uttarakhand)
+- [Rishikesh](/cities/city-rishikesh-uttarakhand)
+- [Roorkee](/cities/city-roorkee-uttarakhand)
+- [Sitarganj](/cities/city-sitarganj-uttarakhand)
+- [Srinagar](/cities/city-srinagar-uttarakhand)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

@@ -15,6 +15,26 @@ generated: true
 ## Quick facts
 - **Population:** 2,55,45,198 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
+## Cities in this dataset (19)
+- [Rajnandgaon](/cities/city-rajnandgaon-chhattisgarh)
+- [Raigarh](/cities/city-raigarh-chhattisgarh)
+- [Bhilai](/cities/city-bhilai-chhattisgarh)
+- [Raipur](/cities/city-raipur-chhattisgarh)
+- [Korba](/cities/city-korba-chhattisgarh)
+- [Bilaspur](/cities/city-bilaspur-chhattisgarh)
+- [Durg](/cities/city-durg-chhattisgarh)
+- [Ambikapur](/cities/city-ambikapur-chhattisgarh)
+- [Mahasamund](/cities/city-mahasamund-chhattisgarh)
+- [Mungeli](/cities/city-mungeli-chhattisgarh)
+- [Chirimiri](/cities/city-chirimiri-chhattisgarh)
+- [Bhatapara](/cities/city-bhatapara-chhattisgarh)
+- [Dalli Rajhara](/cities/city-dalli-rajhara-chhattisgarh)
+- [Manendragarh](/cities/city-manendragarh-chhattisgarh)
+- [Dhamtari](/cities/city-dhamtari-chhattisgarh)
+- [Jagdalpur](/cities/city-jagdalpur-chhattisgarh)
+- [Naila](/cities/city-naila-chhattisgarh)
+- [Sakti](/cities/city-sakti-chhattisgarh)
+- [Tilda Newra](/cities/city-tilda-newra-chhattisgarh)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

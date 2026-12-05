@@ -1,22 +1,1804 @@
 [
  {
+  "id": "city-achhnera-uttar-pradesh",
+  "type": "city",
+  "name": "Achhnera",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.17501,
+  "lng": 77.75399,
+  "originalId": "15",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Achhnera,+Uttar+Pradesh+283101/@27.1750083,77.75399,15z/data=!3m1!4b1!4m6!3m5!1s0x39738fecc277d179:0x5405c03de3f52056!8m2!3d27.1773695!4d77.7537913!16zL20vMGRfcHBk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Achhnera"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-agra-uttar-pradesh",
+  "type": "city",
+  "name": "Agra",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.17617,
+  "lng": 77.98001,
+  "originalId": "25",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Agra,+Uttar+Pradesh/@27.1761745,77.9800129,12z/data=!3m1!4b1!4m6!3m5!1s0x39740d857c2f41d9:0x784aef38a9523b42!8m2!3d27.1766701!4d78.0080745!16zL20vMDF6eHg5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Agra,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-prayagraj-uttar-pradesh",
+  "type": "city",
+  "name": "Prayagraj",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.40226,
+  "lng": 81.80158,
+  "originalId": "36",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Prayagraj,+Uttar+Pradesh/@25.4022637,81.8015845,12z/data=!3m1!4b1!4m6!3m5!1s0x398534c9b20bd49f:0xa2237856ad4041a!8m2!3d25.468338!4d81.8546019!16zL20vMDIwc2tj",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Prayagraj,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-amroha-uttar-pradesh",
+  "type": "city",
+  "name": "Amroha",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.89998,
+  "lng": 78.46559,
+  "originalId": "45",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Amroha,+Uttar+Pradesh/@28.8999797,78.4655889,14z/data=!3m1!4b1!4m6!3m5!1s0x390b080e5a6d11fd:0x77f1b07fe2fe1d55!8m2!3d28.9051778!4d78.467318!16zL20vMDZzeDVo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Amroha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-azamgarh-uttar-pradesh",
+  "type": "city",
+  "name": "Azamgarh",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.05685,
+  "lng": 83.18957,
+  "originalId": "68",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Azamgarh,+Uttar+Pradesh/@26.0568519,83.1895661,12z/data=!3m1!4b1!4m6!3m5!1s0x3991bcb6765cf439:0x1d301fefe3d0440b!8m2!3d26.0739138!4d83.1859495!16zL20vMDdyNjVr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Azamgarh,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bahraich-uttar-pradesh",
+  "type": "city",
+  "name": "Bahraich",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.57433,
+  "lng": 81.60233,
+  "originalId": "73",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bahraich,+Uttar+Pradesh/@27.5743289,81.6023269,14z/data=!3m1!4b1!4m6!3m5!1s0x3999a957005f1d65:0x5df751d83e3a7717!8m2!3d27.5705152!4d81.5976672!16zL20vMDUweGgw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahraich"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chandausi-uttar-pradesh",
+  "type": "city",
+  "name": "Chandausi",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.45559,
+  "lng": 78.77785,
+  "originalId": "128",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chandausi,+Uttar+Pradesh+244412/@28.4555875,78.7778488,14z/data=!3m1!4b1!4m6!3m5!1s0x390adbaffdda09ab:0xcaeb266d87293cb1!8m2!3d28.4558235!4d78.7849815!16zL20vMDk1bWxx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chandausi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-etawah-uttar-pradesh",
+  "type": "city",
+  "name": "Etawah",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.78749,
+  "lng": 79.01754,
+  "originalId": "173",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Etawah,+Uttar+Pradesh/@26.7874922,79.0175377,13z/data=!3m1!4b1!4m6!3m5!1s0x3975dfd884cf6219:0x6aa136334cfc04c5!8m2!3d26.7829103!4d79.027659!16zL20vMDJ6Y2Ny",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Etawah,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-fatehpur-sikri-uttar-pradesh",
+  "type": "city",
+  "name": "Fatehpur Sikri",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.09443,
+  "lng": 77.67354,
+  "originalId": "178",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Fatehpur+Sikri,+Uttar+Pradesh+283110/@27.0944338,77.6735415,14z/data=!3m1!4b1!4m6!3m5!1s0x397391584a53798d:0x893d46790c1fb40!8m2!3d27.0945291!4d77.6679292!16zL20vMDF2cnp3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Fatehpur_Sikri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-firozabad-uttar-pradesh",
+  "type": "city",
+  "name": "Firozabad",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.15676,
+  "lng": 78.3946,
+  "originalId": "180",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Firozabad,+Uttar+Pradesh+283203/@27.1567632,78.3945992,14z/data=!3m1!4b1!4m6!3m5!1s0x3974469872bde991:0xdf84663a8c11acee!8m2!3d27.1591961!4d78.3957331!16zL20vMDczeGtf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Firozabad"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-hapur-uttar-pradesh",
+  "type": "city",
+  "name": "Hapur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.72747,
+  "lng": 77.78325,
+  "originalId": "212",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Hapur,+Uttar+Pradesh+245101/@28.7274719,77.783246,14z/data=!3m1!4b1!4m6!3m5!1s0x390c85a8ac4090a3:0x9d56142f6a3d34e6!8m2!3d28.7305798!4d77.7758825!16zL20vMDdrdjdj",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hapur,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-hardoi-uttar-pradesh",
+  "type": "city",
+  "name": "Hardoi",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.38682,
+  "lng": 80.13903,
+  "originalId": "213",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Hardoi,+Uttar+Pradesh+241001/@27.3868216,80.1390289,13z/data=!3m1!4b1!4m6!3m5!1s0x399ef82517a25f8d:0x766ab2041faf7ced!8m2!3d27.3965071!4d80.1250479!16zL20vMDRtbTJk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hardoi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jhansi-uttar-pradesh",
+  "type": "city",
+  "name": "Jhansi",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.44112,
+  "lng": 78.56229,
+  "originalId": "244",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jhansi,+Uttar+Pradesh/@25.4411179,78.5622883,12z/data=!3m1!4b1!4m6!3m5!1s0x397776d458ba7703:0x96e9cda55c3481ca!8m2!3d25.4487699!4d78.5697526!16zL20vMDNtOXBu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jhansi,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kalpi-uttar-pradesh",
+  "type": "city",
+  "name": "Kalpi",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.12317,
+  "lng": 79.74612,
+  "originalId": "259",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kalpi,+Uttar+Pradesh+285204/@26.1231677,79.7461247,15z/data=!3m1!4b1!4m6!3m5!1s0x399da1c2152c5765:0x4f8140060ac1504e!8m2!3d26.1209624!4d79.7483995!16zL20vMDZjX3hm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kalpi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-aligarh-uttar-pradesh",
+  "type": "city",
+  "name": "Aligarh",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.9061,
+  "lng": 78.08868,
+  "originalId": "283",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Aligarh,+Uttar+Pradesh/@27.9060992,78.0886786,12z/data=!3m1!4b1!4m6!3m5!1s0x3974a48686459c8b:0x95d967276d323613!8m2!3d27.8973944!4d78.0880129!16zL20vMDJjYjY2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Aligarh,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kanpur-uttar-pradesh",
+  "type": "city",
+  "name": "Kanpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.44717,
+  "lng": 80.33838,
+  "originalId": "516",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kanpur,+Uttar+Pradesh/@26.4471737,80.3383828,12z/data=!3m1!4b1!4m6!3m5!1s0x399c4770b127c46f:0x1778302a9fbe7b41!8m2!3d26.449923!4d80.3318736!16zL20vMDFfcTdo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kanpur,_Uttar_Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-laharpur-uttar-pradesh",
+  "type": "city",
+  "name": "Laharpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.70815,
+  "lng": 80.90223,
+  "originalId": "565",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Laharpur,+Uttar+Pradesh+261135/@27.7081505,80.902226,15z/data=!3m1!4b1!4m6!3m5!1s0x3998d6aedc75f471:0x39734b36a7a121d4!8m2!3d27.710096!4d80.901416!16zL20vMGY1Y3Zr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Laharpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lakhimpur-uttar-pradesh",
+  "type": "city",
+  "name": "Lakhimpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.94266,
+  "lng": 80.77958,
+  "originalId": "567",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lakhimpur,+Uttar+Pradesh+262701/@27.9426614,80.7795793,14z/data=!3m1!4b1!4m6!3m5!1s0x399f351b50138a0f:0xff6fe2086bfb6c70!8m2!3d27.9462395!4d80.7787163!16s%2Fm%2F02r97v5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lakhimpur,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lal-gopalganj-nindaura-uttar-pradesh",
+  "type": "city",
+  "name": "Lal Gopalganj Nindaura",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.64448,
+  "lng": 81.61614,
+  "originalId": "570",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lal+Gopalganj+Nindaura,+Uttar+Pradesh+229413/@25.6444849,81.61614,14z/data=!3m1!4b1!4m6!3m5!1s0x399ada3ae8a8a573:0xf9e400101889ad82!8m2!3d25.652762!4d81.6199484!16zL20vMGY1ZDV6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lal_Gopalganj_Nindaura"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lalitpur-uttar-pradesh",
+  "type": "city",
+  "name": "Lalitpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 24.68878,
+  "lng": 78.40927,
+  "originalId": "574",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lalitpur,+Uttar+Pradesh+284403/@24.6887814,78.4092737,14z/data=!3m1!4b1!4m6!3m5!1s0x3979bba7e5a1b16f:0xee0a601a1a0f3dd7!8m2!3d24.6911707!4d78.4138183!16zL20vMDNtOW55",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lalitpur,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-loni-uttar-pradesh",
+  "type": "city",
+  "name": "Loni",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.73692,
+  "lng": 77.30124,
+  "originalId": "588",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Loni,+Ghaziabad,+Uttar+Pradesh+201102/@28.7369191,77.3012393,14z/data=!3m1!4b1!4m6!3m5!1s0x390cf95ab45c8c6b:0x4594542a1e25111e!8m2!3d28.7333526!4d77.2986264!16s%2Fm%2F02rcxbp",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Loni,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
   "id": "city-lucknow-uttar-pradesh",
   "type": "city",
   "name": "Lucknow",
   "aliases": [],
   "stateId": "IN-uttar-pradesh",
-  "districtId": "dist-lucknow-uttar-pradesh",
-  "lat": 26.85,
-  "lng": 80.95,
-  "originalId": "S010",
+  "districtId": null,
+  "lat": 26.84869,
+  "lng": 80.94251,
+  "originalId": "590",
   "original": {
-   "id": "S010",
-   "city": "Lucknow",
-   "state": "Uttar Pradesh",
-   "district": "Lucknow",
-   "latitude": "26.85",
-   "longitude": "80.95"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lucknow,+Uttar+Pradesh/@26.848692,80.9425127,12z/data=!3m1!4b1!4m6!3m5!1s0x399bfd991f32b16b:0x93ccba8909978be7!8m2!3d26.8466937!4d80.946166!16zL20vMDIydHE0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lucknow,_Uttar Pradesh"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-mathura-uttar-pradesh",
+  "type": "city",
+  "name": "Mathura",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.47437,
+  "lng": 77.68415,
+  "originalId": "678",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mathura,+Uttar+Pradesh/@27.4743744,77.6841546,13z/data=!3m1!4b1!4m6!3m5!1s0x397371163d4d5205:0x4273a09defe10ea5!8m2!3d27.4924134!4d77.673673!16zL20vMDFwcng1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mathura,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-meerut-uttar-pradesh",
+  "type": "city",
+  "name": "Meerut",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.98726,
+  "lng": 77.69896,
+  "originalId": "687",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Meerut,+Uttar+Pradesh/@28.9872622,77.6989603,12z/data=!3m1!4b1!4m6!3m5!1s0x390c64f457b66325:0x42faa83387a6be5e!8m2!3d28.9844618!4d77.7064137!16zL20vMDI1Zmo3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Meerut,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-modinagar-uttar-pradesh",
+  "type": "city",
+  "name": "Modinagar",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.83575,
+  "lng": 77.57186,
+  "originalId": "699",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Modinagar,+Uttar+Pradesh/@28.8357459,77.5718602,13z/data=!3m1!4b1!4m6!3m5!1s0x390c8aaeec09f0cf:0xb1471116544b1093!8m2!3d28.8344396!4d77.5698527!16zL20vMDd2eXh5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Modinagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-moradabad-uttar-pradesh",
+  "type": "city",
+  "name": "Moradabad",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.84315,
+  "lng": 78.76755,
+  "originalId": "705",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Moradabad,+Uttar+Pradesh/@28.8431535,78.7675523,12z/data=!3m1!4b1!4m6!3m5!1s0x390afbea2f5646c9:0xb8c97ce4e95398db!8m2!3d28.8386481!4d78.7733286!16zL20vMDY3am41",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Moradabad,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-najibabad-uttar-pradesh",
+  "type": "city",
+  "name": "Najibabad",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.60698,
+  "lng": 78.34419,
+  "originalId": "760",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Najibabad,+Uttar+Pradesh+246763/@29.6069797,78.3441922,14z/data=!3m1!4b1!4m6!3m5!1s0x390bdf0a3da46f5d:0xd4a95803f2e9f34e!8m2!3d29.6123401!4d78.3441643!16zL20vMDl2eHl4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Najibabad"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nakur-uttar-pradesh",
+  "type": "city",
+  "name": "Nakur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.91925,
+  "lng": 77.30388,
+  "originalId": "762",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nakur,+Uttar+Pradesh+247342/@29.9192509,77.3038817,15z/data=!3m1!4b1!4m6!3m5!1s0x390ef349bcf6aeb1:0x8ea07b5b0dd6cc68!8m2!3d29.9198725!4d77.3065952!16s%2Fm%2F02p2rbf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nakur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nandgaon-rural-uttar-pradesh",
+  "type": "city",
+  "name": "Nandgaon Rural",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.7164,
+  "lng": 77.38197,
+  "originalId": "767",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nandgaon+Rural,+Uttar+Pradesh/@27.7164001,77.381975,14z/data=!3m1!4b1!4m6!3m5!1s0x397317fe5a9ddaeb:0xde2cd5849dba2f6e!8m2!3d27.72726!4d77.3812494!16s%2Fm%2F02qgzbz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nanpara-uttar-pradesh",
+  "type": "city",
+  "name": "Nanpara",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.86547,
+  "lng": 81.50282,
+  "originalId": "775",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nanpara,+Uttar+Pradesh+271865/@27.8654726,81.5028211,15z/data=!3m1!4b1!4m6!3m5!1s0x3998f7ec9900f619:0x48f8d1a7bb8b5797!8m2!3d27.8674709!4d81.4992884!16zL20vMGY1cl95",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanpara"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-narora-uttar-pradesh",
+  "type": "city",
+  "name": "Narora",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.19741,
+  "lng": 78.38105,
+  "originalId": "778",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Narora,+Uttar+Pradesh/@28.1974149,78.3810461,14z/data=!3m1!4b1!4m6!3m5!1s0x390b349f0f3a3907:0xc1e7b5ba0ca589f2!8m2!3d28.196777!4d78.3813785!16zL20vMDZxMGt5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Narora"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-naugawan-sadat-uttar-pradesh",
+  "type": "city",
+  "name": "Naugawan Sadat",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.00985,
+  "lng": 78.40411,
+  "originalId": "793",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Naugawan+Sadat,+Uttar+Pradesh+244251/@29.0098474,78.404113,15z/data=!3m1!4b1!4m6!3m5!1s0x390ba6eb5a3abb6f:0xa238488a7708b05a!8m2!3d29.0041113!4d78.4041297!16s%2Fg%2F11bw8jpfl5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Naugawan_Sadat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nautanwa-uttar-pradesh",
+  "type": "city",
+  "name": "Nautanwa",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.42934,
+  "lng": 83.42367,
+  "originalId": "794",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nautanwa,+Uttar+Pradesh+273164/@27.4293438,83.4236749,14z/data=!3m1!4b1!4m6!3m5!1s0x399697860bdedded:0x9c8b26d4b401af6e!8m2!3d27.4241659!4d83.4269996!16zL20vMGYyOHE3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nautanwa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nawabganj-uttar-pradesh",
+  "type": "city",
+  "name": "Nawabganj",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.54246,
+  "lng": 79.63243,
+  "originalId": "797",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nawabganj,+Uttar+Pradesh+262406/@28.5424576,79.6324253,15z/data=!3m1!4b1!4m6!3m5!1s0x39a01143438ea667:0x89ca7706255e9972!8m2!3d28.5405365!4d79.6305599!16s%2Fm%2F02rmhzz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nawabganj"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nethaur-uttar-pradesh",
+  "type": "city",
+  "name": "Nethaur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.32472,
+  "lng": 78.38593,
+  "originalId": "804",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nethaur,+Uttar+Pradesh+246733/@29.3247197,78.3859276,15z/data=!3m1!4b1!4m6!3m5!1s0x390bc72ab98bec59:0xde9f2828c5204787!8m2!3d29.3236371!4d78.3870668!16s%2Fg%2F11c53d1gjy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-niwai-uttar-pradesh",
+  "type": "city",
+  "name": "Niwai",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.36134,
+  "lng": 75.92974,
+  "originalId": "817",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Niwai,+Rajasthan+304021/@26.3613393,75.9297387,14z/data=!3m1!4b1!4m6!3m5!1s0x396e70b136c28c1f:0x88c99059f85cf890!8m2!3d26.3595371!4d75.9269693!16zL20vMGY1dmIy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Niwai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-noida-uttar-pradesh",
+  "type": "city",
+  "name": "Noida",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.5222,
+  "lng": 77.40183,
+  "originalId": "821",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Noida,+Uttar+Pradesh/@28.5222018,77.4018255,12z/data=!3m1!4b1!4m6!3m5!1s0x390ce5a43173357b:0x37ffce30c87cc03f!8m2!3d28.5355161!4d77.3910265!16zL20vMDN3dHow",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Noida,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-noorpur-uttar-pradesh",
+  "type": "city",
+  "name": "Noorpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.14802,
+  "lng": 78.4097,
+  "originalId": "825",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Noorpur,+Uttar+Pradesh/@29.1480188,78.4097029,15z/data=!3m1!4b1!4m6!3m5!1s0x390bbba1aacea57f:0x5b4d6047c539e2cc!8m2!3d29.1511189!4d78.41266!16zL20vMGY1dm00",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Noorpur,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-obra-uttar-pradesh",
+  "type": "city",
+  "name": "Obra",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 24.47191,
+  "lng": 82.98426,
+  "originalId": "831",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Obra,+Uttar+Pradesh/@24.4719106,82.9842639,13z/data=!3m1!4b1!4m6!3m5!1s0x398ee3f1b1a9eb93:0x38dad5753505f5b1!8m2!3d24.4745021!4d82.9877866!16s%2Fm%2F02p9sdz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Obra,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-orai-uttar-pradesh",
+  "type": "city",
+  "name": "Orai",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.99615,
+  "lng": 79.45913,
+  "originalId": "834",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Orai,+Uttar+Pradesh/@25.9961535,79.4591331,13z/data=!3m1!4b1!4m6!3m5!1s0x399d7edf1179b633:0x12b04864e0a7107c!8m2!3d25.987523!4d79.4488695!16zL20vMDk2Zndw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Orai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-padrauna-uttar-pradesh",
+  "type": "city",
+  "name": "Padrauna",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.89932,
+  "lng": 83.97669,
+  "originalId": "844",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Padrauna,+Uttar+Pradesh/@26.8993153,83.976692,14z/data=!3m1!4b1!4m6!3m5!1s0x39938dab65b4a453:0x91ce76f090e7232d!8m2!3d26.8983907!4d83.9797173!16zL20vMGY1d3Z6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Padrauna"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palia-kalan-uttar-pradesh",
+  "type": "city",
+  "name": "Palia Kalan",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.43325,
+  "lng": 80.57866,
+  "originalId": "857",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palia+Kalan,+Uttar+Pradesh+262902/@28.4332462,80.5786615,15z/data=!3m1!4b1!4m6!3m5!1s0x39a1e38595b27fad:0xeed6634245609d0a!8m2!3d28.4359542!4d80.5714465!16zL20vMGY1eGQ3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palia_Kalan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-phoolpur-uttar-pradesh",
+  "type": "city",
+  "name": "Phoolpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.54995,
+  "lng": 82.08658,
+  "originalId": "929",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Phoolpur,+Uttar+Pradesh+212402/@25.5499529,82.0865822,16z/data=!3m1!4b1!4m6!3m5!1s0x399aae840bff0a97:0x55bd39782094240e!8m2!3d25.5510396!4d82.088374!16zL20vMGY1X3Fx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Phoolpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pihani-uttar-pradesh",
+  "type": "city",
+  "name": "Pihani",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.62229,
+  "lng": 80.19629,
+  "originalId": "931",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pihani,+Uttar+Pradesh+241406/@27.6222879,80.19629,15z/data=!3m1!4b1!4m6!3m5!1s0x399f03d329e76951:0x3bdd7c2d036024b0!8m2!3d27.6199798!4d80.2006713!16zL20vMGY1X3Rn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pihani"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pilibhit-uttar-pradesh",
+  "type": "city",
+  "name": "Pilibhit",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.62756,
+  "lng": 79.80951,
+  "originalId": "934",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pilibhit,+Uttar+Pradesh+262001/@28.627563,79.8095107,14z/data=!3m1!4b1!4m6!3m5!1s0x39a03f1389ce2003:0x9b73320ef48baac0!8m2!3d28.62494!4d79.8075272!16zL20vMDd2bHhz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pilibhit,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pilkhuwa-uttar-pradesh",
+  "type": "city",
+  "name": "Pilkhuwa",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.70636,
+  "lng": 77.65073,
+  "originalId": "935",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pilkhuwa,+Uttar+Pradesh+245304/@28.7063617,77.6507342,14z/data=!3m1!4b1!4m6!3m5!1s0x390c8e805851396d:0xefc5478b43db1239!8m2!3d28.7082793!4d77.656542!16zL20vMGY1X3dq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pilkhuwa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-powayan-uttar-pradesh",
+  "type": "city",
+  "name": "Powayan",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.06734,
+  "lng": 80.09734,
+  "originalId": "954",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Powayan,+Uttar+Pradesh+242401/@28.0673363,80.0973391,15z/data=!3m1!4b1!4m6!3m5!1s0x399f76239b49791b:0x11ea192f64288fe!8m2!3d28.0679273!4d80.0967906!16zL20vMGY2MHc3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Powayan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pukhrayan-uttar-pradesh",
+  "type": "city",
+  "name": "Pukhrayan",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.22399,
+  "lng": 79.83734,
+  "originalId": "962",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pukhrayan,+Uttar+Pradesh+209111/@26.2239879,79.8373363,15z/data=!3m1!4b1!4m6!3m5!1s0x399da4a3b275cbbf:0xfdadb7b4ebdb92fe!8m2!3d26.2266671!4d79.8380778!16zL20vMGY2MThf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pukhrayan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-puranpur-uttar-pradesh",
+  "type": "city",
+  "name": "Puranpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.51273,
+  "lng": 80.1486,
+  "originalId": "970",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Puranpur,+Uttar+Pradesh+262122/@28.5127277,80.1486021,15z/data=!3m1!4b1!4m6!3m5!1s0x39a1cd9b5a2390fb:0x573644ea867a0b13!8m2!3d28.5129459!4d80.1477341!16zL20vMGY2MWp5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Puranpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-purwa-uttar-pradesh",
+  "type": "city",
+  "name": "Purwa",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.4574,
+  "lng": 80.7718,
+  "originalId": "976",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Purwa,+Uttar+Pradesh/@26.4573995,80.7718019,15z/data=!3m1!4b1!4m6!3m5!1s0x399c750b8def5e69:0xb48a72dbf00f28f6!8m2!3d26.4566318!4d80.771321!16zL20vMGY2MXI0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Purwa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raebareli-uttar-pradesh",
+  "type": "city",
+  "name": "Raebareli",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.23625,
+  "lng": 81.24187,
+  "originalId": "985",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raebareli,+Uttar+Pradesh/@26.2362547,81.2418663,13z/data=!3m1!4b1!4m6!3m5!1s0x399ba14166f655d1:0x24dffd072d377f70!8m2!3d26.2144806!4d81.2528139!16zL20vMDcwYzY4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Raebareli"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rampur-maniharan-uttar-pradesh",
+  "type": "city",
+  "name": "Rampur Maniharan",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.80394,
+  "lng": 77.45773,
+  "originalId": "1029",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rampur+Maniharan,+Uttar+Pradesh+247451/@29.8039417,77.4577287,15z/data=!3m1!4b1!4m6!3m5!1s0x390e913954949db7:0x43ac2a2f92d1659e!8m2!3d29.807555!4d77.4544211!16zL20vMGY2MzQx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rampur_Maniharan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rampur-uttar-pradesh",
+  "type": "city",
+  "name": "Rampur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.79311,
+  "lng": 79.02487,
+  "originalId": "1030",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rampur,+Uttar+Pradesh/@28.7931146,79.0248742,13z/data=!3m1!4b1!4m6!3m5!1s0x390af2b557813115:0xc4046b93c3e02d1a!8m2!3d28.798299!4d79.0220287!16zL20vMDJrcDAy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rampur,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rasra-uttar-pradesh",
+  "type": "city",
+  "name": "Rasra",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.85828,
+  "lng": 83.85828,
+  "originalId": "1044",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rasra,+Uttar+Pradesh+221712/@25.8582766,83.8582778,15z/data=!3m1!4b1!4m6!3m5!1s0x399214299dbab29b:0xb3f647d7be683f29!8m2!3d25.8591065!4d83.855467!16zL20vMGY2M2Zj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rath-uttar-pradesh",
+  "type": "city",
+  "name": "Rath",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.59686,
+  "lng": 79.5624,
+  "originalId": "1046",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rath,+Uttar+Pradesh+210431/@25.596861,79.5624,14z/data=!3m1!4b1!4m6!3m5!1s0x399d4332e2baf109:0x220d538a5b4be88d!8m2!3d25.6021251!4d79.5659633!16s%2Fm%2F026dmkp",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-renukoot-colony-uttar-pradesh",
+  "type": "city",
+  "name": "Renukoot Colony",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 24.21833,
+  "lng": 83.03464,
+  "originalId": "1062",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Renukoot+Colony,+Hindalco+Colony,+Renukoot,+Uttar+Pradesh+231217/@24.218326,83.0346393,17z/data=!3m1!4b1!4m6!3m5!1s0x398edaff6267a929:0x20892c7bef6dc475!8m2!3d24.2182429!4d83.0346073!16zL20vMGY2M3o2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-reoti-uttar-pradesh",
+  "type": "city",
+  "name": "Reoti",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.84242,
+  "lng": 84.3735,
+  "originalId": "1063",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Reoti,+Uttar+Pradesh+277209/@25.8424227,84.373498,15z/data=!3m1!4b1!4m6!3m5!1s0x39928964b6e14a2d:0x24c09307fdd54cc0!8m2!3d25.8466088!4d84.3783049!16zL20vMGY2M3pr",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-robertsganj-uttar-pradesh",
+  "type": "city",
+  "name": "Robertsganj",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 24.68418,
+  "lng": 83.06612,
+  "originalId": "1070",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Robertsganj,+Uttar+Pradesh+231216/@24.6841819,83.0661249,14z/data=!3m1!4b1!4m6!3m5!1s0x398ef9c5a7931aa9:0x235bfb34fdb5c75f!8m2!3d24.6850005!4d83.0683519!16zL20vMGJtd3hk",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rudauli-uttar-pradesh",
+  "type": "city",
+  "name": "Rudauli",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.74631,
+  "lng": 81.7491,
+  "originalId": "1076",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rudauli,+Uttar+Pradesh+224120/@26.7463097,81.7490963,14z/data=!3m1!4b1!4m6!3m5!1s0x399a24cdad8dd093:0xbeff8c24b049df32!8m2!3d26.7509049!4d81.7513551!16zL20vMGY2NGNy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rudrapur-uttar-pradesh",
+  "type": "city",
+  "name": "Rudrapur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.98824,
+  "lng": 79.39555,
+  "originalId": "1077",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rudrapur,+Uttarakhand/@28.9882412,79.395554,13z/data=!3m1!4b1!4m6!3m5!1s0x39a07f9567c1f745:0xdffe5c8738783baf!8m2!3d28.9875082!4d79.4141214!16zL20vMGY2NGYz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sadabad-uttar-pradesh",
+  "type": "city",
+  "name": "Sadabad",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.43735,
+  "lng": 78.03421,
+  "originalId": "1081",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sadabad,+Uttar+Pradesh+281306/@27.437349,78.034209,14z/data=!3m1!4b1!4m6!3m5!1s0x3974873b29467865:0x8e1fb07a2f95073a!8m2!3d27.439091!4d78.0338078!16zL20vMGY2NHEy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-safipur-uttar-pradesh",
+  "type": "city",
+  "name": "Safipur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.73902,
+  "lng": 80.34809,
+  "originalId": "1088",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Safipur,+Uttar+Pradesh+209871/@26.739018,80.3480881,15z/data=!3m1!4b1!4m6!3m5!1s0x399c2422b1ef88bd:0x990c8e2b89639e7d!8m2!3d26.7350049!4d80.3463754!16zL20vMGY2NHgw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-saharanpur-uttar-pradesh",
+  "type": "city",
+  "name": "Saharanpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.96363,
+  "lng": 77.55643,
+  "originalId": "1092",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Saharanpur,+Uttar+Pradesh/@29.9636334,77.5564273,13z/data=!3m1!4b1!4m6!3m5!1s0x390eea921f841f45:0x39baf780903811f!8m2!3d29.9680035!4d77.5552066!16zL20vMDVoN3hq",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sahaspur-uttar-pradesh",
+  "type": "city",
+  "name": "Sahaspur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.12218,
+  "lng": 78.61958,
+  "originalId": "1094",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sahaspur,+Uttar+Pradesh+246745/@29.1221841,78.6195803,16z/data=!3m1!4b1!4m6!3m5!1s0x390bad7e100cf2cf:0x6a22d26a8a3734c9!8m2!3d29.1215972!4d78.6185941!16zL20vMGY2NF8z",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sahaswan-uttar-pradesh",
+  "type": "city",
+  "name": "Sahaswan",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.07116,
+  "lng": 78.7525,
+  "originalId": "1095",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sahaswan,+Uttar+Pradesh+243638/@28.0711608,78.7524998,15z/data=!3m1!4b1!4m6!3m5!1s0x39752f2a9ebb81ab:0xcc1afb22649a36f3!8m2!3d28.0724712!4d78.7561222!16zL20vMGY2NF9n",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sahawar-uttar-pradesh",
+  "type": "city",
+  "name": "Sahawar",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.79315,
+  "lng": 78.83248,
+  "originalId": "1096",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sahawar,+Uttar+Pradesh+207245/@27.7931484,78.8324832,15z/data=!3m1!4b1!4m6!3m5!1s0x3975182b41649b5d:0x4926b79eca6d9d82!8m2!3d27.7939351!4d78.8311858!16zL20vMGY2NTB3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sahjanwa-uttar-pradesh",
+  "type": "city",
+  "name": "Sahjanwa",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.75596,
+  "lng": 83.22414,
+  "originalId": "1098",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sahjanwa,+Uttar+Pradesh+273209/@26.7559561,83.2241394,14z/data=!3m1!4b1!4m6!3m5!1s0x399138e6b751955b:0x31b2944873b48908!8m2!3d26.7537849!4d83.213527!16zL20vMGY2NTI3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-saidpur-uttar-pradesh",
+  "type": "city",
+  "name": "Saidpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.55174,
+  "lng": 83.18129,
+  "originalId": "1099",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Saidpur,+Uttar+Pradesh+233221/@25.5517379,83.1812863,17z/data=!3m1!4b1!4m6!3m5!1s0x3991dfb0957f7751:0x6e1eeefc988c2a17!8m2!3d25.5517971!4d83.1833851!16s%2Fm%2F02qfq4j",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sambhal-uttar-pradesh",
+  "type": "city",
+  "name": "Sambhal",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.58508,
+  "lng": 78.57383,
+  "originalId": "1113",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sambhal,+Uttar+Pradesh/@28.5850844,78.5738325,14z/data=!3m1!4b1!4m6!3m5!1s0x390b18ca0aa308c9:0x7c77cab0efce31cd!8m2!3d28.5903614!4d78.5717631!16zL20vMGY2NWww",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-samdhan-uttar-pradesh",
+  "type": "city",
+  "name": "Samdhan",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.13618,
+  "lng": 79.70245,
+  "originalId": "1115",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Samdhan,+Uttar+Pradesh/@27.1361845,79.7024499,16z/data=!3m1!4b1!4m6!3m5!1s0x399e150f4b36a957:0xb9f94421b2a6d143!8m2!3d27.1365676!4d79.701762!16zL20vMGY2NW1k",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-samthar-uttar-pradesh",
+  "type": "city",
+  "name": "Samthar",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.84265,
+  "lng": 78.90535,
+  "originalId": "1116",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Samthar,+Uttar+Pradesh/@25.8426547,78.9053535,15z/data=!3m1!4b1!4m6!3m5!1s0x3977b0d83b0dfd11:0x7037859b852797f9!8m2!3d25.8421586!4d78.9033627!16zL20vMGY2NW5m",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sandila-uttar-pradesh",
+  "type": "city",
+  "name": "Sandila",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.06478,
+  "lng": 80.51075,
+  "originalId": "1121",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sandila,+Uttar+Pradesh+241204/@27.0647808,80.510749,14z/data=!3m1!4b1!4m6!3m5!1s0x399ebce88e2df8f5:0x4773d69f1f268f8f!8m2!3d27.0764686!4d80.5179133!16zL20vMGY2NXN5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sardhana-uttar-pradesh",
+  "type": "city",
+  "name": "Sardhana",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.14246,
+  "lng": 77.61303,
+  "originalId": "1135",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sardhana,+Uttar+Pradesh+250342/@29.1424601,77.6130292,15z/data=!3m1!4b1!4m6!3m5!1s0x390c6a4b3e8f9ff1:0x63a40e546e90d100!8m2!3d29.1450749!4d77.6163803!16zL20vMDl2Y250",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-seohara-uttar-pradesh",
+  "type": "city",
+  "name": "Seohara",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.20495,
+  "lng": 78.58863,
+  "originalId": "1157",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Seohara,+Uttar+Pradesh+246746/@29.2049546,78.5886273,14z/data=!3m1!4b1!4m6!3m5!1s0x390bb38a5e863669:0xf1bc2f2867d644ee!8m2!3d29.2012596!4d78.5944718!16zL20vMGY2N3M4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shahganj-uttar-pradesh",
+  "type": "city",
+  "name": "Shahganj",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.0562,
+  "lng": 82.68409,
+  "originalId": "1166",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shahganj,+Uttar+Pradesh/@26.0562035,82.6840926,14z/data=!3m1!4b1!4m6!3m5!1s0x39905b2da580571b:0x8cc479d6674da2f3!8m2!3d26.0564856!4d82.6814829!16s%2Fg%2F11c1pfx9v6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shahjahanpur-uttar-pradesh",
+  "type": "city",
+  "name": "Shahjahanpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.87981,
+  "lng": 79.9204,
+  "originalId": "1167",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shahjahanpur,+Uttar+Pradesh/@27.8798068,79.9204012,13z/data=!3m1!4b1!4m6!3m5!1s0x399fbcd7421e411d:0x52d38f42aa04eb79!8m2!3d27.8753399!4d79.9147268!16s%2Fg%2F121d1h86",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shamli-uttar-pradesh",
+  "type": "city",
+  "name": "Shamli",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.44842,
+  "lng": 77.30736,
+  "originalId": "1173",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shamli,+Uttar+Pradesh+247776/@29.4484152,77.3073578,14z/data=!3m1!4b1!4m6!3m5!1s0x390c2eb66d6ea5b3:0xc7a9c21f5396f4a2!8m2!3d29.4501986!4d77.3172046!16zL20vMGY2OGN6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city--uttar-pradesh",
+  "type": "city",
+  "name": "शमशाबाद गाँव",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.17957,
+  "lng": 78.0166,
+  "originalId": "1174",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/%E0%A4%B6%E0%A4%AE%E0%A4%B6%E0%A4%BE%E0%A4%AC%E0%A4%BE%E0%A4%A6+%E0%A4%97%E0%A4%BE%E0%A4%81%E0%A4%B5,+Uttar+Pradesh+282001/@27.1795669,78.0165963,15z/data=!3m1!4b1!4m6!3m5!1s0x3974772b826a9c2d:0xe162705484bf9b4a!8m2!3d27.1795674!4d78.0165963!16zL20vMGY2OGRu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shamshabad-uttar-pradesh",
+  "type": "city",
+  "name": "Shamshabad",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.53529,
+  "lng": 79.43326,
+  "originalId": "1175",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shamshabad,+Uttar+Pradesh+209503/@27.535293,79.4332552,15z/data=!3m1!4b1!4m6!3m5!1s0x399fd4dba832695b:0x770a0c77c352f7dd!8m2!3d27.53634!4d79.4394459!16s%2Fm%2F02p9skj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sherkot-uttar-pradesh",
+  "type": "city",
+  "name": "Sherkot",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.32319,
+  "lng": 78.57439,
+  "originalId": "1184",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sherkot,+Uttar+Pradesh+246747/@29.3231855,78.5743904,15z/data=!3m1!4b1!4m6!3m5!1s0x390bca2467cb89f1:0x1f05fd7df10865ad!8m2!3d29.3227736!4d78.574602!16zL20vMGY2OG1r",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shikarpur-uttar-pradesh",
+  "type": "city",
+  "name": "Shikarpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.27655,
+  "lng": 78.00951,
+  "originalId": "1187",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shikarpur,+Uttar+Pradesh+203395/@28.2765472,78.0095108,14z/data=!3m1!4b1!4m6!3m5!1s0x390b5727dd282497:0xf8a4d2a4f0ef0963!8m2!3d28.2797558!4d78.0109764!16s%2Fm%2F02p9skx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shikohabad-uttar-pradesh",
+  "type": "city",
+  "name": "Shikohabad",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.10242,
+  "lng": 78.58816,
+  "originalId": "1188",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shikohabad,+Uttar+Pradesh/@27.1024188,78.5881624,13z/data=!3m1!4b1!4m6!3m5!1s0x39744a072346b4d1:0x3c3237e5e6fd96e2!8m2!3d27.1079293!4d78.5804205!16zL20vMGY2OG56",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shishgarh-uttar-pradesh",
+  "type": "city",
+  "name": "Shishgarh",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.72947,
+  "lng": 79.31346,
+  "originalId": "1194",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shishgarh,+Uttar+Pradesh+243505/@28.7294689,79.3134571,15z/data=!3m1!4b1!4m6!3m5!1s0x390a9c3d84ab296d:0x69269b6ad6f91ee!8m2!3d28.7292648!4d79.3155716!16zL20vMGY2OHQy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sikanderpur-uttar-pradesh",
+  "type": "city",
+  "name": "Sikanderpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.47953,
+  "lng": 77.10296,
+  "originalId": "1212",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sikanderpur,+Sector+26,+Gurugram,+Haryana+122002/@28.4795284,77.1029559,16z/data=!3m1!4b1!4m6!3m5!1s0x390d192c11b915e5:0x54d57d3cf68f71f!8m2!3d28.4794221!4d77.1068059!16s%2Fg%2F11h1s00xv",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sikandra-rao-uttar-pradesh",
+  "type": "city",
+  "name": "Sikandra Rao",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.6887,
+  "lng": 78.37765,
+  "originalId": "1213",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sikandra+Rao,+Uttar+Pradesh+204215/@27.6886959,78.377645,15z/data=!3m1!4b1!4m6!3m5!1s0x3974ec207db74579:0xbba455ca14c6686!8m2!3d27.6864088!4d78.378274!16zL20vMGY2OWdy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sikandrabad-uttar-pradesh",
+  "type": "city",
+  "name": "Sikandrabad",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.44942,
+  "lng": 77.69658,
+  "originalId": "1214",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sikandrabad,+Uttar+Pradesh+203205/@28.449424,77.6965842,14z/data=!3m1!4b1!4m6!3m5!1s0x390cbda68bb95089:0x619bd79cb5f04e01!8m2!3d28.4511246!4d77.6954889!16zL20vMGY2OWgy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sirsaganj-uttar-pradesh",
+  "type": "city",
+  "name": "Sirsaganj",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.05619,
+  "lng": 78.68913,
+  "originalId": "1235",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sirsaganj,+Uttar+Pradesh+283151/@27.0561895,78.6891291,15z/data=!3m1!4b1!4m6!3m5!1s0x3975cae8b0d03a43:0x15ce1fa09bfb4ecd!8m2!3d27.0552636!4d78.6893782!16zL20vMGY2Yjhr",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sirsi-uttar-pradesh",
+  "type": "city",
+  "name": "Sirsi",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 14.61873,
+  "lng": 74.83766,
+  "originalId": "1236",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sirsi,+Karnataka/@14.618732,74.8376625,14z/data=!3m1!4b1!4m6!3m5!1s0x3bbea8d7fcd0f39b:0x83f28aeb1f2b1502!8m2!3d14.6155109!4d74.8347096!16zL20vMGJ3c25x",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sitapur-uttar-pradesh",
+  "type": "city",
+  "name": "Sitapur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.56345,
+  "lng": 80.6807,
+  "originalId": "1240",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sitapur,+Uttar+Pradesh/@27.5634477,80.6807033,13z/data=!3m1!4b1!4m6!3m5!1s0x399ed7ad6190f5d7:0xfd77c58668572f64!8m2!3d27.5680156!4d80.6789519!16zL20vMDdsYnZm",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-soron-uttar-pradesh",
+  "type": "city",
+  "name": "Soron",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.88631,
+  "lng": 78.74752,
+  "originalId": "1257",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Soron,+Uttar+Pradesh+207403/@27.8863109,78.7475216,15z/data=!3m1!4b1!4m6!3m5!1s0x397523d66582dc19:0xd07b9cb1dc06da2a!8m2!3d27.886626!4d78.7447868!16zL20vMGY2YzFn",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sultanpur-uttar-pradesh",
+  "type": "city",
+  "name": "Sultanpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.25884,
+  "lng": 82.06556,
+  "originalId": "1273",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sultanpur,+Uttar+Pradesh/@26.2588392,82.0655558,14z/data=!3m1!4b1!4m6!3m5!1s0x399a7ce4c1e7dccb:0xfef6562cafd06dd3!8m2!3d26.2585371!4d82.0659858!16zL20vMDc0cF9i",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sumerpur-uttar-pradesh",
+  "type": "city",
+  "name": "Sumerpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.15313,
+  "lng": 73.08296,
+  "originalId": "1274",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sumerpur,+Rajasthan/@25.153127,73.082963,14z/data=!3m1!4b1!4m6!3m5!1s0x3942ecb539703b3f:0x2dae06e0f7ff7f6e!8m2!3d25.1551134!4d73.078526!16zL20vMGN5d2Nu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thakurdwara-uttar-pradesh",
+  "type": "city",
+  "name": "Thakurdwara",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.19111,
+  "lng": 78.86125,
+  "originalId": "1319",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thakurdwara,+Uttar+Pradesh+244601/@29.191111,78.8612483,16z/data=!3m1!4b1!4m6!3m5!1s0x390a45a110251b0b:0xb77388f3757b9411!8m2!3d29.1911483!4d78.8607099!16zL20vMGY2ZmR0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thanabhawan-uttar-pradesh",
+  "type": "city",
+  "name": "Thanabhawan",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.59791,
+  "lng": 77.42442,
+  "originalId": "1321",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thanabhawan,+Uttar+Pradesh/@29.5979069,77.4244154,14z/data=!3m1!4b1!4m6!3m5!1s0x390e9d0e614dfdcd:0xdbb166f4083a8863!8m2!3d29.5874759!4d77.4167876!16zL20vMGNoM2Ru",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tilhar-uttar-pradesh",
+  "type": "city",
+  "name": "Tilhar",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.96585,
+  "lng": 79.74261,
+  "originalId": "1343",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tilhar,+Uttar+Pradesh+242307/@27.9658486,79.7426063,13z/data=!3m1!4b1!4m6!3m5!1s0x399f94d530ac28e1:0x95034b7fb7773d90!8m2!3d27.961879!4d79.7370938!16zL20vMGY2aDB6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tirwaganj-uttar-pradesh",
+  "type": "city",
+  "name": "Tirwaganj",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.95799,
+  "lng": 79.78898,
+  "originalId": "1363",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tirwaganj,+Uttar+Pradesh+209732/@26.9579906,79.7889786,15z/data=!3m1!4b1!4m6!3m5!1s0x399e725bceb49a71:0x5310049eff12a1e6!8m2!3d26.9594296!4d79.7890462!16zL20vMGY2aGx2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tulsipur-uttar-pradesh",
+  "type": "city",
+  "name": "Tulsipur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.52754,
+  "lng": 82.41493,
+  "originalId": "1372",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tulsipur,+Uttar+Pradesh+271208/@27.527541,82.4149311,14z/data=!3m1!4b1!4m6!3m5!1s0x3997702712666211:0xa13d14025735745c!8m2!3d27.5246311!4d82.4156829!16zL20vMGY2ajQ5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tundla-uttar-pradesh",
+  "type": "city",
+  "name": "Tundla",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.21978,
+  "lng": 78.23652,
+  "originalId": "1375",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tundla,+Uttar+Pradesh+283204/@27.2197813,78.2365214,14z/data=!3m1!4b1!4m6!3m5!1s0x397468eeec83732f:0x5a73180a17478625!8m2!3d27.2263843!4d78.2425418!16zL20vMGY2ajZj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ujhani-uttar-pradesh",
+  "type": "city",
+  "name": "Ujhani",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 28.00145,
+  "lng": 79.0081,
+  "originalId": "1387",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ujhani,+Uttar+Pradesh+243639/@28.0014489,79.0080987,15z/data=!3m1!4b1!4m6!3m5!1s0x3975386142bbb209:0xc2a5b6a3eb3eb2c3!8m2!3d28.0003235!4d79.0051685!16zL20vMGY2anJq",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-unnao-uttar-pradesh",
+  "type": "city",
+  "name": "Unnao",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.54415,
+  "lng": 80.48412,
+  "originalId": "1398",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Unnao,+Uttar+Pradesh/@26.5441465,80.4841232,13z/data=!3m1!4b1!4m6!3m5!1s0x399c15b8547a89ef:0xf7e724367e408f1b!8m2!3d26.5393449!4d80.4878195!16zL20vMDVkdGx4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-utraula-uttar-pradesh",
+  "type": "city",
+  "name": "Utraula",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.317,
+  "lng": 82.41767,
+  "originalId": "1407",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Utraula,+Uttar+Pradesh+271604/@27.3169991,82.4176736,15z/data=!3m1!4b1!4m6!3m5!1s0x39974294cf52f511:0x896ec27e21d61a4b!8m2!3d27.3175183!4d82.4183927!16zL20vMGYyOHFs",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-varanasi-uttar-pradesh",
+  "type": "city",
+  "name": "Varanasi",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.32076,
+  "lng": 82.99111,
+  "originalId": "1422",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Varanasi,+Uttar+Pradesh/@25.3207626,82.9911089,12z/data=!3m1!4b1!4m6!3m5!1s0x398e2db76febcf4d:0x68131710853ff0b5!8m2!3d25.3176452!4d82.9739144!16zL20vMDFqOTIy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vrindavan-uttar-pradesh",
+  "type": "city",
+  "name": "Vrindavan",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 27.56482,
+  "lng": 77.65937,
+  "originalId": "1449",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vrindavan,+Uttar+Pradesh/@27.5648154,77.6593709,13z/data=!3m1!4b1!4m6!3m5!1s0x39736fcb5e9a2309:0x9868374c5faaf3ce!8m2!3d27.5650088!4d77.6593394!16zL20vMDRmeXFm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Vrindavan,_Uttar Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-warhapur-uttar-pradesh",
+  "type": "city",
+  "name": "Warhapur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 29.52694,
+  "lng": 78.5606,
+  "originalId": "1461",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Warhapur,+Uttar+Pradesh+246724/@29.526935,78.5606049,15z/data=!3m1!4b1!4m6!3m5!1s0x390bd17f327f31ed:0x62f6732dd00ca976!8m2!3d29.5278873!4d78.5632461!16s%2Fg%2F11bc62vn1s",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Warhapur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-zaidpur-uttar-pradesh",
+  "type": "city",
+  "name": "Zaidpur",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 26.83019,
+  "lng": 81.32813,
+  "originalId": "1476",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Zaidpur,+Uttar+Pradesh+225414/@26.8301901,81.3281327,15z/data=!3m1!4b1!4m6!3m5!1s0x399bd9f00f1c0db9:0xe6a85f8ec9035248!8m2!3d26.833931!4d81.331402!16zL20vMDZzeHFi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Zaidpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-zamania-uttar-pradesh",
+  "type": "city",
+  "name": "Zamania",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": null,
+  "lat": 25.42181,
+  "lng": 83.55798,
+  "originalId": "1477",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Zamania,+Uttar+Pradesh+232329/@25.4218083,83.5579817,14z/data=!3m1!4b1!4m6!3m5!1s0x398e072576392847:0x1345462c040aede2!8m2!3d25.4241348!4d83.5576478!16zL20vMGY2cXZk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Zamania"
+  },
+  "sample": false
  }
 ]

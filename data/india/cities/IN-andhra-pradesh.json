@@ -1,0 +1,1379 @@
+[
+ {
+  "id": "city-adoni-andhra-pradesh",
+  "type": "city",
+  "name": "Adoni",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 15.62769,
+  "lng": 77.27121,
+  "originalId": "19",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Adoni,+Andhra+Pradesh/@15.6276881,77.2712133,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb64dc373348917:0xef0a28d2a89bf5de!8m2!3d15.6318824!4d77.2758833!16zL20vMDc0NmR2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Adoni"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-amalapuram-andhra-pradesh",
+  "type": "city",
+  "name": "Amalapuram",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.57384,
+  "lng": 82.01255,
+  "originalId": "38",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Amalapuram,+Andhra+Pradesh/@16.5738413,82.0125532,13z/data=!3m1!4b1!4m6!3m5!1s0x3a37ef83f9204c7d:0x5f9453f5c41b161e!8m2!3d16.5774798!4d82.0031455!16zL20vMGJfcWto",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Amalapuram,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-anakapalle-andhra-pradesh",
+  "type": "city",
+  "name": "Anakapalle",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 17.69407,
+  "lng": 82.99768,
+  "originalId": "46",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Anakapalle,+Andhra+Pradesh/@17.6940703,82.9976835,14z/data=!3m1!4b1!4m6!3m5!1s0x3a3970d40f7ea039:0x1b149268d4586096!8m2!3d17.6896435!4d83.0023634!16zL20vMGNnanNs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Anakapalle"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-anantapur-andhra-pradesh",
+  "type": "city",
+  "name": "Anantapur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.66496,
+  "lng": 77.59421,
+  "originalId": "48",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Anantapur,+Andhra+Pradesh/@14.6649601,77.5942064,13z/data=!3m1!4b1!4m6!3m5!1s0x3bb14ac2e6404f37:0xb810d064e2ce70e8!8m2!3d14.6824455!4d77.6017089!16zL20vMDNnbDcy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Anantapur,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bapatla-andhra-pradesh",
+  "type": "city",
+  "name": "Bapatla",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 15.91127,
+  "lng": 80.4733,
+  "originalId": "80",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bapatla,+Andhra+Pradesh/@15.9112679,80.473297,14z/data=!3m1!4b1!4m6!3m5!1s0x3a4a3f9957c7ae0b:0xe4dbc22d57620747!8m2!3d15.9039445!4d80.4671375!16zL20vMGM2d2tq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bapatla,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bheemunipatnam-andhra-pradesh",
+  "type": "city",
+  "name": "Bheemunipatnam",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 17.88849,
+  "lng": 83.44484,
+  "originalId": "107",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bheemunipatnam,+Andhra+Pradesh+531163/@17.8884945,83.4448445,15z/data=!3m1!4b1!4m6!3m5!1s0x3a39578fa06f4a07:0x77ddbc0071a90f0f!8m2!3d17.8888698!4d83.4524802!16zL20vMGYwZ3J5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bheemunipatnam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhimavaram-andhra-pradesh",
+  "type": "city",
+  "name": "Bhimavaram",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.54327,
+  "lng": 81.51614,
+  "originalId": "110",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhimavaram,+Andhra+Pradesh/@16.5432726,81.5161411,14z/data=!3m1!4b1!4m6!3m5!1s0x3a37d2a6a86d3e4b:0x4eed21243d2dcfed!8m2!3d16.544893!4d81.521241!16zL20vMDdfdDU2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhimavaram,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bobbili-andhra-pradesh",
+  "type": "city",
+  "name": "Bobbili",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 18.57429,
+  "lng": 83.36126,
+  "originalId": "119",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bobbili,+Andhra+Pradesh/@18.5742862,83.3612591,15z/data=!3m1!4b1!4m6!3m5!1s0x3a3b9b95433e0737:0xfc1f9d615a72de2a!8m2!3d18.5727886!4d83.356381!16zL20vMDliYm1y",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bobbili"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chilakaluripet-andhra-pradesh",
+  "type": "city",
+  "name": "Chilakaluripet",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.09405,
+  "lng": 80.16252,
+  "originalId": "138",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chilakaluripet,+Andhra+Pradesh/@16.0940512,80.1625242,15z/data=!3m1!4b1!4m6!3m5!1s0x3a4a636b1370eb19:0x83f184f547f89e53!8m2!3d16.0948008!4d80.1656205!16zL20vMGYwcGNm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chilakaluripet"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chirala-andhra-pradesh",
+  "type": "city",
+  "name": "Chirala",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 15.82842,
+  "lng": 80.36974,
+  "originalId": "139",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chirala,+Andhra+Pradesh/@15.8284205,80.3697436,13z/data=!3m1!4b1!4m6!3m5!1s0x3a4a4419b2b68da1:0xac1bb638f6223301!8m2!3d15.8166616!4d80.35869!16s%2Fm%2F02608tn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chirala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chittoor-andhra-pradesh",
+  "type": "city",
+  "name": "Chittoor",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 13.21636,
+  "lng": 79.10631,
+  "originalId": "142",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chittoor,+Andhra+Pradesh/@13.2163647,79.1063138,14z/data=!3m1!4b1!4m6!3m5!1s0x3bad5c1a6cca26a1:0xaaadf018b7f72797!8m2!3d13.217176!4d79.1003289!16s%2Fm%2F025syw1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chittoor,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dharmavaram-andhra-pradesh",
+  "type": "city",
+  "name": "Dharmavaram",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.41686,
+  "lng": 77.71669,
+  "originalId": "158",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dharmavaram,+Andhra+Pradesh/@14.416858,77.7166876,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb1436576c5408d:0x4f8776a22373a987!8m2!3d14.4124551!4d77.7201031!16zL20vMDZ5YjFf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dharmavaram"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-eluru-andhra-pradesh",
+  "type": "city",
+  "name": "Eluru",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.71522,
+  "lng": 81.10299,
+  "originalId": "170",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Eluru,+Andhra+Pradesh/@16.7152206,81.102986,14z/data=!3m1!4b1!4m6!3m5!1s0x3a3614cc2ea6ae59:0x2e3037c889ff351b!8m2!3d16.7106604!4d81.0945138!16zL20vMDVuNTdx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Eluru,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gooty-andhra-pradesh",
+  "type": "city",
+  "name": "Gooty",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 15.1236,
+  "lng": 77.63494,
+  "originalId": "196",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gooty,+Andhra+Pradesh/@15.1235988,77.6349449,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb694313f87b305:0x995e74716293481!8m2!3d15.1220053!4d77.634687!16zL20vMDdzcG5w",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gooty"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gudivada-andhra-pradesh",
+  "type": "city",
+  "name": "Gudivada",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.42993,
+  "lng": 80.99201,
+  "originalId": "198",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gudivada,+Andhra+Pradesh/@16.4299331,80.9920105,14z/data=!3m1!4b1!4m6!3m5!1s0x3a361ca9703a5305:0xb92bbf81640f13be!8m2!3d16.4344461!4d80.9931388!16zL20vMDdoZmo4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gudivada"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gudur-andhra-pradesh",
+  "type": "city",
+  "name": "Gudur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.14138,
+  "lng": 79.8429,
+  "originalId": "199",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gudur,+Andhra+Pradesh/@14.1413815,79.8429044,14z/data=!3m1!4b1!4m6!3m5!1s0x3a4ce3e96e46a687:0xa967196715d3b41f!8m2!3d14.1463424!4d79.8503809!16zL20vMGJxbmx6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gudur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-guntakal-andhra-pradesh",
+  "type": "city",
+  "name": "Guntakal",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 15.16581,
+  "lng": 77.37443,
+  "originalId": "201",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Guntakal,+Andhra+Pradesh/@15.1658127,77.3744283,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb6e588fd694eb9:0x7b06013dc38a2300!8m2!3d15.1660706!4d77.3769836!16zL20vMDlobmp4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Guntakal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-guntur-andhra-pradesh",
+  "type": "city",
+  "name": "Guntur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.32357,
+  "lng": 80.43452,
+  "originalId": "202",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Guntur,+Andhra+Pradesh/@16.3235706,80.4345186,13z/data=!3m1!4b1!4m6!3m5!1s0x3a4a755cb1787785:0x9f7999dd90f1e694!8m2!3d16.3066525!4d80.4365402!16zL20vMDlneXF0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Guntur,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-hindupuram-andhra-pradesh",
+  "type": "city",
+  "name": "Hindupuram",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 13.82026,
+  "lng": 77.49709,
+  "originalId": "216",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Hindupuram,+Andhra+Pradesh/@13.8202619,77.4970866,13z/data=!3m1!4b1!4m6!3m5!1s0x3bb1a37558eb49ab:0x5af44b8c44a25d7b!8m2!3d13.8222599!4d77.5009298!16zL20vMGY0emQ2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jaggaiahpet-andhra-pradesh",
+  "type": "city",
+  "name": "Jaggaiahpet",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.89683,
+  "lng": 80.10496,
+  "originalId": "228",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jaggaiahpet,+Andhra+Pradesh/@16.8968302,80.104958,14z/data=!3m1!4b1!4m6!3m5!1s0x3a35a827dab5b061:0xe71bc8a82fcc172a!8m2!3d16.898534!4d80.103347!16zL20vMGY0X3hz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaggaiahpet"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jammalamadugu-andhra-pradesh",
+  "type": "city",
+  "name": "Jammalamadugu",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.84436,
+  "lng": 78.38508,
+  "originalId": "236",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jammalamadugu,+Andhra+Pradesh+516434/@14.8443594,78.3850775,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb473fce4c10fef:0xf0a22507a11dbbe6!8m2!3d14.8448555!4d78.3824215!16zL20vMGRjZnlf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jammalamadugu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kadapa-andhra-pradesh",
+  "type": "city",
+  "name": "Kadapa",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.46836,
+  "lng": 78.82954,
+  "originalId": "251",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kadapa,+Andhra+Pradesh/@14.46836,78.8295436,13z/data=!3m1!4b1!4m6!3m5!1s0x3bb37210d4f26f87:0xaf158859a18a02a0!8m2!3d14.4673154!4d78.8242089!16zL20vMDloNjJz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kadapa,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kadiri-andhra-pradesh",
+  "type": "city",
+  "name": "Kadiri",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.12298,
+  "lng": 78.16191,
+  "originalId": "253",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kadiri,+Andhra+Pradesh/@14.1229802,78.1619123,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb3cef4f144ae5d:0x358dec2a622ff177!8m2!3d14.1137566!4d78.1610702!16zL20vMGYycTVf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kadiri,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kakinada-andhra-pradesh",
+  "type": "city",
+  "name": "Kakinada",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.97678,
+  "lng": 82.2475,
+  "originalId": "257",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kakinada,+Andhra+Pradesh/@16.9767811,82.2474968,13z/data=!3m1!4b1!4m6!3m5!1s0x3a3827ddaf59b4f7:0x92f8ddb9c89a4803!8m2!3d16.9890648!4d82.2474648!16zL20vMDVuNTY4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kakinada,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kandukur-andhra-pradesh",
+  "type": "city",
+  "name": "Kandukur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 15.22239,
+  "lng": 79.89905,
+  "originalId": "263",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kandukur,+Andhra+Pradesh/@15.2223894,79.8990529,14z/data=!3m1!4b1!4m6!3m5!1s0x3a4b128f9b2f24f3:0x6f100fd487f5f0d7!8m2!3d15.2161475!4d79.9048922!16zL20vMGY1M21y",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kandukur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kavali-andhra-pradesh",
+  "type": "city",
+  "name": "Kavali",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.91385,
+  "lng": 79.9924,
+  "originalId": "530",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kavali,+Andhra+Pradesh/@14.9138488,79.9923992,14z/data=!3m1!4b1!4m6!3m5!1s0x3a4b7bf12c1e4b15:0xf45f8db6d9c4ed6f!8m2!3d14.9131806!4d79.9929798!16zL20vMDd0bDls",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kavali"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kovvur-andhra-pradesh",
+  "type": "city",
+  "name": "Kovvur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 17.01381,
+  "lng": 81.72851,
+  "originalId": "555",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kovvur,+Andhra+Pradesh+534350/@17.013814,81.7285133,15z/data=!3m1!4b1!4m6!3m5!1s0x3a37a5ceb36fd5c1:0x6d9dabdcd338728e!8m2!3d17.0125618!4d81.727383!16zL20vMDcybG5y",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kovvur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kurnool-andhra-pradesh",
+  "type": "city",
+  "name": "Kurnool",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 15.81184,
+  "lng": 78.0398,
+  "originalId": "559",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kurnool,+Andhra+Pradesh/@15.8118442,78.039802,13z/data=!3m1!4b1!4m6!3m5!1s0x3bb5ddf506b7c6c9:0x19a7ac74f858d6f2!8m2!3d15.8281257!4d78.0372792!16zL20vMDQwbjA0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurnool,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-macherla-andhra-pradesh",
+  "type": "city",
+  "name": "Macherla",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.47265,
+  "lng": 79.4397,
+  "originalId": "595",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Macherla,+Andhra+Pradesh+522426/@16.4726548,79.4396977,14z/data=!3m1!4b1!4m6!3m5!1s0x3a354d95bbd486c7:0xddd452d3b9a89ad1!8m2!3d16.4760816!4d79.4365006!16zL20vMGY1ZnRs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Macherla"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-machilipatnam-andhra-pradesh",
+  "type": "city",
+  "name": "Machilipatnam",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.18579,
+  "lng": 81.13072,
+  "originalId": "596",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Machilipatnam,+Andhra+Pradesh/@16.1857906,81.1307194,13z/data=!3m1!4b1!4m6!3m5!1s0x3a49e7bb8e2c3e69:0x7f88ffaeefbbd4b!8m2!3d16.1808917!4d81.1302716!16zL20vMDRfejAy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Machilipatnam,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-madanapalle-andhra-pradesh",
+  "type": "city",
+  "name": "Madanapalle",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 13.55664,
+  "lng": 78.50748,
+  "originalId": "597",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Madanapalle,+Andhra+Pradesh/@13.5566445,78.5074774,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb265dbe6967fc1:0xb63fc0bc28149f4c!8m2!3d13.5560496!4d78.5010007!16zL20vMDVmd2Nm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Madanapalle,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mandapeta-andhra-pradesh",
+  "type": "city",
+  "name": "Mandapeta",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.86188,
+  "lng": 81.92915,
+  "originalId": "641",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mandapeta,+Andhra+Pradesh+533308/@16.8618774,81.9291538,14z/data=!3m1!4b1!4m6!3m5!1s0x3a3796967a31b847:0xcebd491b11d7a492!8m2!3d16.8626906!4d81.9263789!16zL20vMGY1amQ0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandapeta"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-markapur-andhra-pradesh",
+  "type": "city",
+  "name": "Markapur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 15.73629,
+  "lng": 79.26382,
+  "originalId": "674",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Markapur,+Andhra+Pradesh/@15.7362886,79.2638208,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb5318dfc5bfdc9:0xa6a950b17931d0e6!8m2!3d15.737655!4d79.2699779!16zL20vMGMwNGpf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Markapur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nagari-andhra-pradesh",
+  "type": "city",
+  "name": "Nagari",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 13.32554,
+  "lng": 79.58666,
+  "originalId": "745",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nagari,+Andhra+Pradesh+517590/@13.3255369,79.5866594,15z/data=!3m1!4b1!4m6!3m5!1s0x3a52a78d849a5127:0x69e43eabb14d8153!8m2!3d13.3193127!4d79.586075!16zL20vMGt3NzNy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagari,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-naidupeta-andhra-pradesh",
+  "type": "city",
+  "name": "Naidupeta",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 13.9027,
+  "lng": 79.89161,
+  "originalId": "755",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Naidupeta,+Andhra+Pradesh+524126/@13.9027045,79.8916089,15z/data=!3m1!4b1!4m6!3m5!1s0x3a4d1a9609804dd5:0x61fb1725b82e9143!8m2!3d13.9058635!4d79.8910459!16s%2Fm%2F02q7603",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Naidupeta"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nandyala-andhra-pradesh",
+  "type": "city",
+  "name": "Nandyala",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 15.47093,
+  "lng": 78.47439,
+  "originalId": "771",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nandyala,+Andhra+Pradesh/@15.4709266,78.4743894,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb5ad5045a0924d:0x2c210d70c215295d!8m2!3d15.4776876!4d78.487285!16zL20vMDlubjBr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nandyala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-narsapur-andhra-pradesh",
+  "type": "city",
+  "name": "Narsapur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.43212,
+  "lng": 81.6925,
+  "originalId": "776",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Narsapur,+Andhra+Pradesh+534275/@16.4321194,81.6925038,15z/data=!3m1!4b1!4m6!3m5!1s0x3a37d9c2583a3cf9:0x41538ba777949708!8m2!3d16.4393431!4d81.7014331!16s%2Fm%2F0266tzt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Narsapur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-narasaraopeta-andhra-pradesh",
+  "type": "city",
+  "name": "Narasaraopeta",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.23304,
+  "lng": 80.05042,
+  "originalId": "777",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Narasaraopeta,+Andhra+Pradesh/@16.2330353,80.0504198,14z/data=!3m1!4b1!4m6!3m5!1s0x3a4a80e219d5231d:0xdfc40d36b38556a!8m2!3d16.2359181!4d80.0496499!16zL20vMGY1czRz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Narasaraopeta"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-narsipatnam-andhra-pradesh",
+  "type": "city",
+  "name": "Narsipatnam",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 17.66859,
+  "lng": 82.6123,
+  "originalId": "786",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Narsipatnam,+Andhra+Pradesh/@17.6685943,82.6122963,15z/data=!3m1!4b1!4m6!3m5!1s0x3a3993ae25c1c96f:0xa1ec949d957368a7!8m2!3d17.6676424!4d82.6106868!16zL20vMGY1c3Js",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Narsipatnam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nellore-andhra-pradesh",
+  "type": "city",
+  "name": "Nellore",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.42896,
+  "lng": 79.9807,
+  "originalId": "807",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nellore,+Andhra+Pradesh/@14.4289599,79.9807048,13z/data=!3m1!4b1!4m6!3m5!1s0x3a4c8cca0e958771:0xd3036c2025161f55!8m2!3d14.4425987!4d79.986456!16zL20vMDF0Y2Rr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nellore,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nidadavole-andhra-pradesh",
+  "type": "city",
+  "name": "Nidadavole",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.90665,
+  "lng": 81.65537,
+  "originalId": "812",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nidadavole,+Andhra+Pradesh+534301/@16.90665,81.6553658,14z/data=!3m1!4b1!4m6!3m5!1s0x3a37b036b5261b1d:0xed65dfbff182fddf!8m2!3d16.8970864!4d81.6634478!16zL20vMGY1djI1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nidadavole"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nuzividu-andhra-pradesh",
+  "type": "city",
+  "name": "Nuzividu",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.78498,
+  "lng": 80.84455,
+  "originalId": "829",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nuzividu,+Andhra+Pradesh/@16.7849809,80.8445478,14z/data=!3m1!4b1!4m6!3m5!1s0x3a3675cbf6a62db3:0x342925c018a01e74!8m2!3d16.7875689!4d80.8490357!16zL20vMDloc205",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuzividu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ongole-andhra-pradesh",
+  "type": "city",
+  "name": "Ongole",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 15.50881,
+  "lng": 80.03162,
+  "originalId": "833",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ongole,+Andhra+Pradesh/@15.5088077,80.0316239,13z/data=!3m1!4b1!4m6!3m5!1s0x3a4b011c10366c03:0x6ee40296fd2dbcc5!8m2!3d15.5057232!4d80.049922!16zL20vMDJ3a3Q3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ongole,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palakollu-andhra-pradesh",
+  "type": "city",
+  "name": "Palakollu",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.51963,
+  "lng": 81.72358,
+  "originalId": "847",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palakollu,+Andhra+Pradesh/@16.519626,81.7235838,14z/data=!3m1!4b1!4m6!3m5!1s0x3a37dafa23f8abc1:0xfe281f58c5226d96!8m2!3d16.5179401!4d81.7253474!16zL20vMDljcXZq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palakollu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palasa-andhra-pradesh",
+  "type": "city",
+  "name": "Palasa",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 18.76994,
+  "lng": 84.40822,
+  "originalId": "853",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palasa,+Andhra+Pradesh/@18.7699442,84.4082247,15z/data=!3m1!4b1!4m6!3m5!1s0x3a3d064cb275d7c5:0x97298eade0563276!8m2!3d18.7723549!4d84.4109252!16s%2Fm%2F02pvjh8",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palasa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-parvathipuram-andhra-pradesh",
+  "type": "city",
+  "name": "Parvathipuram",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 18.77586,
+  "lng": 83.43049,
+  "originalId": "890",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Parvathipuram,+Andhra+Pradesh/@18.775862,83.4304853,14z/data=!3m1!4b1!4m6!3m5!1s0x3a3b79f0a49dd0c9:0x88a57fee502d466c!8m2!3d18.7829598!4d83.4300877!16zL20vMGY1eXpf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Parvathipuram,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pedana-andhra-pradesh",
+  "type": "city",
+  "name": "Pedana",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.2583,
+  "lng": 81.14962,
+  "originalId": "910",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pedana,+Andhra+Pradesh+521366/@16.2583027,81.149619,15z/data=!3m1!4b1!4m6!3m5!1s0x3a49e0b1a4ecfb6f:0x21d8e8a9b2178251!8m2!3d16.2577195!4d81.1453677!16zL20vMGY1enlm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pedana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-peddapuram-andhra-pradesh",
+  "type": "city",
+  "name": "Peddapuram",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 17.07836,
+  "lng": 82.13897,
+  "originalId": "911",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Peddapuram,+Andhra+Pradesh+533437/@17.0783626,82.138967,15z/data=!3m1!4b1!4m6!3m5!1s0x3a37817ad2918e1b:0x3c057fdac27e89c5!8m2!3d17.0769419!4d82.1384171!16zL20vMGMxOXQ3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Peddapuram"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pithapuram-andhra-pradesh",
+  "type": "city",
+  "name": "Pithapuram",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 17.1166,
+  "lng": 82.25671,
+  "originalId": "943",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pithapuram,+Andhra+Pradesh/@17.1165991,82.2567107,14z/data=!3m1!4b1!4m6!3m5!1s0x3a382b1fb7e1e3ff:0xa0daea71382d723b!8m2!3d17.1145559!4d82.2521517!16zL20vMGM3ZmIy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pithapuram,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ponnur-andhra-pradesh",
+  "type": "city",
+  "name": "Ponnur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.06663,
+  "lng": 80.557,
+  "originalId": "950",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ponnur,+Andhra+Pradesh+522124/@16.0666289,80.5570037,14z/data=!3m1!4b1!4m6!3m5!1s0x3a4a1160c563eae1:0x986eb6decb8c84ae!8m2!3d16.0685692!4d80.5482363!16zL20vMGY2MGp3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponnur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-proddatur-andhra-pradesh",
+  "type": "city",
+  "name": "Proddatur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.75011,
+  "lng": 78.54611,
+  "originalId": "959",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Proddatur,+Andhra+Pradesh/@14.7501064,78.5461091,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb478a0a0158009:0x68b1f18d54672624!8m2!3d14.752624!4d78.5541053!16zL20vMDlubjFs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Proddatur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-punganur-andhra-pradesh",
+  "type": "city",
+  "name": "Punganur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 13.36678,
+  "lng": 78.57238,
+  "originalId": "968",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Punganur,+Andhra+Pradesh+517247/@13.3667843,78.572385,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb27eb3b8ce6059:0x9bf361635fb66a8a!8m2!3d13.368608!4d78.5713232!16zL20vMGY2MWZn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Punganur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajamahendravaram-andhra-pradesh",
+  "type": "city",
+  "name": "Rajamahendravaram",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.9873,
+  "lng": 81.80636,
+  "originalId": "1000",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajamahendravaram,+Andhra+Pradesh/@16.9872987,81.8063581,12z/data=!3m1!4b1!4m6!3m5!1s0x3a37a3f2440c9fff:0x86b24503e305ca21!8m2!3d17.0005383!4d81.8040345!16zL20vMDQ4cHA3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajamahendravaram"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajam-andhra-pradesh",
+  "type": "city",
+  "name": "Rajam",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 18.44475,
+  "lng": 83.64085,
+  "originalId": "1003",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajam,+Andhra+Pradesh/@18.4447508,83.6408451,12z/data=!3m1!4b1!4m6!3m5!1s0x3a3c76f3ee00c37d:0x1240dcaea834a84!8m2!3d18.4497303!4d83.660774!16s%2Fm%2F026hl73",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajam,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajampet-andhra-pradesh",
+  "type": "city",
+  "name": "Rajampet",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.19369,
+  "lng": 79.15669,
+  "originalId": "1004",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajampet,+Andhra+Pradesh/@14.1936894,79.1566943,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb3251c0658f02f:0x1787f10d453703ab!8m2!3d14.1969204!4d79.1554591!16zL20vMDlkNjBx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajampet"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ramachandrapuram-andhra-pradesh",
+  "type": "city",
+  "name": "Ramachandrapuram",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.83236,
+  "lng": 82.02986,
+  "originalId": "1018",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ramachandrapuram,+Andhra+Pradesh/@16.832363,82.0298621,14z/data=!3m1!4b1!4m6!3m5!1s0x3a37920d6eebffe9:0xcdb6cf926f090b35!8m2!3d16.8324466!4d82.0347588!16s%2Fm%2F027hf5x",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramachandrapuram"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rayachoty-andhra-pradesh",
+  "type": "city",
+  "name": "Rayachoty",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.04987,
+  "lng": 78.75045,
+  "originalId": "1056",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rayachoty,+Andhra+Pradesh/@14.0498729,78.7504505,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb302295cef4a47:0xa088dc7b8d646f57!8m2!3d14.0586263!4d78.7519382!16zL20vMGY2M25s",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rayadurgam-andhra-pradesh",
+  "type": "city",
+  "name": "Rayadurgam",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.70127,
+  "lng": 76.86201,
+  "originalId": "1057",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rayadurgam,+Andhra+Pradesh/@14.7012661,76.8620071,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb735745ca0ab77:0xa03edd89ca2261b5!8m2!3d14.7005847!4d76.8500725!16zL20vMGY2M3A4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-renigunta-andhra-pradesh",
+  "type": "city",
+  "name": "Renigunta",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 13.63715,
+  "lng": 79.50389,
+  "originalId": "1061",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Renigunta,+Andhra+Pradesh/@13.6371452,79.5038882,15z/data=!3m1!4b1!4m6!3m5!1s0x3a4d490f61795069:0x36be3ea6dbd8a37b!8m2!3d13.6373232!4d79.5036674!16zL20vMGY2M3l3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-repalle-andhra-pradesh",
+  "type": "city",
+  "name": "Repalle",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.02006,
+  "lng": 80.83253,
+  "originalId": "1064",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Repalle,+Andhra+Pradesh+522265/@16.0200616,80.8325344,15z/data=!3m1!4b1!4m6!3m5!1s0x3a49f59a2391c549:0xfe237504b0eca607!8m2!3d16.0179233!4d80.8304222!16zL20vMGY2M183",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-salur-andhra-pradesh",
+  "type": "city",
+  "name": "Salur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 18.52038,
+  "lng": 83.20503,
+  "originalId": "1107",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Salur,+Andhra+Pradesh+535591/@18.52038,83.2050264,15z/data=!3m1!4b1!4m6!3m5!1s0x3a3ba2dfa48a04f9:0x230937f02bb57fba!8m2!3d18.5169856!4d83.2039419!16zL20vMGY2NWR4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-samarlakota-andhra-pradesh",
+  "type": "city",
+  "name": "Samarlakota",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 17.05151,
+  "lng": 82.1672,
+  "originalId": "1109",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Samarlakota,+Andhra+Pradesh+533440/@17.0515079,82.1671981,15z/data=!3m1!4b1!4m6!3m5!1s0x3a3780d1290cc30b:0x1ce9f136df2886ec!8m2!3d17.0500453!4d82.1679386!16zL20vMGY2NWd6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sattenapalle-andhra-pradesh",
+  "type": "city",
+  "name": "Sattenapalle",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.39657,
+  "lng": 80.14958,
+  "originalId": "1144",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sattenapalle,+Andhra+Pradesh/@16.3965689,80.149581,15z/data=!3m1!4b1!4m6!3m5!1s0x3a35817d7ce39d05:0xc4aca0887504812!8m2!3d16.3960329!4d80.1492601!16s%2Fm%2F05zymf_",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-srikakulam-andhra-pradesh",
+  "type": "city",
+  "name": "Srikakulam",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 18.30315,
+  "lng": 83.89049,
+  "originalId": "1260",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Srikakulam,+Andhra+Pradesh/@18.3031495,83.8904856,13z/data=!3m1!4b1!4m6!3m5!1s0x3a3c150ef1737321:0xa45cf11898953b7!8m2!3d18.2949165!4d83.8938018!16zL20vMDM0dnMz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-srikalahasti-andhra-pradesh",
+  "type": "city",
+  "name": "Srikalahasti",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 13.74916,
+  "lng": 79.70328,
+  "originalId": "1261",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Srikalahasti,+Andhra+Pradesh/@13.7491595,79.7032848,14z/data=!3m1!4b1!4m6!3m5!1s0x3a4d3e543dbbc769:0xc759d83ecf891652!8m2!3d13.7527145!4d79.7066722!16zL20vMGY2YzVs",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sullurupeta-andhra-pradesh",
+  "type": "city",
+  "name": "Sullurupeta",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 13.70116,
+  "lng": 80.0252,
+  "originalId": "1271",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sullurupeta,+Andhra+Pradesh+524121/@13.7011592,80.0251995,15z/data=!3m1!4b1!4m6!3m5!1s0x3a4d74b9f96cad3d:0x5c64dfcdec37a1f3!8m2!3d13.7008756!4d80.0209065!16zL20vMDc3cGMx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tadepalligudem-andhra-pradesh",
+  "type": "city",
+  "name": "Tadepalligudem",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.81041,
+  "lng": 81.52523,
+  "originalId": "1289",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tadepalligudem,+Andhra+Pradesh/@16.8104065,81.525225,14z/data=!3m1!4b1!4m6!3m5!1s0x3a37b4b0bbc92bb3:0x1f27672b7735020a!8m2!3d16.8072523!4d81.5316033!16zL20vMDlfd3lu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tadipatri-andhra-pradesh",
+  "type": "city",
+  "name": "Tadipatri",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.90409,
+  "lng": 78.002,
+  "originalId": "1290",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tadipatri,+Andhra+Pradesh/@14.904094,78.0020007,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb41cadcd3b8d9f:0xd1bff73d9d4719fc!8m2!3d14.9091024!4d78.0092047!16zL20vMGY2ZGI1",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tanuku-andhra-pradesh",
+  "type": "city",
+  "name": "Tanuku",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.75651,
+  "lng": 81.67661,
+  "originalId": "1303",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tanuku,+Andhra+Pradesh/@16.7565064,81.6766119,13z/data=!3m1!4b1!4m6!3m5!1s0x3a37b7f1a2cc11d3:0xda43fc471176fce!8m2!3d16.7565815!4d81.6769714!16zL20vMDl6M2Y0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tenali-andhra-pradesh",
+  "type": "city",
+  "name": "Tenali",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.23983,
+  "lng": 80.64432,
+  "originalId": "1314",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tenali,+Andhra+Pradesh/@16.2398305,80.6443209,13z/data=!3m1!4b1!4m6!3m5!1s0x3a4a060909a7ff8f:0xccde79630e05e514!8m2!3d16.237933!4d80.6444099!16zL20vMDUzeXlf",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tirupati-andhra-pradesh",
+  "type": "city",
+  "name": "Tirupati",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 13.62765,
+  "lng": 79.4265,
+  "originalId": "1356",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tirupati,+Andhra+Pradesh/@13.6276524,79.4265032,12z/data=!3m1!4b1!4m6!3m5!1s0x3a4d4b0f88620427:0xcf4152d1daca0cac!8m2!3d13.6287557!4d79.4191795!16zL20vMDg5bHJj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tiruvuru-andhra-pradesh",
+  "type": "city",
+  "name": "Tiruvuru",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 17.11148,
+  "lng": 80.61574,
+  "originalId": "1362",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tiruvuru,+Andhra+Pradesh+521235/@17.1114758,80.6157433,14z/data=!3m1!4b1!4m6!3m5!1s0x3a34328b7ced6f0f:0x9a112d76822917af!8m2!3d17.1139213!4d80.6089198!16s%2Fg%2F1hf_crj0h",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tuni-andhra-pradesh",
+  "type": "city",
+  "name": "Tuni",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 17.35685,
+  "lng": 82.54342,
+  "originalId": "1376",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tuni,+Andhra+Pradesh/@17.3568534,82.5434228,15z/data=!3m1!4b1!4m6!3m5!1s0x3a39c7eeedabf617:0xb10a0409553b2a7b!8m2!3d17.3573261!4d82.544292!16zL20vMGY2ajh3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-uravakonda-andhra-pradesh",
+  "type": "city",
+  "name": "Uravakonda",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.94483,
+  "lng": 77.25285,
+  "originalId": "1402",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Uravakonda,+Andhra+Pradesh+515812/@14.9448331,77.2528456,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb6d936f39dc5c3:0xb682d53470b5adc8!8m2!3d14.9441154!4d77.2577817!16zL20vMGY2a2tz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-venkatagiri-andhra-pradesh",
+  "type": "city",
+  "name": "Venkatagiri",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 13.95523,
+  "lng": 79.59067,
+  "originalId": "1429",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Venkatagiri,+Andhra+Pradesh+524132/@13.9552253,79.5906711,14z/data=!3m1!4b1!4m6!3m5!1s0x3a4d25e86c52bf17:0x824e983cd2dd931e!8m2!3d13.9590539!4d79.5807965!16zL20vMGY2bXo3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vijayawada-andhra-pradesh",
+  "type": "city",
+  "name": "Vijayawada",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.51016,
+  "lng": 80.64488,
+  "originalId": "1435",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vijayawada,+Andhra+Pradesh/@16.5101648,80.6448843,13z/data=!3m1!4b1!4m6!3m5!1s0x3a35eff9482d944b:0x939b7e84ab4a0265!8m2!3d16.5061743!4d80.6480153!16zL20vMDM4NWs3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vinukonda-andhra-pradesh",
+  "type": "city",
+  "name": "Vinukonda",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 16.05287,
+  "lng": 79.74124,
+  "originalId": "1440",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vinukonda,+Andhra+Pradesh+522647/@16.0528707,79.7412374,14z/data=!3m1!4b1!4m6!3m5!1s0x3a4a962aba0a9e9d:0xf842b385219f7aab!8m2!3d16.0498456!4d79.7405355!16zL20vMGY2bmxu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-visakhapatnam-andhra-pradesh",
+  "type": "city",
+  "name": "Visakhapatnam",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 17.7381,
+  "lng": 83.26259,
+  "originalId": "1444",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Visakhapatnam,+Andhra+Pradesh/@17.7381035,83.2625912,11z/data=!3m1!4b1!4m6!3m5!1s0x3a39431389e6973f:0x92d9c20395498468!8m2!3d17.6868159!4d83.2184815!16zL20vMDFqbXBm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Visakhapatnam,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vizianagaram-andhra-pradesh",
+  "type": "city",
+  "name": "Vizianagaram",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 18.09999,
+  "lng": 83.40322,
+  "originalId": "1448",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vizianagaram,+Andhra+Pradesh/@18.0999939,83.4032189,13z/data=!3m1!4b1!4m6!3m5!1s0x3a3be517fcf0885f:0xe85104bb5f291d8d!8m2!3d18.1066576!4d83.3955506!16zL20vMDUzN2hq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Vizianagaram,_Andhra Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-yemmiganur-andhra-pradesh",
+  "type": "city",
+  "name": "Yemmiganur",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 15.77503,
+  "lng": 77.47699,
+  "originalId": "1473",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Yemmiganur,+Andhra+Pradesh+518360/@15.7750341,77.4769867,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb640b7e5b33137:0x5be3c77457872586!8m2!3d15.7734175!4d77.4719551!16zL20vMDc3MXEy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Yemmiganur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-yerraguntla-andhra-pradesh",
+  "type": "city",
+  "name": "Yerraguntla",
+  "aliases": [],
+  "stateId": "IN-andhra-pradesh",
+  "districtId": null,
+  "lat": 14.64099,
+  "lng": 78.54072,
+  "originalId": "1474",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Yerraguntla,+Andhra+Pradesh+516309/@14.6409892,78.5407238,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb3841679332e3b:0xcb6ce9b0adf95438!8m2!3d14.6375051!4d78.5406992!16zL20vMGY2cWxw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Yerraguntla"
+  },
+  "sample": false
+ }
+]

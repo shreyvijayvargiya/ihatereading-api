@@ -1,0 +1,87 @@
+[
+ {
+  "id": "city-agartala-tripura",
+  "type": "city",
+  "name": "Agartala",
+  "aliases": [],
+  "stateId": "IN-tripura",
+  "districtId": null,
+  "lat": 23.852,
+  "lng": 91.29493,
+  "originalId": "24",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Agartala,+Tripura/@23.851997,91.2949343,12z/data=!3m1!4b1!4m6!3m5!1s0x3753f40dc94123a7:0xd0a1263c6c40c8c7!8m2!3d23.831457!4d91.2867777!16zL20vMDI5NHp3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Agartala,_Tripura"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-belonia-tripura",
+  "type": "city",
+  "name": "Belonia",
+  "aliases": [],
+  "stateId": "IN-tripura",
+  "districtId": null,
+  "lat": 23.24624,
+  "lng": 91.46538,
+  "originalId": "94",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Belonia,+Tripura/@23.2462396,91.465382,14z/data=!3m1!4b1!4m6!3m5!1s0x375373dc34a8f3fb:0x8142919cfd2fdda1!8m2!3d23.2505447!4d91.4711248!16s%2Fm%2F0c3_hb9",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Belonia,_Tripura"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dharmanagar-tripura",
+  "type": "city",
+  "name": "Dharmanagar",
+  "aliases": [],
+  "stateId": "IN-tripura",
+  "districtId": null,
+  "lat": 24.38409,
+  "lng": 92.15963,
+  "originalId": "157",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dharmanagar,+Tripura/@24.3840937,92.1596289,13z/data=!3m1!4b1!4m6!3m5!1s0x3751ece5d004e9d1:0x7aea66e60718b4f5!8m2!3d24.3783242!4d92.1548473!16zL20vMGYxZGtn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dharmanagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kailashahar-tripura",
+  "type": "city",
+  "name": "Kailashahar",
+  "aliases": [],
+  "stateId": "IN-tripura",
+  "districtId": null,
+  "lat": 24.32227,
+  "lng": 92.00599,
+  "originalId": "255",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kailashahar,+Tripura/@24.3222653,92.005992,14z/data=!3m1!4b1!4m6!3m5!1s0x37518fe1e2c29fdb:0x3a4a25902150212b!8m2!3d24.3268117!4d92.0126276!16zL20vMGI5NWp6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kailashahar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-khowai-tripura",
+  "type": "city",
+  "name": "Khowai",
+  "aliases": [],
+  "stateId": "IN-tripura",
+  "districtId": null,
+  "lat": 24.07071,
+  "lng": 91.60534,
+  "originalId": "541",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Khowai,+Tripura/@24.0707073,91.6053386,14z/data=!3m1!4b1!4m6!3m5!1s0x3753d92fc1be46c1:0xa65c2f9c1c5aa090!8m2!3d24.0688744!4d91.6037913!16zL20vMGJfaGho",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Khowai"
+  },
+  "sample": false
+ }
+]

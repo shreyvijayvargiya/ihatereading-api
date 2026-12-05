@@ -1,0 +1,36 @@
+[
+ {
+  "id": "city-naharlagun-arunachal-pradesh",
+  "type": "city",
+  "name": "Naharlagun",
+  "aliases": [],
+  "stateId": "IN-arunachal-pradesh",
+  "districtId": null,
+  "lat": 27.10863,
+  "lng": 93.6984,
+  "originalId": "754",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Naharlagun+791110/@27.1086304,93.6983979,15z/data=!3m1!4b1!4m6!3m5!1s0x3744008ae79f8151:0x9e55bdbbfa2f4310!8m2!3d27.1086309!4d93.6983979!16zL20vMGYxajV4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Naharlagun"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pasighat-arunachal-pradesh",
+  "type": "city",
+  "name": "Pasighat",
+  "aliases": [],
+  "stateId": "IN-arunachal-pradesh",
+  "districtId": null,
+  "lat": 28.06408,
+  "lng": 95.31755,
+  "originalId": "893",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pasighat/@28.0640759,95.3175542,13z/data=!3m1!4b1!4m6!3m5!1s0x373f96c3a0c72f09:0x2a6b8445d41d326c!8m2!3d28.0631741!4d95.3239197!16zL20vMDVuNjM3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pasighat"
+  },
+  "sample": false
+ }
+]

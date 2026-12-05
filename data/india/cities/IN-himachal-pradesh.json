@@ -1,0 +1,121 @@
+[
+ {
+  "id": "city-mandi-himachal-pradesh",
+  "type": "city",
+  "name": "Mandi",
+  "aliases": [],
+  "stateId": "IN-himachal-pradesh",
+  "districtId": null,
+  "lat": 31.70946,
+  "lng": 76.94075,
+  "originalId": "644",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mandi,+Himachal+Pradesh+175001/@31.7094599,76.9407534,14z/data=!3m1!4b1!4m6!3m5!1s0x3904e238c88ea491:0x87e6743a04fb62fe!8m2!3d31.7087153!4d76.9320104!16zL20vMDhrOHZk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandi,_Himachal Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nahan-himachal-pradesh",
+  "type": "city",
+  "name": "Nahan",
+  "aliases": [],
+  "stateId": "IN-himachal-pradesh",
+  "districtId": null,
+  "lat": 30.56004,
+  "lng": 77.29335,
+  "originalId": "753",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nahan,+Himachal+Pradesh+173001/@30.560043,77.2933459,15z/data=!3m1!4b1!4m6!3m5!1s0x390f0c0853d80c9b:0xdaf447e96e7ae7c3!8m2!3d30.5614132!4d77.2967984!16zL20vMDVwOW03",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nahan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palampur-himachal-pradesh",
+  "type": "city",
+  "name": "Palampur",
+  "aliases": [],
+  "stateId": "IN-himachal-pradesh",
+  "districtId": null,
+  "lat": 32.11929,
+  "lng": 76.54068,
+  "originalId": "850",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palampur,+Himachal+Pradesh/@32.1192862,76.5406753,13z/data=!3m1!4b1!4m6!3m5!1s0x3904b3e0d1e63ac9:0x11046afda32dfd59!8m2!3d32.1108599!4d76.5362526!16zL20vMGNtdnAw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palampur,_Himachal Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shimla-himachal-pradesh",
+  "type": "city",
+  "name": "Shimla",
+  "aliases": [],
+  "stateId": "IN-himachal-pradesh",
+  "districtId": null,
+  "lat": 31.07822,
+  "lng": 77.15902,
+  "originalId": "1190",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shimla,+Himachal+Pradesh/@31.0782194,77.1590212,13z/data=!3m1!4b1!4m6!3m5!1s0x390578e3e35d6e67:0x1f7e7ff6ff9f54b7!8m2!3d31.104963!4d77.1639874!16zL20vMDJwM215",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-solan-himachal-pradesh",
+  "type": "city",
+  "name": "Solan",
+  "aliases": [],
+  "stateId": "IN-himachal-pradesh",
+  "districtId": null,
+  "lat": 30.90177,
+  "lng": 77.09873,
+  "originalId": "1249",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Solan,+Himachal+Pradesh/@30.9017696,77.0987335,14z/data=!3m1!4b1!4m6!3m5!1s0x390f86b5eef4ee27:0xa5e81a26852325ef!8m2!3d30.9084245!4d77.0999031!16zL20vMDJ0NWJt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sujanpur-tira-himachal-pradesh",
+  "type": "city",
+  "name": "Sujanpur Tira",
+  "aliases": [],
+  "stateId": "IN-himachal-pradesh",
+  "districtId": null,
+  "lat": 31.83185,
+  "lng": 76.50029,
+  "originalId": "1270",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sujanpur+Tira,+Himachal+Pradesh+176110/@31.8318467,76.5002919,16z/data=!3m1!4b1!4m6!3m5!1s0x3904cd75c83b8bdd:0x905fe42654990ffe!8m2!3d31.833859!4d76.5054652!16zL20vMGY2aDZ5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sundar-nagar-himachal-pradesh",
+  "type": "city",
+  "name": "Sundar Nagar",
+  "aliases": [],
+  "stateId": "IN-himachal-pradesh",
+  "districtId": null,
+  "lat": 31.53107,
+  "lng": 76.89714,
+  "originalId": "1279",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sundar+Nagar,+Himachal+Pradesh/@31.5310669,76.8971408,15z/data=!3m1!4b1!4m6!3m5!1s0x3905199b7ac797a3:0x94e8fb0b8f87d989!8m2!3d31.5299004!4d76.888941!16zL20vMGY2Y3h2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ }
+]

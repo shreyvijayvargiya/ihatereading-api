@@ -21,6 +21,13 @@ export function createApp({ dataRoot = 'data', contentRoot = 'content', distRoot
   const best = (id, ind) => (obsBy.get(id + '|' + ind) ?? []).filter((o) => o.value != null).sort((a, b) => CONF[b.confidence] - CONF[a.confidence] || (b.referenceYear ?? 0) - (a.referenceYear ?? 0))[0] ?? null;
   const obsOf = (id) => st.observations.filter((o) => o.entityId === id);
   const recordCount = new Map(); for (const o of st.observations) recordCount.set(o.sourceId, (recordCount.get(o.sourceId) ?? 0) + 1);
+  const slimFile = `${dataRoot}/india/source/kaggle-locations.json`;
+  const slim = new Map(fs.existsSync(slimFile) ? JSON.parse(fs.readFileSync(slimFile, 'utf8')).map((r) => [r.id, r]) : []);
+  const authored = fs.existsSync(`${dataRoot}/authored`) ? Object.assign({}, ...fs.readdirSync(`${dataRoot}/authored`).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(`${dataRoot}/authored/${f}`, 'utf8')).notes)) : {};
+  // Per-category detail for the map side panel: sourced statistics first, then Wikipedia sentences, then the AI-authored draft; each labelled.
+  const categoryDetails = (id) => CATEGORIES.map((c) => ({ id: c.id, name: c.name,
+    stats: st.indicators.filter((i) => i.category === c.id).map((i) => ({ indicator: i, best: best(id, i.id) })).filter((x) => x.best),
+    wikipedia: slim.get(id)?.sections?.[c.id] ?? [], authored: authored[id]?.[c.id] ?? null }));
   const popOf = (id) => best(id, 'population')?.value ?? 0;
   const indicator = (id) => st.indicators.find((i) => i.id === id);
 
@@ -61,7 +68,7 @@ export function createApp({ dataRoot = 'data', contentRoot = 'content', distRoot
     res.json({ entity: e, parent: e.stateId ? st.entities.get(e.stateId) : null,
       children: [...st.cities, ...st.districts].filter((c) => c.stateId === e.id || c.districtId === e.id).sort((a, b) => popOf(b.id) - popOf(a.id)).slice(0, 60).map((c) => ({ id: c.id, name: c.name, type: c.type, lat: c.lat, lng: c.lng })),
       statistics: stats, observations: obsOf(e.id), siblings: e.stateId ? st.cities.filter((c) => c.stateId === e.stateId && c.id !== e.id).slice(0, 8).map((c) => ({ id: c.id, name: c.name, type: c.type })) : [],
-      childCount: [...st.cities, ...st.districts].filter((c) => c.stateId === e.id || c.districtId === e.id).length, hasArticle: articles.byId.has(e.id) });
+      childCount: [...st.cities, ...st.districts].filter((c) => c.stateId === e.id || c.districtId === e.id).length, hasArticle: articles.byId.has(e.id), intro: slim.get(e.id)?.intro?.split('\n\n')[0] ?? null, wikipediaUrl: slim.get(e.id)?.wikipediaUrl ?? null, categories: categoryDetails(e.id) });
   });
   api.get('/articles/:id', (req, res) => {
     const a = articles.byId.get(req.params.id); if (!a) return res.status(404).json({ error: 'not found' });

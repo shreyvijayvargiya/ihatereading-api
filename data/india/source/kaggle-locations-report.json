@@ -1,0 +1,88 @@
+{
+ "file": "loc.csv",
+ "rows": 1167,
+ "kept": 1147,
+ "withWikipedia": 727,
+ "rejected": [
+  {
+   "name": "Kadi",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Kalyan dombivali",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Anand",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Baramula",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Lahar",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Sri Lanka",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Loha",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Margherita",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Mul",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Nagina",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Pathri",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Patti",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Pen",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Puducherry",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Rajouri",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Rau",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Sambhar",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Tarana",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Vita",
+   "reason": "state not resolvable"
+  },
+  {
+   "name": "Wadi",
+   "reason": "state not resolvable"
+  }
+ ]
+}

@@ -1,22 +1,665 @@
 [
  {
+  "id": "city-arambag-west-bengal",
+  "type": "city",
+  "name": "Arambag",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.88273,
+  "lng": 87.78476,
+  "originalId": "54",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Arambag,+West+Bengal/@22.8827274,87.7847635,14z/data=!3m1!4b1!4m6!3m5!1s0x39f813e567856d89:0x4ca90fcdde5ad886!8m2!3d22.8765026!4d87.7909507!16zL20vMGYwNXQy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Arambag"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-asansol-west-bengal",
+  "type": "city",
+  "name": "Asansol",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 23.68352,
+  "lng": 86.99428,
+  "originalId": "61",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Asansol,+West+Bengal/@23.6835171,86.9942756,12z/data=!3m1!4b1!4m6!3m5!1s0x39f71f0ea1022529:0xf888f7e7fd11cefe!8m2!3d23.6888636!4d86.9660638!16zL20vMDNtZHQz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Asansol"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-berhampore-west-bengal",
+  "type": "city",
+  "name": "Berhampore",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 24.10023,
+  "lng": 88.25987,
+  "originalId": "72",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Berhampore,+West+Bengal/@24.1002277,88.2598686,13z/data=!3m1!4b1!4m6!3m5!1s0x39f97dd5c0281a4d:0xcde56981df08cd8!8m2!3d24.0982607!4d88.268411!16zL20vMDlkOXAy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Berhampore"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-balurghat-west-bengal",
+  "type": "city",
+  "name": "Balurghat",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 25.23857,
+  "lng": 88.78083,
+  "originalId": "78",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Balurghat,+West+Bengal/@25.2385694,88.7808287,14z/data=!3m1!4b1!4m6!3m5!1s0x39fb61ceb724c9cd:0xb6483b4d19bf91b3!8m2!3d25.2372834!4d88.7830612!16zL20vMDdsaHF3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Balurghat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bankura-west-bengal",
+  "type": "city",
+  "name": "Bankura",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 23.22916,
+  "lng": 87.06305,
+  "originalId": "79",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bankura,+West+Bengal/@23.2291611,87.0630459,14z/data=!3m1!4b1!4m6!3m5!1s0x39f7a58c5fc2b411:0xfdbd0b45c0b4aa70!8m2!3d23.2312686!4d87.0783875!16zL20vMDk5MzBq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bankura"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-darjeeling-west-bengal",
+  "type": "city",
+  "name": "Darjeeling",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 27.03319,
+  "lng": 88.26468,
+  "originalId": "148",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Darjeeling,+West+Bengal/@27.0331949,88.2646751,13z/data=!3m1!4b1!4m6!3m5!1s0x39e42e654cf501bb:0x4175555979d4702a!8m2!3d27.0430185!4d88.2678554!16zL20vMDE5amxx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Darjeeling"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-malda-west-bengal",
+  "type": "city",
+  "name": "Malda",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 25.0073,
+  "lng": 88.13801,
+  "originalId": "171",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Malda,+West+Bengal/@25.0072988,88.1380117,14z/data=!3m1!4b1!4m6!3m5!1s0x39fafdc4bb4f265f:0xd2f3ad3661f39c5a!8m2!3d25.0108408!4d88.1410967!16zL20vMDhzZnE1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Malda,_West Bengal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gangarampur-west-bengal",
+  "type": "city",
+  "name": "Gangarampur",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 25.40409,
+  "lng": 88.53062,
+  "originalId": "186",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gangarampur,+West+Bengal+733124/@25.4040875,88.5306216,14z/data=!3m1!4b1!4m6!3m5!1s0x39fb46eaade58205:0x39a5db797494b709!8m2!3d25.40091!4d88.5323606!16zL20vMGYxaGNt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gangarampur,_West Bengal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-habra-west-bengal",
+  "type": "city",
+  "name": "Habra",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.83864,
+  "lng": 88.65252,
+  "originalId": "208",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Habra,+West+Bengal/@22.8386449,88.652516,14z/data=!3m1!4b1!4m6!3m5!1s0x39f8b05b5bbc32af:0x1c137b4a7842c5fc!8m2!3d22.8408094!4d88.6535105!16zL20vMDhzZnYy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Habra"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chinsurah-west-bengal",
+  "type": "city",
+  "name": "Chinsurah",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.90274,
+  "lng": 88.38973,
+  "originalId": "220",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chinsurah,+West+Bengal/@22.902745,88.3897331,13z/data=!3m1!4b1!4m6!3m5!1s0x39f893dbd4300835:0xeaaf1f3b1143711d!8m2!3d22.9011588!4d88.3898552!16s%2Fm%2F012m63dy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chinsurah"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jalpaiguri-west-bengal",
+  "type": "city",
+  "name": "Jalpaiguri",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 26.53245,
+  "lng": 88.68173,
+  "originalId": "234",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jalpaiguri,+West+Bengal/@26.5324504,88.6817265,13z/data=!3m1!4b1!4m6!3m5!1s0x39e4795a4544dc7b:0xfd44f1fea54c9c40!8m2!3d26.5214579!4d88.7195567!16zL20vMDZ0Y3dt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jalpaiguri,_West Bengal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jhargram-west-bengal",
+  "type": "city",
+  "name": "Jhargram",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.45119,
+  "lng": 87.00049,
+  "originalId": "245",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jhargram,+West+Bengal/@22.4511901,87.0004851,13z/data=!3m1!4b1!4m6!3m5!1s0x3a1d7bcae512b101:0xd6cf20a23cf93fab!8m2!3d22.4549909!4d86.9974385!16zL20vMDhtYmp4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jhargram,_West Bengal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kalimpong-west-bengal",
+  "type": "city",
+  "name": "Kalimpong",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 27.06201,
+  "lng": 88.47725,
+  "originalId": "258",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kalimpong,+West+Bengal/@27.0620078,88.4772456,13z/data=!3m1!4b1!4m6!3m5!1s0x39e421ff94ad4ae1:0x1afb5b8db2de1c2f!8m2!3d27.0593562!4d88.4694535!16zL20vMDIzMjI4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kalimpong"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kharagpur-west-bengal",
+  "type": "city",
+  "name": "Kharagpur",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.3309,
+  "lng": 87.2625,
+  "originalId": "539",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kharagpur,+West+Bengal/@22.3309041,87.262499,12z/data=!3m1!4b1!4m6!3m5!1s0x3a1d44143b5c99a1:0xf37ae5b844180ec4!8m2!3d22.3451723!4d87.3047053!16zL20vMDQ3MHpn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kharagpur,_West Bengal"
+  },
+  "sample": false
+ },
+ {
   "id": "city-kolkata-west-bengal",
   "type": "city",
   "name": "Kolkata",
   "aliases": [],
   "stateId": "IN-west-bengal",
-  "districtId": "dist-kolkata-west-bengal",
-  "lat": 22.57,
-  "lng": 88.36,
-  "originalId": "S006",
+  "districtId": null,
+  "lat": 22.53543,
+  "lng": 88.34735,
+  "originalId": "547",
   "original": {
-   "id": "S006",
-   "city": "Kolkata",
-   "state": "West Bengal",
-   "district": "Kolkata",
-   "latitude": "22.57",
-   "longitude": "88.36"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kolkata,+West+Bengal/@22.5354273,88.3473527,12z/data=!3m1!4b1!4m6!3m5!1s0x39f882db4908f667:0x43e330e68f6c2cbc!8m2!3d22.5743545!4d88.3628734!16zL20vMGN2dzk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kolkata,_West Bengal"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-maynaguri-west-bengal",
+  "type": "city",
+  "name": "Maynaguri",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 26.56623,
+  "lng": 88.82644,
+  "originalId": "620",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Maynaguri,+West+Bengal+735224/@26.5662271,88.826437,14z/data=!3m1!4b1!4m6!3m5!1s0x39e387afab568465:0x3a2ef89fb09ab97a!8m2!3d26.5738294!4d88.8214984!16zL20vMGY1Z19z",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Maynaguri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mathabhanga-west-bengal",
+  "type": "city",
+  "name": "Mathabhanga",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 26.34292,
+  "lng": 89.21449,
+  "originalId": "677",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mathabhanga,+West+Bengal+736146/@26.3429242,89.2144935,16z/data=!3m1!4b1!4m6!3m5!1s0x39e308c2d19ba21d:0x74e96ff6c4265ffd!8m2!3d26.3427291!4d89.2153363!16zL20vMGY1bGp2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mathabhanga"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-midnapore-west-bengal",
+  "type": "city",
+  "name": "Midnapore",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.43074,
+  "lng": 87.31856,
+  "originalId": "686",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Midnapore,+West+Bengal/@22.4307407,87.3185634,13z/data=!3m1!4b1!4m6!3m5!1s0x3a1d5b398c19fb15:0x5e88bcfa42e549cd!8m2!3d22.4257701!4d87.3200083!16zL20vMDY1eV92",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Midnapore"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-memari-west-bengal",
+  "type": "city",
+  "name": "Memari",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 23.17819,
+  "lng": 88.10374,
+  "originalId": "689",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Memari,+West+Bengal/@23.1781899,88.1037426,14z/data=!3m1!4b1!4m6!3m5!1s0x39f859e1236f5c91:0x87bd2167faca5f0f!8m2!3d23.1745495!4d88.1033883!16zL20vMGN6ajBm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Memari"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-murshidabad-west-bengal",
+  "type": "city",
+  "name": "Murshidabad",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 24.18324,
+  "lng": 88.27558,
+  "originalId": "729",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Murshidabad,+West+Bengal/@24.1832434,88.2755756,13z/data=!3m1!4b1!4m6!3m5!1s0x39fbd64484bed0d1:0x1a7cc0156fb0bdff!8m2!3d24.1759039!4d88.2801785!16zL20vMDN4OW5u",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Murshidabad,_West Bengal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nabadwip-west-bengal",
+  "type": "city",
+  "name": "Nabadwip",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 23.4008,
+  "lng": 88.3643,
+  "originalId": "737",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nabadwip,+West+Bengal/@23.4008046,88.3643031,13z/data=!3m1!4b1!4m6!3m5!1s0x39f91d095df439c3:0x6269d6b5a95fdf4c!8m2!3d23.4036694!4d88.3658569!16zL20vMGY1cWRt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nabadwip,_West Bengal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-naihati-west-bengal",
+  "type": "city",
+  "name": "Naihati",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.88953,
+  "lng": 88.42116,
+  "originalId": "756",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Naihati,+Kolkata,+West+Bengal/@22.8895322,88.4211646,14z/data=!3m1!4b1!4m6!3m5!1s0x39f896a1910e4387:0xe762ecc698e4c859!8m2!3d22.8895189!4d88.4219729!16zL20vMDhzZnd2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Naihati"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-panchla-west-bengal",
+  "type": "city",
+  "name": "Panchla",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.53798,
+  "lng": 88.13482,
+  "originalId": "869",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Panchla,+West+Bengal+711322/@22.537985,88.1348199,15z/data=!3m1!4b1!4m6!3m5!1s0x3a0280e75bd9d861:0xd81fd0358c2ee848!8m2!3d22.534441!4d88.1436925!16zL20vMGY1eF9u",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Panchla"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-paschim-punropara-west-bengal",
+  "type": "city",
+  "name": "Paschim Punropara",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 24.59869,
+  "lng": 88.04525,
+  "originalId": "892",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Paschim+Punropara,+West+Bengal+742201/@24.598695,88.045255,14z/data=!3m1!4b1!4m6!3m5!1s0x39fa48d13ba04eab:0x82098e42a9621f85!8m2!3d24.6007362!4d88.0460894!16zL20vMGY1ejFy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Paschim_Punropara"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-purulia-west-bengal",
+  "type": "city",
+  "name": "Purulia",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 23.33075,
+  "lng": 86.36239,
+  "originalId": "975",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Purulia,+West+Bengal/@23.3307462,86.3623882,14z/data=!3m1!4b1!4m6!3m5!1s0x39f67d8536b0f1fd:0xdc1033bd1a93d07b!8m2!3d23.3322026!4d86.3616405!16zL20vMDdmNHY5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Purulia,_West Bengal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raghunathganj-west-bengal",
+  "type": "city",
+  "name": "Raghunathganj",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 24.45979,
+  "lng": 88.06404,
+  "originalId": "988",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raghunathganj,+West+Bengal/@24.4597854,88.0640371,14z/data=!3m1!4b1!4m6!3m5!1s0x39fa36f7d247fc4b:0xde8ea894a61c861d!8m2!3d24.458656!4d88.0612918!16s%2Fg%2F11fy98t924",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Raghunathganj"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raghunathpur-west-bengal",
+  "type": "city",
+  "name": "Raghunathpur",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 23.53177,
+  "lng": 86.66312,
+  "originalId": "989",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raghunathpur,+West+Bengal+723133/@23.5317652,86.6631175,14z/data=!3m1!4b1!4m6!3m5!1s0x39f6ee1d25316033:0x2f9ae582ec08c277!8m2!3d23.5343795!4d86.6686635!16s%2Fm%2F027zny5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Raghunathpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raiganj-west-bengal",
+  "type": "city",
+  "name": "Raiganj",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 25.61179,
+  "lng": 88.13483,
+  "originalId": "992",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raiganj,+West+Bengal/@25.6117887,88.134828,13z/data=!3m1!4b1!4m6!3m5!1s0x39fad4e35d4c6769:0x4b5c06f7ed05dfde!8m2!3d25.6328682!4d88.1319057!16zL20vMDhzZl8w",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Raiganj"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rampurhat-west-bengal",
+  "type": "city",
+  "name": "Rampurhat",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 24.18176,
+  "lng": 87.78123,
+  "originalId": "1032",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rampurhat,+West+Bengal+731224/@24.1817571,87.7812337,14z/data=!3m1!4b1!4m6!3m5!1s0x39fa1e865af342ed:0x6649a973196410c!8m2!3d24.1744845!4d87.7793421!16zL20vMGN0bHNi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rampurhat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ranaghat-west-bengal",
+  "type": "city",
+  "name": "Ranaghat",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 23.17474,
+  "lng": 88.56936,
+  "originalId": "1034",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ranaghat,+West+Bengal/@23.1747395,88.5693605,14z/data=!3m1!4b1!4m6!3m5!1s0x39f8c4c78c348189:0xd5b98a2a3064c9cb!8m2!3d23.1744548!4d88.5605732!16zL20vMDhzZmIw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ranaghat"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sainthia-west-bengal",
+  "type": "city",
+  "name": "Sainthia",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 23.94359,
+  "lng": 87.67511,
+  "originalId": "1102",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sainthia,+West+Bengal+731234/@23.9435871,87.6751147,14z/data=!3m1!4b1!4m6!3m5!1s0x39f9faa513f6f57b:0xdedcc24f0fc0e655!8m2!3d23.9486953!4d87.679312!16zL20vMGY2NTZj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-santipur-west-bengal",
+  "type": "city",
+  "name": "Santipur",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 23.25089,
+  "lng": 88.43109,
+  "originalId": "1132",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Santipur,+West+Bengal+741404/@23.2508871,88.4310925,14z/data=!3m1!4b1!4m6!3m5!1s0x39f8e704a2645921:0x4d5128b89ebbafa9!8m2!3d23.2418888!4d88.4343645!16zL20vMDhzZjZ4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-siliguri-west-bengal",
+  "type": "city",
+  "name": "Siliguri",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 26.71928,
+  "lng": 88.43127,
+  "originalId": "1219",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Siliguri,+West+Bengal/@26.7192779,88.4312725,12z/data=!3m1!4b1!4m6!3m5!1s0x39e44114f5441dcd:0xdeb5c4702063edff!8m2!3d26.7271012!4d88.3952861!16zL20vMDQ4c2J2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sonamukhi-west-bengal",
+  "type": "city",
+  "name": "Sonamukhi",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 23.30196,
+  "lng": 87.41958,
+  "originalId": "1251",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sonamukhi,+West+Bengal+722207/@23.3019636,87.4195787,14z/data=!3m1!4b1!4m6!3m5!1s0x39f783050d6e013f:0x2112342a198a104e!8m2!3d23.3075757!4d87.4157938!16zL20vMGY2YnRm",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-serampore-west-bengal",
+  "type": "city",
+  "name": "Serampore",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.74887,
+  "lng": 88.33775,
+  "originalId": "1265",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Serampore,+West+Bengal/@22.7488701,88.3377485,14z/data=!3m1!4b1!4m6!3m5!1s0x39f89b2213f5a85b:0x3a2ead22f174a6e2!8m2!3d22.7505213!4d88.3405772!16zL20vMDVzcTcz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-suri-west-bengal",
+  "type": "city",
+  "name": "Suri",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 23.90569,
+  "lng": 87.51675,
+  "originalId": "1286",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Suri,+West+Bengal/@23.9056892,87.5167465,14z/data=!3m1!4b1!4m6!3m5!1s0x39f75877c7ea1f39:0xf52f4ec52a9785c4!8m2!3d23.9129255!4d87.5268393!16zL20vMDhzZmsz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-taki-west-bengal",
+  "type": "city",
+  "name": "Taki",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.58917,
+  "lng": 88.90283,
+  "originalId": "1292",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Taki,+West+Bengal/@22.589168,88.9028263,14z/data=!3m1!4b1!4m6!3m5!1s0x3a01fd31771358eb:0xbc8a8e4ae1da39fe!8m2!3d22.5863755!4d88.9078527!16s%2Fm%2F026rw8y",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tamluk-west-bengal",
+  "type": "city",
+  "name": "Tamluk",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.28127,
+  "lng": 87.91886,
+  "originalId": "1300",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tamluk,+West+Bengal/@22.2812717,87.9188633,14z/data=!3m1!4b1!4m6!3m5!1s0x3a029468ff8b0861:0x840f598cf7d1747f!8m2!3d22.2858078!4d87.9188533!16zL20vMDVicTZm",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tarkeshwar-west-bengal",
+  "type": "city",
+  "name": "Tarkeshwar",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": null,
+  "lat": 22.88154,
+  "lng": 88.0128,
+  "originalId": "1304",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tarkeshwar,+West+Bengal+712410/@22.8815381,88.0128045,15z/data=!3m1!4b1!4m6!3m5!1s0x39f865f7f4175a9d:0x18b15ecdf87ced5f!8m2!3d22.8786554!4d88.014294!16zL20vMGY2ZHZ0",
+   "wikipediaUrl": null
+  },
+  "sample": false
  }
 ]

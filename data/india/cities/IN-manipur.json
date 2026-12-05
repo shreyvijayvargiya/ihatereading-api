@@ -1,0 +1,70 @@
+[
+ {
+  "id": "city-imphal-manipur",
+  "type": "city",
+  "name": "Imphal",
+  "aliases": [],
+  "stateId": "IN-manipur",
+  "districtId": null,
+  "lat": 24.80615,
+  "lng": 93.93641,
+  "originalId": "223",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Imphal,+Manipur/@24.8061506,93.9364099,12z/data=!3m1!4b1!4m6!3m5!1s0x3749265bf16390db:0x19499aae263c5424!8m2!3d24.8107515!4d93.9386097!16zL20vMDJuZmw1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Imphal,_Manipur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lilong-manipur",
+  "type": "city",
+  "name": "Lilong",
+  "aliases": [],
+  "stateId": "IN-manipur",
+  "districtId": null,
+  "lat": 24.68208,
+  "lng": 93.94524,
+  "originalId": "580",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lilong,+Manipur+795130/@24.6820759,93.9452364,15z/data=!3m1!4b1!4m6!3m5!1s0x37492520e846f421:0x441514679006ea53!8m2!3d24.6820763!4d93.9452364!16zL20vMGY1ZmJy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lilong"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mayang-imphal-manipur",
+  "type": "city",
+  "name": "Mayang Imphal",
+  "aliases": [],
+  "stateId": "IN-manipur",
+  "districtId": null,
+  "lat": 24.59448,
+  "lng": 93.86271,
+  "originalId": "683",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mayang+Imphal,+Manipur/@24.594485,93.862715,13z/data=!3m1!4b1!4m6!3m5!1s0x3749311fee47df7b:0x86536212e5539897!8m2!3d24.5994221!4d93.8706208!16zL20vMGY1bHZf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mayang_Imphal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thoubal-manipur",
+  "type": "city",
+  "name": "Thoubal",
+  "aliases": [],
+  "stateId": "IN-manipur",
+  "districtId": null,
+  "lat": 24.64585,
+  "lng": 93.99459,
+  "originalId": "1338",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thoubal,+Manipur+795138/@24.6458505,93.9945886,14z/data=!3m1!4b1!4m6!3m5!1s0x37493ce8efc60a55:0xaedda55b29c95bd0!8m2!3d24.6415766!4d93.9991818!16zL20vMGY2Z3Nt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ }
+]

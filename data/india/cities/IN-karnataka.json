@@ -1,22 +1,1277 @@
 [
  {
+  "id": "city-adyar-karnataka",
+  "type": "city",
+  "name": "Adyar",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.00673,
+  "lng": 80.25929,
+  "originalId": "22",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Adyar,+Chennai,+Tamil+Nadu/@13.006732,80.2592855,14z/data=!3m1!4b1!4m6!3m5!1s0x3a5267ed15c41681:0x6569ce967a249e83!8m2!3d13.0011774!4d80.2564957!16zL20vMDF0bWtk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Adyar,_Karnataka"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-afzalpur-karnataka",
+  "type": "city",
+  "name": "Afzalpur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 17.20145,
+  "lng": 76.35945,
+  "originalId": "23",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Afzalpur,+Karnataka+585301/@17.2014535,76.3594544,16z/data=!3m1!4b1!4m6!3m5!1s0x3bc618a8270f95dd:0xe486e9370be9b550!8m2!3d17.2025612!4d76.3577624!16s%2Fg%2F11cs09c4lc",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Afzalpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-arsikere-karnataka",
+  "type": "city",
+  "name": "Arsikere",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.31397,
+  "lng": 76.25442,
+  "originalId": "57",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Arsikere,+Karnataka/@13.3139736,76.2544232,14z/data=!3m1!4b1!4m6!3m5!1s0x3bbab030f65c0fad:0xffde7e0444f3a8b5!8m2!3d13.3133834!4d76.2565857!16zL20vMDhodnBs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Arsikere"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-athani-karnataka",
+  "type": "city",
+  "name": "Athani",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.72613,
+  "lng": 75.06106,
+  "originalId": "64",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Athani,+Karnataka+591304/@16.7261319,75.0610561,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc729f61aebbfb3:0xd10a23aaae80ef67!8m2!3d16.7261322!4d75.0610561!16s%2Fm%2F02q9hty",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Athani"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ballari-karnataka",
+  "type": "city",
+  "name": "Ballari",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.13577,
+  "lng": 76.90659,
+  "originalId": "77",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ballari,+Karnataka/@15.135769,76.9065928,13z/data=!3m1!4b1!4m6!3m5!1s0x3bb7115ff31ebc95:0x275d19537a3adbd6!8m2!3d15.1393932!4d76.9214428!16zL20vMDRoZjZ4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ballari,_Karnataka"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-belagavi-karnataka",
+  "type": "city",
+  "name": "Belagavi",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.86671,
+  "lng": 74.50844,
+  "originalId": "92",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Belagavi,+Karnataka/@15.8667131,74.5084405,12z/data=!3m1!4b1!4m6!3m5!1s0x3bbf669f5095362f:0x7e34b31edcdefb5f!8m2!3d15.8608974!4d74.5129177!16zL20vMDM1ejRw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Belagavi,_Karnataka"
+  },
+  "sample": false
+ },
+ {
   "id": "city-bengaluru-karnataka",
   "type": "city",
   "name": "Bengaluru",
   "aliases": [],
   "stateId": "IN-karnataka",
-  "districtId": "dist-bengaluru-urban-karnataka",
-  "lat": 12.97,
-  "lng": 77.59,
-  "originalId": "S003",
+  "districtId": null,
+  "lat": 12.954,
+  "lng": 77.63094,
+  "originalId": "95",
   "original": {
-   "id": "S003",
-   "city": "Bengaluru",
-   "state": "Karnataka",
-   "district": "Bengaluru Urban",
-   "latitude": "12.97",
-   "longitude": "77.59"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bengaluru,+Karnataka/@12.9539974,77.6309395,11z/data=!3m1!4b1!4m6!3m5!1s0x3bae1670c9b44e6d:0xf8dfc3e8517e4fe0!8m2!3d12.9628669!4d77.577509!16zL20vMDljMTc",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bengaluru,_Karnataka"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-chikkamagaluru-karnataka",
+  "type": "city",
+  "name": "Chikkamagaluru",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.31311,
+  "lng": 75.77245,
+  "originalId": "137",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chikkamagaluru,+Karnataka/@13.3131132,75.7724486,13z/data=!3m1!4b1!4m6!3m5!1s0x3bbad762c8a889dd:0xb3cf49155294be16!8m2!3d13.3161441!4d75.7720439!16s%2Fm%2F02p74m6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-davanagere-karnataka",
+  "type": "city",
+  "name": "Davanagere",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 14.45587,
+  "lng": 75.9163,
+  "originalId": "149",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Davanagere,+Karnataka/@14.4558719,75.9162998,13z/data=!3m1!4b1!4m6!3m5!1s0x3bba25726a6222e5:0x4a120de147c6d472!8m2!3d14.4644085!4d75.921758!16zL20vMDN0dmNf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Davanagere,_Karnataka"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gokak-karnataka",
+  "type": "city",
+  "name": "Gokak",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.16427,
+  "lng": 74.81913,
+  "originalId": "195",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gokak,+Karnataka/@16.1642686,74.8191261,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc0afd5c38ffc3f:0x309845646e521b4d!8m2!3d16.1591849!4d74.8156199!16zL20vMDdxNWwx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gokak"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-hubballi-karnataka",
+  "type": "city",
+  "name": "Hubballi",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.35759,
+  "lng": 75.10915,
+  "originalId": "219",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Hubballi,+Karnataka/@15.3575884,75.109148,13z/data=!3m1!4b1!4m6!3m5!1s0x3bb8d6d3a2090b17:0xae803e207113397!8m2!3d15.3647083!4d75.1239547!16zL20vMDE2YmY1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hubballi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-karwar-karnataka",
+  "type": "city",
+  "name": "Karwar",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 14.82113,
+  "lng": 74.14248,
+  "originalId": "525",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Karwar,+Karnataka/@14.8211344,74.1424799,14z/data=!3m1!4b1!4m6!3m5!1s0x3bbe60ce1a0140d7:0x3ceab1e851eb586a!8m2!3d14.8073777!4d74.129898!16zL20vMDVuNWRt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Karwar,_Karnataka"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kolar-karnataka",
+  "type": "city",
+  "name": "Kolar",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.12974,
+  "lng": 78.12608,
+  "originalId": "546",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kolar,+Karnataka+563101/@13.1297385,78.1260753,14z/data=!3m1!4b1!4m6!3m5!1s0x3badf08b9595accd:0x43ef935427fdf3d0!8m2!3d13.1362143!4d78.1290986!16zL20vMGNtMmZq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kolar,_Karnataka"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-laxmeshwar-karnataka",
+  "type": "city",
+  "name": "Laxmeshwar",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.12894,
+  "lng": 75.47576,
+  "originalId": "569",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Laxmeshwar,+Karnataka+582116/@15.1289397,75.475763,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb91a70673bd875:0xd4a77f2c6c4f7bb9!8m2!3d15.1274626!4d75.4723411!16zL20vMGY1ZDU4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Laxmeshwar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lingsugur-karnataka",
+  "type": "city",
+  "name": "Lingsugur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.15576,
+  "lng": 76.52119,
+  "originalId": "582",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lingsugur,+Karnataka+584122/@16.1557582,76.5211874,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc8010c4d3081cd:0xcffea04d327a2279!8m2!3d16.1550404!4d76.5199195!16zL20vMGY1ZmR0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lingsugur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-maddur-karnataka",
+  "type": "city",
+  "name": "Maddur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.58657,
+  "lng": 77.04186,
+  "originalId": "598",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Maddur,+Karnataka/@12.5865699,77.0418553,15z/data=!3m1!4b1!4m6!3m5!1s0x3bafaf240cd908a7:0xbaf6a598f49d271d!8m2!3d12.5866972!4d77.0453429!16zL20vMGY1ZzF3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Maddur,_Karnataka"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-madhugiri-karnataka",
+  "type": "city",
+  "name": "Madhugiri",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.66213,
+  "lng": 77.21179,
+  "originalId": "601",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Madhugiri,+Karnataka+572132/@13.6621256,77.2117854,16z/data=!3m1!4b1!4m6!3m5!1s0x3bb1b4a35628f9b1:0x35713adda9d5bb2d!8m2!3d13.6643166!4d77.2088987!16zL20vMGY1ZzQ5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Madhugiri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-madikeri-karnataka",
+  "type": "city",
+  "name": "Madikeri",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.43143,
+  "lng": 75.73487,
+  "originalId": "603",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Madikeri,+Karnataka/@12.431428,75.7348699,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba50075627a7fff:0xaf8a66ea4651c1a6!8m2!3d12.4244205!4d75.7381856!16zL20vMDF4OWJ4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Madikeri,_Karnataka"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-magadi-karnataka",
+  "type": "city",
+  "name": "Magadi",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.95695,
+  "lng": 77.22593,
+  "originalId": "605",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Magadi,+Karnataka+562120/@12.9569526,77.2259306,15z/data=!3m1!4b1!4m6!3m5!1s0x3bae335ff97c8137:0x84081a9b877515bb!8m2!3d12.9576756!4d77.2261452!16zL20vMGY1Zzk0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Magadi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mahalingpur-karnataka",
+  "type": "city",
+  "name": "Mahalingpur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.38864,
+  "lng": 75.11129,
+  "originalId": "607",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mahalingpur,+Karnataka+587312/@16.3886428,75.1112938,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc736326e042d19:0x94663a3c119a1eda!8m2!3d16.3896542!4d75.1107527!16zL20vMGY1Z2cx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahalingpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-malavalli-karnataka",
+  "type": "city",
+  "name": "Malavalli",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.38068,
+  "lng": 77.06262,
+  "originalId": "625",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Malavalli,+Karnataka+571430/@12.3806751,77.0626167,14z/data=!3m1!4b1!4m6!3m5!1s0x3baf05cae86fa1ff:0xd8f8578376ddb9dc!8m2!3d12.3853432!4d77.0535798!16zL20vMGY1aGZy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Malavalli"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-malur-karnataka",
+  "type": "city",
+  "name": "Malur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.99957,
+  "lng": 77.94113,
+  "originalId": "633",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Malur,+Karnataka+563130/@12.9995673,77.941132,15z/data=!3m1!4b1!4m6!3m5!1s0x3bade20db2d3a483:0xd4afd03a7706e592!8m2!3d13.0037225!4d77.9383033!16zL20vMDd2Mjc2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Malur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mandya-karnataka",
+  "type": "city",
+  "name": "Mandya",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.52246,
+  "lng": 76.89672,
+  "originalId": "649",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mandya,+Karnataka/@12.5224583,76.8967193,14z/data=!3m1!4b1!4m6!3m5!1s0x3bafa0de6e35587f:0xf04bf9c0bfc6958c!8m2!3d12.5218157!4d76.8951488!16zL20vMDNjdm5w",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandya,_Karnataka"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mangaluru-karnataka",
+  "type": "city",
+  "name": "Mangaluru",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.92299,
+  "lng": 74.85247,
+  "originalId": "653",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mangaluru,+Karnataka/@12.9229922,74.8524737,12z/data=!3m1!4b1!4m6!3m5!1s0x3ba35a4c37bf488f:0x827bbc7a74fcfe64!8m2!3d12.8854777!4d74.8388112!16zL20vMDFzdjZr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangaluru,_Karnataka"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-manvi-karnataka",
+  "type": "city",
+  "name": "Manvi",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.99493,
+  "lng": 77.04736,
+  "originalId": "666",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Manvi,+Karnataka+584123/@15.9949327,77.0473552,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb7d04562906f7d:0xdfc9126f6266dbdb!8m2!3d15.9951034!4d77.0478112!16zL20vMDk3aDJs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Manvi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mudbidri-karnataka",
+  "type": "city",
+  "name": "Mudbidri",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.06789,
+  "lng": 75.00346,
+  "originalId": "713",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mudbidri,+Karnataka/@13.0678947,75.0034613,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba4aae584907595:0xc0f2b0408e4c5a50!8m2!3d13.0687993!4d74.9936004!16s%2Fm%2F025xd7r",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mudbidri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mudalagi-karnataka",
+  "type": "city",
+  "name": "Mudalagi",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.33715,
+  "lng": 74.95631,
+  "originalId": "714",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mudalagi,+Karnataka/@16.3371475,74.956305,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc0b534cf068637:0xa8f6dc11f9479c1e!8m2!3d16.336974!4d74.9661368!16zL20vMGY1bnZt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mudalagi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-muddebihal-karnataka",
+  "type": "city",
+  "name": "Muddebihal",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.34101,
+  "lng": 76.1318,
+  "originalId": "715",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Muddebihal,+Karnataka+586212/@16.3410073,76.1318038,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc7ec626a05031d:0x3f18a071e5608370!8m2!3d16.3395804!4d76.1290961!16zL20vMGY1bndu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Muddebihal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mudhol-karnataka",
+  "type": "city",
+  "name": "Mudhol",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.33414,
+  "lng": 75.28727,
+  "originalId": "716",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mudhol,+Karnataka+587313/@16.3341416,75.2872681,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc74105a612f9c7:0xde0b9a1b812b100d!8m2!3d16.3333105!4d75.2858208!16zL20vMDl2eXY5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mudhol"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mulbagal-karnataka",
+  "type": "city",
+  "name": "Mulbagal",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.1639,
+  "lng": 78.39365,
+  "originalId": "721",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mulbagal,+Karnataka+563131/@13.1638951,78.3936533,15z/data=!3m1!4b1!4m6!3m5!1s0x3bad8e9792d0a99d:0xd54bacf407594a0!8m2!3d13.1666533!4d78.3940737!16zL20vMDliMGM0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mulbagal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mundargi-karnataka",
+  "type": "city",
+  "name": "Mundargi",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.20506,
+  "lng": 75.88499,
+  "originalId": "724",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mundargi,+Karnataka+582118/@15.2050595,75.884993,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb9ae379774fe71:0xfc607453db352dd8!8m2!3d15.2054557!4d75.8853465!16s%2Fg%2F11cs09nrgy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mundargi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mysuru-karnataka",
+  "type": "city",
+  "name": "Mysuru",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.31065,
+  "lng": 76.63569,
+  "originalId": "736",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mysuru,+Karnataka/@12.3106458,76.6356898,13z/data=!3m1!4b1!4m6!3m5!1s0x3baf70381d572ef9:0x2b89ece8c0f8396d!8m2!3d12.2958104!4d76.6393805!16zL20vMGo2MDM",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mysuru"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nanjangud-karnataka",
+  "type": "city",
+  "name": "Nanjangud",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.11322,
+  "lng": 76.67525,
+  "originalId": "773",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nanjangud,+Karnataka/@12.1132216,76.6752455,15z/data=!3m1!4b1!4m6!3m5!1s0x3baf682bfe1f29eb:0xd1e5927b3c8e5f8!8m2!3d12.1159697!4d76.678249!16zL20vMDZnZDJx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanjangud"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nargund-karnataka",
+  "type": "city",
+  "name": "Nargund",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.72014,
+  "lng": 75.38587,
+  "originalId": "780",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nargund,+Karnataka+582207/@15.7201385,75.3858662,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb895b265afc453:0x292d8135b28bed7b!8m2!3d15.7213753!4d75.3849382!16zL20vMGY1c2o2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nargund"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-navalgund-karnataka",
+  "type": "city",
+  "name": "Navalgund",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.55419,
+  "lng": 75.35716,
+  "originalId": "795",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Navalgund,+Karnataka+582208/@15.554191,75.3571585,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb8e9fad64c1509:0xecf8786963732ed1!8m2!3d15.5604653!4d75.3556407!16zL20vMGY1dDU1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Navalgund"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nelamangala-town-karnataka",
+  "type": "city",
+  "name": "Nelamangala Town",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.0973,
+  "lng": 77.38564,
+  "originalId": "805",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nelamangala+Town,+Karnataka+562123/@13.0973008,77.3856398,15z/data=!3m1!4b1!4m6!3m5!1s0x3bae25847d59ca63:0xf7ee23b26df73293!8m2!3d13.097301!4d77.3856398!16s%2Fm%2F02q3p_p",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pavagada-karnataka",
+  "type": "city",
+  "name": "Pavagada",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 14.098,
+  "lng": 77.27826,
+  "originalId": "909",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pavagada,+Karnataka+561202/@14.0979963,77.2782589,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb1037d5fc98a13:0xc0b4bf624a56c74e!8m2!3d14.1030998!4d77.2807423!16zL20vMGY1enNr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pavagada"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-piriyapatna-karnataka",
+  "type": "city",
+  "name": "Piriyapatna",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.33836,
+  "lng": 76.09654,
+  "originalId": "940",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Piriyapatna,+Karnataka+571107/@12.3383633,76.0965379,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba598a4ae7426a5:0xf9c9629d69d38374!8m2!3d12.3383636!4d76.0965379!16s%2Fm%2F0fq05h6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Piriyapatna"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-puttur-karnataka",
+  "type": "city",
+  "name": "Puttur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.76484,
+  "lng": 75.20172,
+  "originalId": "980",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Puttur,+Karnataka/@12.7648443,75.2017164,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba4bd7f1da25969:0x552215b98b90e2bf!8m2!3d12.7607076!4d75.2041341!16zL20vMDVnZGtt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Puttur,_Karnataka"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rabkavi-banhatti-karnataka",
+  "type": "city",
+  "name": "Rabkavi Banhatti",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.48353,
+  "lng": 75.12053,
+  "originalId": "983",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rabkavi+Banhatti,+Karnataka/@16.483528,75.1205313,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc730c4c74169e1:0x7a009f84902ec864!8m2!3d16.4823017!4d75.12243!16zL20vMGY2MjJ6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rabkavi_Banhatti"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ramanagara-karnataka",
+  "type": "city",
+  "name": "Ramanagara",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.71436,
+  "lng": 77.28441,
+  "originalId": "1020",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ramanagara,+Karnataka+562159/@12.7143595,77.2844068,14z/data=!3m1!4b1!4m6!3m5!1s0x3bae4dd83a66e425:0xccb8201d46743a0b!8m2!3d12.7208614!4d77.2798963!16zL20vMDN3eXpy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramanagara"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ramdurg-karnataka",
+  "type": "city",
+  "name": "Ramdurg",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.94866,
+  "lng": 75.29729,
+  "originalId": "1022",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ramdurg,+Karnataka+591123/@15.9486614,75.2972889,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb8a19e5e33ae0b:0xc2d0f3c1dc4569ff!8m2!3d15.9500493!4d75.297485!16zL20vMGMybTh4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramdurg"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ranebennur-karnataka",
+  "type": "city",
+  "name": "Ranebennur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 14.61185,
+  "lng": 75.63798,
+  "originalId": "1037",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ranebennur,+Karnataka+581115/@14.6118489,75.6379775,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb97dd8115c54d9:0x128e7d216b2c1b67!8m2!3d14.615399!4d75.6288239!16zL20vMDdzcnhf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ranebennur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-robertsonpet-karnataka",
+  "type": "city",
+  "name": "Robertsonpet",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.95815,
+  "lng": 78.25171,
+  "originalId": "1071",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Robertsonpet,+Karnataka/@12.9581454,78.2517098,13z/data=!3m1!4b1!4m6!3m5!1s0x3badeae6adbb8c2d:0x31cbdd00a2aa10cf!8m2!3d12.9551189!4d78.2698622!16zL20vMDhjN3Jt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ron-karnataka",
+  "type": "city",
+  "name": "Ron",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 25.53804,
+  "lng": 76.47246,
+  "originalId": "1073",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ron,+Rajasthan+325004/@25.5380395,76.472465,15z/data=!3m1!4b1!4m6!3m5!1s0x3970276b001d4605:0x4b0d66d8cef2466b!8m2!3d25.5368658!4d76.4710387!16s%2Fg%2F12hvwrd_d",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sadalaga-rural-karnataka",
+  "type": "city",
+  "name": "Sadalaga Rural",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.54987,
+  "lng": 74.55016,
+  "originalId": "1082",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sadalaga+Rural,+Karnataka/@16.549865,74.5501599,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc0e7b2450104bd:0xafd96e28582573f4!8m2!3d16.5418592!4d74.5316807!16s%2Fm%2F0dd9gfb",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sagara-karnataka",
+  "type": "city",
+  "name": "Sagara",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 14.16723,
+  "lng": 75.03036,
+  "originalId": "1090",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sagara,+Karnataka+577401/@14.1672326,75.0303555,14z/data=!3m1!4b1!4m6!3m5!1s0x3bbb8b17c329e26f:0x5f56e1489a765915!8m2!3d14.1670402!4d75.0403!16zL20vMDlrcDU5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sakleshpura-karnataka",
+  "type": "city",
+  "name": "Sakleshpura",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.9434,
+  "lng": 75.78425,
+  "originalId": "1103",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sakleshpura,+Karnataka/@12.9433961,75.7842493,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba526157a5ffa5d:0xfb6485aceb860292!8m2!3d12.9441511!4d75.7865653!16zL20vMGY2NTln",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sandur-karnataka",
+  "type": "city",
+  "name": "Sandur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.08588,
+  "lng": 76.54642,
+  "originalId": "1122",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sandur,+Karnataka+583119/@15.0858807,76.5464199,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb7615198ad2d23:0x1a0a1b828091e58a!8m2!3d15.0873798!4d76.5477411!16zL20vMDR4N2Q5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sankeshwar-karnataka",
+  "type": "city",
+  "name": "Sankeshwar",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.25588,
+  "lng": 74.48323,
+  "originalId": "1131",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sankeshwar,+Karnataka/@16.2558758,74.4832265,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc093ea3b2d7157:0x58670f775c160f63!8m2!3d16.2600491!4d74.4836128!16s%2Fg%2F1203n85_s",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-savadatti-yallamma-karnataka",
+  "type": "city",
+  "name": "Savadatti Yallamma",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.75352,
+  "lng": 75.12776,
+  "originalId": "1147",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Savadatti+Yallamma,+Karnataka/@15.7535233,75.1277617,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb8b0c123ae412f:0x61c181d0fa681fc7!8m2!3d15.7521513!4d75.1253492!16zL20vMDltMGIx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-savanur-karnataka",
+  "type": "city",
+  "name": "Savanur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 14.97636,
+  "lng": 75.33402,
+  "originalId": "1149",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Savanur,+Karnataka+581118/@14.9763567,75.3340245,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb93e2b34c9c411:0x3223ccf571f55b0e!8m2!3d14.9724912!4d75.3355694!16zL20vMGNxdGsz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sedam-karnataka",
+  "type": "city",
+  "name": "Sedam",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 17.17788,
+  "lng": 77.28609,
+  "originalId": "1154",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sedam,+Karnataka/@17.1778788,77.2860932,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc9195242d194c9:0x8c3d77889b369f7e!8m2!3d17.1783909!4d77.2872658!16zL20vMGY2N2tk",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shahabad-karnataka",
+  "type": "city",
+  "name": "Shahabad",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 27.64898,
+  "lng": 79.9521,
+  "originalId": "1160",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shahabad,+Uttar+Pradesh+241124/@27.6489767,79.9521016,14z/data=!3m1!4b1!4m6!3m5!1s0x399fade6237f3951:0x21113f5078813a11!8m2!3d27.6441382!4d79.9447096!16s%2Fm%2F02qh0yt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shahpur-karnataka",
+  "type": "city",
+  "name": "Shahpur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 29.35199,
+  "lng": 77.54928,
+  "originalId": "1168",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shahpur,+Uttar+Pradesh+251318/@29.3519926,77.5492822,15z/data=!3m1!4b1!4m6!3m5!1s0x390c3d77575a4f61:0xdc69c072ed36b098!8m2!3d29.3501661!4d77.5476117!16s%2Fm%2F027js0c",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shiggaon-karnataka",
+  "type": "city",
+  "name": "Shiggaon",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 14.99188,
+  "lng": 75.22146,
+  "originalId": "1185",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shiggaon,+Karnataka+581205/@14.9918823,75.2214574,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb9396aee550447:0xf2b52515aa35994c!8m2!3d14.9913752!4d75.221652!16zL20vMGY2OG14",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shikaripur-karnataka",
+  "type": "city",
+  "name": "Shikaripur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 14.26334,
+  "lng": 75.35269,
+  "originalId": "1186",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shikaripur,+Karnataka+577427/@14.2633426,75.3526927,14z/data=!3m1!4b1!4m6!3m5!1s0x3bbbc1c254733ccb:0x70f7a169d9812385!8m2!3d14.2651318!4d75.3561401!16s%2Fm%2F02qh09j",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shivamogga-karnataka",
+  "type": "city",
+  "name": "Shivamogga",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.93221,
+  "lng": 75.56472,
+  "originalId": "1195",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shivamogga,+Karnataka/@13.9322089,75.564715,13z/data=!3m1!4b1!4m6!3m5!1s0x3bbba8d0ec620495:0x5589d733c2761a17!8m2!3d13.9299299!4d75.568101!16zL20vMDI1YmNn",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-srirangapatna-karnataka",
+  "type": "city",
+  "name": "Srirangapatna",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 12.41386,
+  "lng": 76.69386,
+  "originalId": "1202",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Srirangapatna,+Karnataka/@12.4138591,76.6938638,15z/data=!3m1!4b1!4m6!3m5!1s0x3baf76fb1e7a313b:0xd30348df5a9ea201!8m2!3d12.4237094!4d76.6828604!16zL20vMDFtM3Qy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sidlaghatta-karnataka",
+  "type": "city",
+  "name": "Sidlaghatta",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.39416,
+  "lng": 77.86672,
+  "originalId": "1209",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sidlaghatta,+Karnataka+562105/@13.3941623,77.8667204,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb1f90979489c87:0xf7ac5b3da7adefc5!8m2!3d13.3936652!4d77.8653126!16zL20vMGY2OTh0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sindagi-karnataka",
+  "type": "city",
+  "name": "Sindagi",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.91671,
+  "lng": 76.23683,
+  "originalId": "1223",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sindagi,+Karnataka+586128/@16.9167065,76.2368328,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc63229e1641ddf:0x8d1dba7205f181c2!8m2!3d16.9159931!4d76.2302681!16zL20vMGY2OW5y",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sindhanur-karnataka",
+  "type": "city",
+  "name": "Sindhanur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.773,
+  "lng": 76.7477,
+  "originalId": "1225",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sindhanur,+Karnataka+584128/@15.7729964,76.7476988,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb7eb4072f3d19d:0x62743da2af79f482!8m2!3d15.7702099!4d76.7560495!16s%2Fm%2F05zskw3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sira-town-karnataka",
+  "type": "city",
+  "name": "Sira Town",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.74299,
+  "lng": 76.89398,
+  "originalId": "1228",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sira+Town,+Keshav+Nagar,+Sira,+Karnataka+572137/@13.7429888,76.8939817,17z/data=!3m1!4b1!4m6!3m5!1s0x3bb043357614ce73:0xee3a09b603cd01c9!8m2!3d13.7432735!4d76.8951159!16s%2Fm%2F02q4vqf",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-siruguppa-karnataka",
+  "type": "city",
+  "name": "Siruguppa",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.62984,
+  "lng": 76.90012,
+  "originalId": "1238",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Siruguppa,+Karnataka+583121/@15.6298356,76.9001193,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb7bc42d8d28149:0x8fcee0500428d616!8m2!3d15.6175163!4d76.9005817!16zL20vMGY2YmNf",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-srinivaspur-karnataka",
+  "type": "city",
+  "name": "Srinivaspur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.33595,
+  "lng": 78.20943,
+  "originalId": "1264",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Srinivaspur,+Karnataka+563135/@13.3359485,78.2094276,15z/data=!3m1!4b1!4m6!3m5!1s0x3bb20bdcebaf973b:0x7d1e6e0cccfe722f!8m2!3d13.3305066!4d78.2077368!16zL20vMGY2Y2Iz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shorapur-karnataka",
+  "type": "city",
+  "name": "Shorapur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.5203,
+  "lng": 76.76526,
+  "originalId": "1282",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shorapur,+Karnataka/@16.5202971,76.7652588,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc86b0e2cd580a9:0x2b3dfd27d8707816!8m2!3d16.5216887!4d76.7610518!16zL20vMGY2OTEy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-talikoti-rural-karnataka",
+  "type": "city",
+  "name": "Talikoti Rural",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.47864,
+  "lng": 76.321,
+  "originalId": "1296",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Talikoti+Rural,+Karnataka/@16.4786449,76.321,13z/data=!3m1!4b1!4m6!3m5!1s0x3bc7dd9efb56e3dd:0x1d46c171051001d3!8m2!3d16.4939567!4d76.3289941!16s%2Fm%2F0rphs_v",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tarikere-karnataka",
+  "type": "city",
+  "name": "Tarikere",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.71169,
+  "lng": 75.81061,
+  "originalId": "1309",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tarikere,+Karnataka+577228/@13.7116891,75.8106064,15z/data=!3m1!4b1!4m6!3m5!1s0x3bbafb4366e03d9d:0x59903f47a58b7337!8m2!3d13.7116894!4d75.8106064!16zL20vMGY2ZHl5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tekkalakote-karnataka",
+  "type": "city",
+  "name": "Tekkalakote",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 15.53597,
+  "lng": 76.87806,
+  "originalId": "1313",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tekkalakote,+Karnataka+583122/@15.5359697,76.8780633,17z/data=!3m1!4b1!4m6!3m5!1s0x3bb7a3001812206d:0x244d5dd35ab7c9ce!8m2!3d15.534788!4d76.8793025!16zL20vMGY2ZjQ0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-terdal-karnataka",
+  "type": "city",
+  "name": "Terdal",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.49535,
+  "lng": 75.05005,
+  "originalId": "1317",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Terdal,+Karnataka+587315/@16.4953485,75.0500536,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc733dac8cb4ba3:0x2391886244b60dac!8m2!3d16.494439!4d75.0523534!16zL20vMGY2Zjh6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tiptur-karnataka",
+  "type": "city",
+  "name": "Tiptur",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.26519,
+  "lng": 76.47583,
+  "originalId": "1346",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tiptur,+Karnataka+572201/@13.2651885,76.4758252,14z/data=!3m1!4b1!4m6!3m5!1s0x3bb000bf5ba1e5f3:0x38bc45cf24b1bdb6!8m2!3d13.259273!4d76.4785708!16zL20vMGY2aDY3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tumakuru-karnataka",
+  "type": "city",
+  "name": "Tumakuru",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.34938,
+  "lng": 77.09761,
+  "originalId": "1373",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tumakuru,+Karnataka/@13.3493843,77.097609,13z/data=!3m1!4b1!4m6!3m5!1s0x3bb02c3b632e23b9:0xe15fb239e9d737bb!8m2!3d13.3378762!4d77.117325!16zL20vMGNtMmhs",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-udupi-karnataka",
+  "type": "city",
+  "name": "Udupi",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 13.33181,
+  "lng": 74.74701,
+  "originalId": "1386",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Udupi,+Karnataka/@13.3318086,74.7470096,13z/data=!3m1!4b1!4m6!3m5!1s0x3bbcbb69938f41cf:0xcccc99e431850143!8m2!3d13.3439188!4d74.7474504!16zL20vMDJkN2xs",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vijayapura-karnataka",
+  "type": "city",
+  "name": "Vijayapura",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.8298,
+  "lng": 75.71754,
+  "originalId": "1434",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vijayapura,+Karnataka/@16.8298013,75.7175374,13z/data=!3m1!4b1!4m6!3m5!1s0x3bc6557d98aa706f:0xedd4a1794e8fe8d2!8m2!3d16.8301708!4d75.710031!16zL20vMDNra3Z6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-yadgir-karnataka",
+  "type": "city",
+  "name": "Yadgir",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": null,
+  "lat": 16.71329,
+  "lng": 77.19901,
+  "originalId": "1467",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Yadgir,+Karnataka/@16.7132856,77.1990131,11z/data=!3m1!4b1!4m6!3m5!1s0x3bc9ad6560f9b155:0x822a6209d9b97da7!8m2!3d16.748739!4d77.130872!16zL20vMGN5Y2Q3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Yadgir"
+  },
+  "sample": false
  }
 ]

@@ -1,0 +1,53 @@
+[
+ {
+  "id": "city-aizawl-mizoram",
+  "type": "city",
+  "name": "Aizawl",
+  "aliases": [],
+  "stateId": "IN-mizoram",
+  "districtId": null,
+  "lat": 23.74438,
+  "lng": 92.71158,
+  "originalId": "28",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Aizawl,+Mizoram/@23.7443772,92.7115845,12z/data=!3m1!4b1!4m6!3m5!1s0x374d94b676913a3f:0xfa1b12590950db6c!8m2!3d23.7307175!4d92.7173106!16s%2Fg%2F11bc57bkj9",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Aizawl"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lunglei-mizoram",
+  "type": "city",
+  "name": "Lunglei",
+  "aliases": [],
+  "stateId": "IN-mizoram",
+  "districtId": null,
+  "lat": 22.90044,
+  "lng": 92.7632,
+  "originalId": "594",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lunglei,+Mizoram/@22.9004417,92.7631983,13z/data=!3m1!4b1!4m6!3m5!1s0x374d40ea4576cfd5:0x522da0079b07c840!8m2!3d22.8889908!4d92.7455429!16zL20vMDhiMnNx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lunglei,_Mizoram"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-siaha-mizoram",
+  "type": "city",
+  "name": "Siaha",
+  "aliases": [],
+  "stateId": "IN-mizoram",
+  "districtId": null,
+  "lat": 22.49316,
+  "lng": 92.98294,
+  "originalId": "1100",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Siaha,+Mizoram+796901/@22.4931601,92.9829366,15z/data=!3m1!4b1!4m6!3m5!1s0x30b2d17cc0cb84c7:0x6663acbc8050f6d2!8m2!3d22.4889619!4d92.9769706!16s%2Fg%2F1hh_rlym0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ }
+]

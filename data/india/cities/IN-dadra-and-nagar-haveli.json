@@ -1,0 +1,19 @@
+[
+ {
+  "id": "city-silvassa-dadra-and-nagar-haveli",
+  "type": "city",
+  "name": "Silvassa",
+  "aliases": [],
+  "stateId": "IN-dadra-and-nagar-haveli",
+  "districtId": null,
+  "lat": 20.26644,
+  "lng": 73.01123,
+  "originalId": "1221",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Silvassa,+Dadra+and+Nagar+Haveli+and+Daman+and+Diu/@20.2664405,73.0112326,14z/data=!3m1!4b1!4m6!3m5!1s0x3be0cb5edb1ce063:0x65fe78dc1cdaeb1f!8m2!3d20.2753406!4d73.0072986!16zL20vMDR6OTU1",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ }
+]

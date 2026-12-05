@@ -15,8 +15,11 @@ generated: true
 ## Quick facts
 - **Population:** 14,58,545 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset (1)
+## Cities in this dataset (4)
 - [Panaji](/cities/city-panaji-goa)
+- [Mormugao](/cities/city-mormugao-goa)
+- [Madgaon](/cities/city-madgaon-goa)
+- [Mapusa](/cities/city-mapusa-goa)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

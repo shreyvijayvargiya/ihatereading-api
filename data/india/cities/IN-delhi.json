@@ -5,18 +5,32 @@
   "name": "Delhi",
   "aliases": [],
   "stateId": "IN-delhi",
-  "districtId": "dist-new-delhi-delhi",
-  "lat": 28.61,
-  "lng": 77.21,
-  "originalId": "S002",
+  "districtId": null,
+  "lat": 28.64408,
+  "lng": 77.09323,
+  "originalId": "153",
   "original": {
-   "id": "S002",
-   "city": "Delhi",
-   "state": "Delhi",
-   "district": "New Delhi",
-   "latitude": "28.61",
-   "longitude": "77.21"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Delhi/@28.6440837,77.0932314,10z/data=!3m1!4b1!4m6!3m5!1s0x390cfd5b347eb62d:0x37205b715389640!8m2!3d28.7040592!4d77.1024902!16zL20vMDlmMDc",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Delhi"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-new-delhi-delhi",
+  "type": "city",
+  "name": "New Delhi",
+  "aliases": [],
+  "stateId": "IN-delhi",
+  "districtId": null,
+  "lat": 28.52735,
+  "lng": 77.20899,
+  "originalId": "809",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/New+Delhi,+Delhi/@28.5273522,77.2089851,11z/data=!3m1!4b1!4m6!3m5!1s0x390cfd5b347eb62d:0x52c2b7494e204dce!8m2!3d28.6139298!4d77.2088282!16zL20vMGRsdjA",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Delhi,_Delhi"
+  },
+  "sample": false
  }
 ]

@@ -15,6 +15,12 @@ generated: true
 ## Quick facts
 - **Population:** 36,73,917 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
+## Cities in this dataset (5)
+- [Agartala](/cities/city-agartala-tripura)
+- [Dharmanagar](/cities/city-dharmanagar-tripura)
+- [Kailashahar](/cities/city-kailashahar-tripura)
+- [Belonia](/cities/city-belonia-tripura)
+- [Khowai](/cities/city-khowai-tripura)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

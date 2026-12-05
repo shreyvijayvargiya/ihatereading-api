@@ -1,22 +1,869 @@
 [
  {
+  "id": "city-adoor-kerala",
+  "type": "city",
+  "name": "Adoor",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.15347,
+  "lng": 76.73068,
+  "originalId": "20",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Adoor,+Kerala/@9.1534672,76.7306827,15z/data=!3m1!4b1!4m6!3m5!1s0x3b06117fd96592e3:0xdb10856f42d5c637!8m2!3d9.1529667!4d76.7356123!16zL20vMDl5dzNs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Adoor"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-alappuzha-kerala",
+  "type": "city",
+  "name": "Alappuzha",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.5008,
+  "lng": 76.34145,
+  "originalId": "32",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Alappuzha,+Kerala/@9.5008031,76.341448,12z/data=!3m1!4b1!4m6!3m5!1s0x3b0884f1aa296b61:0xb84764552c41f85a!8m2!3d9.4980667!4d76.3388484!16zL20vMGIwOXF5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Alappuzha,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-attingal-kerala",
+  "type": "city",
+  "name": "Attingal",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 8.69329,
+  "lng": 76.81585,
+  "originalId": "65",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Attingal,+Kerala/@8.693287,76.8158483,14z/data=!3m1!4b1!4m6!3m5!1s0x3b05e9f654143cbf:0x20d213704165f74c!8m2!3d8.6982226!4d76.8136569!16zL20vMDNmcmsy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Attingal,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chalakudy-kerala",
+  "type": "city",
+  "name": "Chalakudy",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.30822,
+  "lng": 76.33165,
+  "originalId": "127",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chalakudy,+Kerala/@10.3082182,76.3316528,14z/data=!3m1!4b1!4m6!3m5!1s0x3b080269866481a9:0x6b5ec1dc50c0402d!8m2!3d10.3070105!4d76.3340589!16zL20vMDhyMjVm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chalakudy"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-changanassery-kerala",
+  "type": "city",
+  "name": "Changanassery",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.43445,
+  "lng": 76.53731,
+  "originalId": "130",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Changanassery,+Kerala/@9.4344547,76.5373143,13z/data=!3m1!4b1!4m6!3m5!1s0x3b06260b6892c327:0x86c67c02aad04a0!8m2!3d9.4464941!4d76.5402167!16zL20vMDFrdmJr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Changanassery,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-cherthala-kerala",
+  "type": "city",
+  "name": "Cherthala",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.66847,
+  "lng": 76.34097,
+  "originalId": "134",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Cherthala,+Kerala/@9.6684664,76.3409737,14z/data=!3m1!4b1!4m6!3m5!1s0x3b087c467cde65bb:0x8c9e0c863e1cedbb!8m2!3d9.6741363!4d76.3400963!16zL20vMDcwazB6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Cherthala,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-chittur-thathamangalam-kerala",
+  "type": "city",
+  "name": "Chittur-Thathamangalam",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.68273,
+  "lng": 76.73006,
+  "originalId": "143",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Chittur-Thathamangalam,+Kerala/@10.6827274,76.7300605,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba86b4c109a0f09:0x5a579364ab1a35e0!8m2!3d10.6772378!4d76.7163359!16zL20vMGYwcHhx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chittur-Thathamangalam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-guruvayur-kerala",
+  "type": "city",
+  "name": "Guruvayur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.59704,
+  "lng": 76.04086,
+  "originalId": "205",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Guruvayur,+Kerala/@10.5970424,76.0408568,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba79461cd1b5745:0x96c6ecd0de2d2b4!8m2!3d10.594561!4d76.0368701!16zL20vMDNjaDlk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Guruvayur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kanhangad-kerala",
+  "type": "city",
+  "name": "Kanhangad",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 12.32532,
+  "lng": 75.08598,
+  "originalId": "514",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kanhangad,+Kerala/@12.3253227,75.0859768,13z/data=!3m1!4b1!4m6!3m5!1s0x3ba47c4310bede45:0xefcac5e1b6e3d680!8m2!3d12.3310887!4d75.091508!16zL20vMDRmMTc4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kanhangad,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kannur-kerala",
+  "type": "city",
+  "name": "Kannur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 11.86678,
+  "lng": 75.37018,
+  "originalId": "515",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kannur,+Kerala/@11.8667773,75.3701782,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba422b9b2aca753:0x380605a11ce24f6c!8m2!3d11.8704703!4d75.367882!16zL20vMDc0eXlz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kannur,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kasaragod-kerala",
+  "type": "city",
+  "name": "Kasaragod",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 12.50002,
+  "lng": 74.98384,
+  "originalId": "526",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kasaragod,+Kerala/@12.5000215,74.9838437,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba482155de6aad1:0x3a07d5464844020a!8m2!3d12.5064039!4d74.994322!16zL20vMDIwdzBr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kasaragod,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kayamkulam-kerala",
+  "type": "city",
+  "name": "Kayamkulam",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.17296,
+  "lng": 76.50733,
+  "originalId": "531",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kayamkulam,+Kerala/@9.1729609,76.5073299,14z/data=!3m1!4b1!4m6!3m5!1s0x3b061c549dfb32f3:0x3cc5f9f4d4a5b63d!8m2!3d9.1748422!4d76.5013352!16zL20vMDlwaHN2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kayamkulam,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kochi-kerala",
+  "type": "city",
+  "name": "Kochi",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.98654,
+  "lng": 76.30212,
+  "originalId": "543",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kochi,+Kerala/@9.9865405,76.3021202,11z/data=!3m1!4b1!4m6!3m5!1s0x3b080d514abec6bf:0xbd582caa5844192!8m2!3d9.9312328!4d76.2673041!16zL20vMGZsMnM",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kochi,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kodungallur-kerala",
+  "type": "city",
+  "name": "Kodungallur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.22208,
+  "lng": 76.20102,
+  "originalId": "544",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kodungallur,+Kerala/@10.2220776,76.2010163,14z/data=!3m1!4b1!4m6!3m5!1s0x3b081bea3d5a8b29:0x4c3b722cea99e6b0!8m2!3d10.2276998!4d76.1971221!16zL20vMDNnMDhu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kodungallur,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kollam-kerala",
+  "type": "city",
+  "name": "Kollam",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 8.90377,
+  "lng": 76.59484,
+  "originalId": "548",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kollam,+Kerala/@8.9037657,76.5948427,13z/data=!3m1!4b1!4m6!3m5!1s0x3b05fc5bdda9c621:0x8bf03195267372f7!8m2!3d8.8932118!4d76.6141396!16zL20vMDNneGJo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kollam,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kottayam-kerala",
+  "type": "city",
+  "name": "Kottayam",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.59463,
+  "lng": 76.52059,
+  "originalId": "554",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kottayam,+Kerala/@9.5946258,76.5205927,13z/data=!3m1!4b1!4m6!3m5!1s0x3b062ba16c6b435f:0xbe2b02f68f8dd06e!8m2!3d9.5915668!4d76.5221531!16zL20vMGI1NjY4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kottayam,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-koyilandy-kerala",
+  "type": "city",
+  "name": "Koyilandy",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 11.45157,
+  "lng": 75.6994,
+  "originalId": "556",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Koyilandy,+Kerala/@11.4515698,75.699404,13z/data=!3m1!4b1!4m6!3m5!1s0x3ba68a189944e903:0xf160445b1b9d786e!8m2!3d11.4428699!4d75.6976443!16zL20vMGI5M3M0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Koyilandy"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kozhikode-kerala",
+  "type": "city",
+  "name": "Kozhikode",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 11.25557,
+  "lng": 75.81082,
+  "originalId": "557",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kozhikode,+Kerala/@11.2555668,75.8108154,12z/data=!3m1!4b1!4m6!3m5!1s0x3ba65938563d4747:0x32150641ca32ecab!8m2!3d11.2488425!4d75.783921!16zL20vMGZrYmg",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kozhikode,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kunnamkulam-kerala",
+  "type": "city",
+  "name": "Kunnamkulam",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.65324,
+  "lng": 76.06802,
+  "originalId": "558",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kunnamkulam,+Kerala/@10.6532391,76.0680224,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba79544d84d21fd:0xc039d49d95c7ae39!8m2!3d10.6507741!4d76.0693806!16zL20vMDcyamxm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kunnamkulam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-malappuram-kerala",
+  "type": "city",
+  "name": "Malappuram",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 11.06186,
+  "lng": 76.06839,
+  "originalId": "624",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Malappuram,+Kerala/@11.0618617,76.0683918,13z/data=!3m1!4b1!4m6!3m5!1s0x3ba64a9be29b058f:0x23e371e0d4c30d8e!8m2!3d11.0509762!4d76.0710967!16zL20vMDl6bjgx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Malappuram,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mattannur-kerala",
+  "type": "city",
+  "name": "Mattannur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 11.93031,
+  "lng": 75.57632,
+  "originalId": "679",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mattannur,+Kerala+670702/@11.9303105,75.576316,16z/data=!3m1!4b1!4m6!3m5!1s0x3ba430ff0b802ed5:0x34c8285f1826dc2e!8m2!3d11.9292845!4d75.5734923!16zL20vMDg3bGZr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mattannur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mavelikara-kerala",
+  "type": "city",
+  "name": "Mavelikara",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.24236,
+  "lng": 76.543,
+  "originalId": "681",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mavelikara,+Kerala/@9.2423607,76.5430009,13z/data=!3m1!4b1!4m6!3m5!1s0x3b061ee020787e0d:0xc496b728b31ffb0f!8m2!3d9.2505757!4d76.5400806!16s%2Fg%2F11cs0136mr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mavelikara"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mavoor-kerala",
+  "type": "city",
+  "name": "Mavoor",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 11.26273,
+  "lng": 75.95334,
+  "originalId": "682",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mavoor,+Kerala+673661/@11.2627283,75.9533411,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba64463e3f9e885:0xc470e3b737ca36ba!8m2!3d11.2674594!4d75.9425235!16zL20vMGY1bHQ3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mavoor"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-muvattupuzha-kerala",
+  "type": "city",
+  "name": "Muvattupuzha",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.98238,
+  "lng": 76.5879,
+  "originalId": "734",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Muvattupuzha,+Kerala/@9.9823827,76.5878982,14z/data=!3m1!4b1!4m6!3m5!1s0x3b07dd8c9df6f0f3:0xb4506cffcc7062e5!8m2!3d9.9894229!4d76.5789749!16zL20vMDUwenhw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Muvattupuzha,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nedumangad-kerala",
+  "type": "city",
+  "name": "Nedumangad",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 8.60739,
+  "lng": 76.99821,
+  "originalId": "801",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nedumangad,+Kerala/@8.6073948,76.9982075,14z/data=!3m1!4b1!4m6!3m5!1s0x3b05b81a8bcfb02f:0xa992d4b3ab376b61!8m2!3d8.6080226!4d77.004626!16zL20vMDNmeWQy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nedumangad"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-neyyattinkara-kerala",
+  "type": "city",
+  "name": "Neyyattinkara",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 8.4008,
+  "lng": 77.08411,
+  "originalId": "811",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Neyyattinkara,+Kerala/@8.4007991,77.0841122,14z/data=!3m1!4b1!4m6!3m5!1s0x3b05ae61ef0d5b75:0x66ec33d53dbbdcdd!8m2!3d8.4026673!4d77.0860939!16zL20vMDNmcmwz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Neyyattinkara"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nilambur-kerala",
+  "type": "city",
+  "name": "Nilambur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 11.28069,
+  "lng": 76.23377,
+  "originalId": "813",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nilambur,+Kerala/@11.2806852,76.2337731,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba63b7644696f47:0x855ba2b7d1add177!8m2!3d11.2855356!4d76.2385793!16zL20vMDQxd3hz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nilambur,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ottapalam-kerala",
+  "type": "city",
+  "name": "Ottapalam",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.77638,
+  "lng": 76.37282,
+  "originalId": "836",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ottapalam,+Kerala/@10.7763804,76.3728172,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba7d94da37758a1:0xc37b1f3ef340c087!8m2!3d10.7766702!4d76.3759375!16zL20vMDQ0ajcy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ottapalam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pala-kerala",
+  "type": "city",
+  "name": "Pala",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.71624,
+  "lng": 76.68783,
+  "originalId": "848",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pala,+Kerala/@9.7162352,76.6878318,14z/data=!3m1!4b1!4m6!3m5!1s0x3b07cdceb06d5e9f:0xb33a8fbfd6cf2e34!8m2!3d9.7130944!4d76.6832839!16zL20vMDE3enI4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palakkad-kerala",
+  "type": "city",
+  "name": "Palakkad",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.78817,
+  "lng": 76.65391,
+  "originalId": "849",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palakkad,+Kerala/@10.7881671,76.6539073,13z/data=!3m1!4b1!4m6!3m5!1s0x3ba86dfa087d31ad:0xf542d6eb7a870a56!8m2!3d10.7733121!4d76.6580401!16zL20vMGIyeDFu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palakkad,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-panamattom-kerala",
+  "type": "city",
+  "name": "Panamattom",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.6012,
+  "lng": 76.74419,
+  "originalId": "867",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Panamattom,+Kerala/@9.6012022,76.7441877,17z/data=!3m1!4b1!4m6!3m5!1s0x3b063487ebd0d1c5:0xf997cd1fcfec0d49!8m2!3d9.6008038!4d76.7437522!16s%2Fm%2F0n46nxk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Panamattom"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-panniyannur-kerala",
+  "type": "city",
+  "name": "Panniyannur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 11.72706,
+  "lng": 75.55391,
+  "originalId": "876",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Panniyannur,+Chokli,+Kerala+670672/@11.7270642,75.5539103,17z/data=!3m1!4b1!4m6!3m5!1s0x3ba42841e66e147d:0x38cc56fd6083d1ae!8m2!3d11.7265333!4d75.5545989!16zL20vMGY1eTk4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Panniyannur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pappinisseri-kerala",
+  "type": "city",
+  "name": "Pappinisseri",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 11.94327,
+  "lng": 75.34666,
+  "originalId": "879",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pappinisseri,+Kerala/@11.9432704,75.3466553,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba43df1c62995af:0xa489eb2ae9ff3f0f!8m2!3d11.9428357!4d75.3499629!16zL20vMGY1eWo2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pappinisseri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-paravur-kerala",
+  "type": "city",
+  "name": "Paravur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 8.80991,
+  "lng": 76.66506,
+  "originalId": "884",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Paravur,+Kerala/@8.8099091,76.6650635,14z/data=!3m1!4b1!4m6!3m5!1s0x3b05e51875f0dce5:0x474fe0473e8cd3c6!8m2!3d8.814189!4d76.6672602!16zL20vMDRyaG04",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Paravur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pathanamthitta-kerala",
+  "type": "city",
+  "name": "Pathanamthitta",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.26033,
+  "lng": 76.77806,
+  "originalId": "895",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pathanamthitta,+Kerala/@9.2603299,76.7780614,13z/data=!3m1!4b1!4m6!3m5!1s0x3b06152f4f9705d7:0x4d93dd296d4b4abc!8m2!3d9.2647582!4d76.7870414!16s%2Fm%2F025t3h4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pathanamthitta,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-peringathur-kerala",
+  "type": "city",
+  "name": "Peringathur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 11.71819,
+  "lng": 75.58906,
+  "originalId": "916",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Peringathur,+Kerala/@11.7181855,75.5890596,16z/data=!3m1!4b1!4m6!3m5!1s0x3ba429db0e5d561d:0xde10da46e0d6909d!8m2!3d11.7164924!4d75.5887989!16zL20vMGY1XzZz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Peringathur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-perinthalmanna-kerala",
+  "type": "city",
+  "name": "Perinthalmanna",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.97766,
+  "lng": 76.23025,
+  "originalId": "917",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Perinthalmanna,+Kerala/@10.9776578,76.2302537,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba7cc529833b09b:0x1635a9815f140cc2!8m2!3d10.9760357!4d76.2254431!16zL20vMDRndjIz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Perinthalmanna,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-perumbavoor-kerala",
+  "type": "city",
+  "name": "Perumbavoor",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.12535,
+  "lng": 76.48382,
+  "originalId": "921",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Perumbavoor,+Kerala/@10.1253465,76.4838217,14z/data=!3m1!4b1!4m6!3m5!1s0x3b07e28b013dc1dd:0xad1e2618a2a7059!8m2!3d10.1146301!4d76.4777526!16zL20vMDc1Z2do",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Perumbavoor,_Kerala"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ponnani-kerala",
+  "type": "city",
+  "name": "Ponnani",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.77158,
+  "lng": 75.93397,
+  "originalId": "948",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ponnani,+Kerala/@10.7715823,75.9339713,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba7bb1601fb4fc1:0xf4730e353e45b9e1!8m2!3d10.7677201!4d75.9259013!16zL20vMDhxa3Iz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponnani"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-punalur-kerala",
+  "type": "city",
+  "name": "Punalur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.01585,
+  "lng": 76.92728,
+  "originalId": "965",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Punalur,+Kerala/@9.0158525,76.927278,14z/data=!3m1!4b1!4m6!3m5!1s0x3b06769690499369:0xd54a44442e855bed!8m2!3d9.0176117!4d76.9260936!16zL20vMDY1eWYw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Punalur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-puthuppally-kerala",
+  "type": "city",
+  "name": "Puthuppally",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.56283,
+  "lng": 76.56981,
+  "originalId": "978",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Puthuppally,+Kerala/@9.5628336,76.5698147,14z/data=!3m1!4b1!4m6!3m5!1s0x3b062c187169dbdb:0x76b50f8b1390257d!8m2!3d9.5653317!4d76.5661622!16zL20vMGQyMmt2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Puthuppally"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shoranur-kerala",
+  "type": "city",
+  "name": "Shoranur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.76248,
+  "lng": 76.26726,
+  "originalId": "1199",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shoranur,+Kerala/@10.7624845,76.2672616,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba7c35467b938e5:0xaca6399c23caae7e!8m2!3d10.7677457!4d76.276381!16zL20vMDNnbnFz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-taliparamba-kerala",
+  "type": "city",
+  "name": "Taliparamba",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 12.02873,
+  "lng": 75.36827,
+  "originalId": "1297",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Taliparamba,+Kerala/@12.0287289,75.3682714,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba43f8da119a579:0x71a5623da78b0f89!8m2!3d12.035137!4d75.3610936!16zL20vMDN0N3Ax",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thiruvalla-kerala",
+  "type": "city",
+  "name": "Thiruvalla",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.37784,
+  "lng": 76.57082,
+  "originalId": "1333",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thiruvalla,+Kerala/@9.3778411,76.5708243,14z/data=!3m1!4b1!4m6!3m5!1s0x3b06238b6d16c77f:0xcc8edad512d19635!8m2!3d9.3852725!4d76.5749856!16zL20vMDU2aHNr",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
   "id": "city-thiruvananthapuram-kerala",
   "type": "city",
   "name": "Thiruvananthapuram",
   "aliases": [],
   "stateId": "IN-kerala",
-  "districtId": "dist-thiruvananthapuram-kerala",
-  "lat": 8.52,
-  "lng": 76.94,
-  "originalId": "S013",
+  "districtId": null,
+  "lat": 8.49966,
+  "lng": 76.92428,
+  "originalId": "1335",
   "original": {
-   "id": "S013",
-   "city": "Thiruvananthapuram",
-   "state": "Kerala",
-   "district": "Thiruvananthapuram",
-   "latitude": "8.52",
-   "longitude": "76.94"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thiruvananthapuram,+Kerala/@8.4996555,76.9242809,12z/data=!3m1!4b1!4m6!3m5!1s0x3b05bbb805bbcd47:0x15439fab5c5c81cb!8m2!3d8.5241391!4d76.9366376!16zL20vMGZrOTg",
+   "wikipediaUrl": null
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-thodupuzha-kerala",
+  "type": "city",
+  "name": "Thodupuzha",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.89849,
+  "lng": 76.72079,
+  "originalId": "1337",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thodupuzha,+Kerala/@9.8984853,76.7207909,14z/data=!3m1!4b1!4m6!3m5!1s0x3b07c40a315b6705:0x4a8f3d2b78b03d27!8m2!3d9.8959339!4d76.7184061!16zL20vMDMxNGh6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thrissur-kerala",
+  "type": "city",
+  "name": "Thrissur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.51139,
+  "lng": 76.22325,
+  "originalId": "1339",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thrissur,+Kerala/@10.5113876,76.2232504,12z/data=!3m1!4b1!4m6!3m5!1s0x3ba7ee15ed42d1bb:0x82e45aa016ca7db!8m2!3d10.5241176!4d76.2120649!16zL20vMDE4azhy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tirur-kerala",
+  "type": "city",
+  "name": "Tirur",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 10.91366,
+  "lng": 75.91758,
+  "originalId": "1358",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tirur,+Kerala/@10.9136561,75.9175793,13z/data=!3m1!4b1!4m6!3m5!1s0x3ba7b18ce2f8645d:0x460f5865302bbabc!8m2!3d10.9166586!4d75.9245118!16zL20vMDhzeXlz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vaikom-kerala",
+  "type": "city",
+  "name": "Vaikom",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 9.73246,
+  "lng": 76.39841,
+  "originalId": "1415",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vaikom,+Kerala/@9.7324642,76.3984138,13z/data=!3m1!4b1!4m6!3m5!1s0x3b08790ec565cf17:0x15967e6b0e480061!8m2!3d9.7216446!4d76.3926668!16zL20vMDR5Njlq",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-varkala-kerala",
+  "type": "city",
+  "name": "Varkala",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 8.74326,
+  "lng": 76.71748,
+  "originalId": "1423",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Varkala,+Kerala/@8.7432567,76.7174826,14z/data=!3m1!4b1!4m6!3m5!1s0x3b05ef26d90220fb:0xa3ec40c67d4dd020!8m2!3d8.7378685!4d76.7163359!16zL20vMDNmcm1o",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vatakara-kerala",
+  "type": "city",
+  "name": "Vatakara",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": null,
+  "lat": 11.60398,
+  "lng": 75.59034,
+  "originalId": "1425",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vatakara,+Kerala/@11.6039799,75.5903363,14z/data=!3m1!4b1!4m6!3m5!1s0x3ba68466c31748bf:0x3cc92cfc67ca7419!8m2!3d11.601558!4d75.5919758!16zL20vMDcxOGo5",
+   "wikipediaUrl": null
+  },
+  "sample": false
  }
 ]

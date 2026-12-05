@@ -15,6 +15,10 @@ generated: true
 ## Quick facts
 - **Population:** 29,66,889 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
+## Cities in this dataset (3)
+- [Nongstoin](/cities/city-nongstoin-meghalaya)
+- [Shillong](/cities/city-shillong-meghalaya)
+- [Tura](/cities/city-tura-meghalaya)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

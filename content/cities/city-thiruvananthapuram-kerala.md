@@ -3,19 +3,17 @@ id: city-thiruvananthapuram-kerala
 title: Thiruvananthapuram
 entityType: city
 state: Kerala
-district: Thiruvananthapuram
+district: null
 coordinates:
-  lat: 8.52
-  lng: 76.94
+  lat: 8.49966
+  lng: 76.92428
 categories: []
 references:
   - claude-authored
 lastUpdated: '2026-12-05'
 generated: true
 ---
-> **Development sample record.** This place comes from a labelled sample, not the full dataset.
-
-**Thiruvananthapuram** is a city in [Kerala](/states/IN-kerala). Location: 8.52°N, 76.94°E.
+**Thiruvananthapuram** is a city in [Kerala](/states/IN-kerala). Location: 8.49966°N, 76.92428°E.
 
 ## Notes by category
 > **AI-authored draft, not sourced.** Written by Claude from general knowledge, contains no statistics and has not been checked against primary sources (confidence D, unverified). [^claude-authored]

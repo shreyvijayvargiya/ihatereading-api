@@ -1,22 +1,257 @@
 [
  {
+  "id": "city-bageshwar-uttarakhand",
+  "type": "city",
+  "name": "Bageshwar",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 29.84148,
+  "lng": 79.77507,
+  "originalId": "70",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bageshwar,+Uttarakhand+263642/@29.8414756,79.7750652,14z/data=!3m1!4b1!4m6!3m5!1s0x39a735cfcd2fa28f:0xf8feb865d64cab3e!8m2!3d29.83768!4d79.7707189!16zL20vMDlkZ3hn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bageshwar"
+  },
+  "sample": false
+ },
+ {
   "id": "city-dehradun-uttarakhand",
   "type": "city",
   "name": "Dehradun",
   "aliases": [],
   "stateId": "IN-uttarakhand",
-  "districtId": "dist-dehradun-uttarakhand",
-  "lat": 30.32,
-  "lng": 78.03,
-  "originalId": "S018",
+  "districtId": null,
+  "lat": 30.32543,
+  "lng": 78.01713,
+  "originalId": "151",
   "original": {
-   "id": "S018",
-   "city": "Dehradun",
-   "state": "Uttarakhand",
-   "district": "Dehradun",
-   "latitude": "30.32",
-   "longitude": "78.03"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dehradun,+Uttarakhand/@30.3254285,78.0171347,12z/data=!3m1!4b1!4m6!3m5!1s0x390929c356c888af:0x4c3562c032518799!8m2!3d30.3164945!4d78.0321918!16zL20vMDRiejJm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dehradun,_Uttarakhand"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-haldwani-uttarakhand",
+  "type": "city",
+  "name": "Haldwani",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 29.21353,
+  "lng": 79.51816,
+  "originalId": "210",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Haldwani,+Uttarakhand+263139/@29.2135275,79.5181596,15z/data=!3m1!4b1!4m6!3m5!1s0x39a09addbd0c86d1:0x6793e360cb3d930f!8m2!3d29.2182644!4d79.5129767!16zL20vMDVwa3Y4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Haldwani"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-haridwar-uttarakhand",
+  "type": "city",
+  "name": "Haridwar",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 29.95265,
+  "lng": 78.11593,
+  "originalId": "214",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Haridwar,+Uttarakhand/@29.9526499,78.1159258,12z/data=!3m1!4b1!4m6!3m5!1s0x3909470eb8ee57c9:0x4e449176a640f5f3!8m2!3d29.9456906!4d78.1642478!16zL20vMDFxNnJi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Haridwar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kashipur-uttarakhand",
+  "type": "city",
+  "name": "Kashipur",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 29.2123,
+  "lng": 78.95692,
+  "originalId": "527",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kashipur,+Uttarakhand+244713/@29.2122951,78.9569229,14z/data=!3m1!4b1!4m6!3m5!1s0x390a43c0c5694dd1:0xe193d5f15c9333a0!8m2!3d29.2104232!4d78.9618845!16zL20vMDlfczY5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kashipur,_Uttarakhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-manglaur-uttarakhand",
+  "type": "city",
+  "name": "Manglaur",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 29.79041,
+  "lng": 77.878,
+  "originalId": "655",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Manglaur,+Uttarakhand+247656/@29.7904137,77.8780028,15z/data=!3m1!4b1!4m6!3m5!1s0x390eb27c7c12c635:0x7d7d1f553999e1ab!8m2!3d29.7885484!4d77.8797138!16zL20vMGY1azA2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Manglaur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mussoorie-uttarakhand",
+  "type": "city",
+  "name": "Mussoorie",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 30.45472,
+  "lng": 78.07644,
+  "originalId": "733",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mussoorie,+Uttarakhand/@30.4547233,78.0764401,14z/data=!3m1!4b1!4m6!3m5!1s0x3908d0cfa61cda5b:0x197fd47d980e85b1!8m2!3d30.4547465!4d78.081985!16zL20vMDU0Mjlq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mussoorie,_Uttarakhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nainital-uttarakhand",
+  "type": "city",
+  "name": "Nainital",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 29.38245,
+  "lng": 79.45527,
+  "originalId": "758",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nainital,+Uttarakhand/@29.3824502,79.4552707,14z/data=!3m1!4b1!4m6!3m5!1s0x39a0a1bc28fd9d61:0x7cae7ba916987db3!8m2!3d29.3924139!4d79.4533773!16zL20vMDE4Y2s5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nainital,_Uttarakhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pauri-uttarakhand",
+  "type": "city",
+  "name": "Pauri",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 30.14316,
+  "lng": 78.77431,
+  "originalId": "908",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pauri,+Uttarakhand+246001/@30.1431582,78.7743115,14z/data=!3m1!4b1!4m6!3m5!1s0x3909a476b13ca115:0xa30049354e9659ca!8m2!3d30.1471155!4d78.7745393!16zL20vMDZfNWxr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pauri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pithoragarh-uttarakhand",
+  "type": "city",
+  "name": "Pithoragarh",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 29.59049,
+  "lng": 80.2309,
+  "originalId": "944",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pithoragarh,+Uttarakhand/@29.5904858,80.2309013,14z/data=!3m1!4b1!4m6!3m5!1s0x39a125c00088dd51:0x2b781d30a1523c63!8m2!3d29.5828604!4d80.2181884!16zL20vMDljX3R3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pithoragarh,_Uttarakhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rishikesh-uttarakhand",
+  "type": "city",
+  "name": "Rishikesh",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 30.08768,
+  "lng": 78.27061,
+  "originalId": "1068",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rishikesh,+Uttarakhand/@30.0876787,78.2706087,13z/data=!3m1!4b1!4m6!3m5!1s0x39093e67cf93f111:0xcc78804a6f941bfe!8m2!3d30.1157619!4d78.2853017!16zL20vMGNjdHZz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-roorkee-uttarakhand",
+  "type": "city",
+  "name": "Roorkee",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 29.86137,
+  "lng": 77.89483,
+  "originalId": "1074",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Roorkee,+Uttarakhand/@29.8613694,77.8948258,13z/data=!3m1!4b1!4m6!3m5!1s0x390eb36e08b35119:0x798f5dc25ebd0a72!8m2!3d29.8542626!4d77.8880002!16zL20vMDV4azhx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sitarganj-uttarakhand",
+  "type": "city",
+  "name": "Sitarganj",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 28.92625,
+  "lng": 79.70401,
+  "originalId": "1241",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sitarganj,+Uttarakhand+262405/@28.9262501,79.7040081,14z/data=!3m1!4b1!4m6!3m5!1s0x39a0672c919ba6fb:0x5a36632545688dc4!8m2!3d28.9235479!4d79.7007211!16zL20vMGY2Ymdz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-srinagar-uttarakhand",
+  "type": "city",
+  "name": "Srinagar",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 34.10672,
+  "lng": 74.80676,
+  "originalId": "1262",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Srinagar/@34.1067185,74.8067551,12z/data=!3m1!4b1!4m6!3m5!1s0x38e1855686e3c5ef:0x66244b7cc1e305c6!8m2!3d34.0836708!4d74.7972825!16zL20vMDFxXzIy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-new-tehri-uttarakhand",
+  "type": "city",
+  "name": "New Tehri",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": null,
+  "lat": 30.37871,
+  "lng": 78.43744,
+  "originalId": "1312",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/New+Tehri,+Uttarakhand+249001/@30.3787144,78.4374435,15z/data=!3m1!4b1!4m6!3m5!1s0x39091d7c73693bfb:0x5f5190376dd84dda!8m2!3d30.3826973!4d78.4409754!16zL20vMDQxajJm",
+   "wikipediaUrl": null
+  },
+  "sample": false
  }
 ]

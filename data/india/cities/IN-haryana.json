@@ -1,0 +1,631 @@
+[
+ {
+  "id": "city-bahadurgarh-haryana",
+  "type": "city",
+  "name": "Bahadurgarh",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.69112,
+  "lng": 76.93066,
+  "originalId": "71",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bahadurgarh,+Haryana/@28.6911228,76.9306606,14z/data=!3m1!4b1!4m6!3m5!1s0x390d094dd5088c81:0x9aff990a79ed3240!8m2!3d28.6913756!4d76.9314064!16zL20vMGYwOG5w",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahadurgarh,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhiwani-haryana",
+  "type": "city",
+  "name": "Bhiwani",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.80265,
+  "lng": 76.1396,
+  "originalId": "112",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhiwani,+Haryana/@28.8026523,76.1396019,13z/data=!3m1!4b1!4m6!3m5!1s0x3912612b5c6fb30f:0x257571e2388eb9eb!8m2!3d28.7974684!4d76.1322058!16s%2Fg%2F11c53cqmmm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhiwani,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-charkhi-dadri-haryana",
+  "type": "city",
+  "name": "Charkhi Dadri",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.59496,
+  "lng": 76.2673,
+  "originalId": "131",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Charkhi+Dadri,+Haryana+127306/@28.5949581,76.2673045,14z/data=!3m1!4b1!4m6!3m5!1s0x391285f529f6044b:0xa2e5e564399fbacc!8m2!3d28.5920617!4d76.2652909!16zL20vMDkwemNo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Charkhi_Dadri,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-faridabad-haryana",
+  "type": "city",
+  "name": "Faridabad",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.40227,
+  "lng": 77.31907,
+  "originalId": "174",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Faridabad,+Haryana/@28.4022657,77.3190742,12z/data=!3m1!4b1!4m6!3m5!1s0x390cdc15f5a424b1:0xe4f50576c850e0f2!8m2!3d28.4089123!4d77.3177894!16zL20vMDRmMTB0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Faridabad,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-fatehabad-haryana",
+  "type": "city",
+  "name": "Fatehabad",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.50491,
+  "lng": 75.4555,
+  "originalId": "177",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Fatehabad,+Haryana+125050/@29.5049092,75.4555026,14z/data=!3m1!4b1!4m6!3m5!1s0x391165c1e1ec865d:0xc00cac08de2874eb!8m2!3d29.5131814!4d75.4509532!16s%2Fm%2F02wzb96",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Fatehabad,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gohana-haryana",
+  "type": "city",
+  "name": "Gohana",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.13898,
+  "lng": 76.69601,
+  "originalId": "194",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gohana,+Haryana+131301/@29.1389756,76.6960109,14z/data=!3m1!4b1!4m6!3m5!1s0x390decd90e07f1d5:0xe86589ac490395a2!8m2!3d29.1393132!4d76.6944877!16zL20vMGY0eGZq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gohana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gurugram-haryana",
+  "type": "city",
+  "name": "Gurugram",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.4226,
+  "lng": 76.99008,
+  "originalId": "204",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gurugram,+Haryana/@28.4226011,76.9900807,11z/data=!3m1!4b1!4m6!3m5!1s0x390d19d582e38859:0x2cf5fe8e5c64b1e!8m2!3d28.4594965!4d77.0266383!16zL20vMDNmeW1n",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gurugram"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-hansi-haryana",
+  "type": "city",
+  "name": "Hansi",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.10122,
+  "lng": 75.96238,
+  "originalId": "211",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Hansi,+Haryana+125033/@29.101225,75.9623766,14z/data=!3m1!4b1!4m6!3m5!1s0x3912391002c8f543:0xf7a2b6ebc3ad2ecc!8m2!3d29.0972618!4d75.9638162!16zL20vMDc4ZF9k",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hansi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-hisar-haryana",
+  "type": "city",
+  "name": "Hisar",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.15619,
+  "lng": 75.75554,
+  "originalId": "217",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Hisar,+Haryana/@29.156191,75.7555389,12z/data=!3m1!4b1!4m6!3m5!1s0x391232d8011d0c37:0x1d3f0df105af1178!8m2!3d29.1491875!4d75.7216527!16zL20vMDN4eWx3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hisar,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jind-haryana",
+  "type": "city",
+  "name": "Jind",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.31327,
+  "lng": 76.3203,
+  "originalId": "248",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jind,+Haryana/@29.3132673,76.3203049,13z/data=!3m1!4b1!4m6!3m5!1s0x391204560fee9ac5:0xe427b9de50b77db0!8m2!3d29.325508!4d76.2997909!16zL20vMDk4MDhm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jind,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kaithal-haryana",
+  "type": "city",
+  "name": "Kaithal",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.79186,
+  "lng": 76.40759,
+  "originalId": "256",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kaithal,+Haryana+136027/@29.7918595,76.4075946,13z/data=!3m1!4b1!4m6!3m5!1s0x3911e08dac154357:0x16304e0c21f6a395!8m2!3d29.8042758!4d76.4039016!16zL20vMDZyd2Jk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaithal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-karnal-haryana",
+  "type": "city",
+  "name": "Karnal",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.68525,
+  "lng": 76.98843,
+  "originalId": "523",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Karnal,+Haryana/@29.6852452,76.9884321,13z/data=!3m1!4b1!4m6!3m5!1s0x390e701851e03e97:0xf84aa8b9e1cc7607!8m2!3d29.6856929!4d76.9904825!16zL20vMDNmdDls",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Karnal,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ladwa-haryana",
+  "type": "city",
+  "name": "Ladwa",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.99371,
+  "lng": 77.04695,
+  "originalId": "563",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ladwa,+Haryana+136132/@29.9937081,77.0469474,15z/data=!3m1!4b1!4m6!3m5!1s0x390e5b6e3b2a6a5d:0xc893a794f2c40f98!8m2!3d29.9931752!4d77.0474325!16zL20vMGY1Y3Y2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ladwa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mahendragarh-haryana",
+  "type": "city",
+  "name": "Mahendragarh",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.26386,
+  "lng": 76.14462,
+  "originalId": "614",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mahendragarh,+Haryana+123029/@28.2638613,76.144622,14z/data=!3m1!4b1!4m6!3m5!1s0x3912beb8d4b16193:0x832de0c8461b4cab!8m2!3d28.2734201!4d76.1401349!16s%2Fm%2F03bxb1x",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahendragarh,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dabwali-haryana",
+  "type": "city",
+  "name": "Dabwali",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.9482,
+  "lng": 74.73707,
+  "originalId": "643",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dabwali,+Haryana+125104/@29.9482038,74.737072,15z/data=!3m1!4b1!4m6!3m5!1s0x3916d9abb1723e67:0xdd6c110a18893a94!8m2!3d29.948049!4d74.7341349!16zL20vMGY1amwx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dabwali"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-narnaul-haryana",
+  "type": "city",
+  "name": "Narnaul",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.0525,
+  "lng": 76.11117,
+  "originalId": "783",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Narnaul,+Haryana+123001/@28.0525029,76.1111727,13z/data=!3m1!4b1!4m6!3m5!1s0x3912b5dccc290669:0xb8c594abbb4a77a3!8m2!3d28.0687645!4d76.106789!16zL20vMGY1c20w",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Narnaul"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-narwana-haryana",
+  "type": "city",
+  "name": "Narwana",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.59704,
+  "lng": 76.11849,
+  "originalId": "787",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Narwana,+Haryana+126116/@29.5970408,76.1184887,14z/data=!3m1!4b1!4m6!3m5!1s0x3911f29168ef86cf:0x4c5ad298bb70a1c3!8m2!3d29.5959853!4d76.1149662!16zL20vMGY1c3M4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Narwana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palwal-haryana",
+  "type": "city",
+  "name": "Palwal",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.14459,
+  "lng": 77.32557,
+  "originalId": "862",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palwal,+Haryana+121102/@28.1445896,77.3255736,15z/data=!3m1!4b1!4m6!3m5!1s0x390cd3ad98a3489f:0x859799eaeabce205!8m2!3d28.1472852!4d77.3259878!16zL20vMDl0em1i",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palwal,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-panchkula-haryana",
+  "type": "city",
+  "name": "Panchkula",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 30.698,
+  "lng": 76.86746,
+  "originalId": "868",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Panchkula,+Haryana/@30.698001,76.8674587,12z/data=!3m1!4b1!4m6!3m5!1s0x390f936ed6a2b757:0x898668d7061b40f0!8m2!3d30.6942091!4d76.860565!16zL20vMDk4MHB2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Panchkula,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-panipat-haryana",
+  "type": "city",
+  "name": "Panipat",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.39636,
+  "lng": 76.96412,
+  "originalId": "874",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Panipat,+Haryana/@29.3963612,76.9641209,12z/data=!3m1!4b1!4m6!3m5!1s0x390dda457afbe651:0x41d3f6feacaa74d4!8m2!3d29.3909464!4d76.9635023!16zL20vMDQyZGh0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Panipat,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pehowa-haryana",
+  "type": "city",
+  "name": "Pehowa",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.98107,
+  "lng": 76.58387,
+  "originalId": "912",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pehowa,+Haryana+136128/@29.9810741,76.5838695,15z/data=!3m1!4b1!4m6!3m5!1s0x390e244de9635823:0xdb01b76e28aa86f0!8m2!3d29.9806941!4d76.5846091!16zL20vMGY1XzA3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pehowa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pinjore-haryana",
+  "type": "city",
+  "name": "Pinjore",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 30.79497,
+  "lng": 76.91665,
+  "originalId": "937",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pinjore,+Haryana/@30.7949748,76.9166508,14z/data=!3m1!4b1!4m6!3m5!1s0x390f8ddf890b7f51:0xe1552894112691f9!8m2!3d30.799264!4d76.9149134!16zL20vMGY1X3pu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinjore"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rania-haryana",
+  "type": "city",
+  "name": "Rania",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.52498,
+  "lng": 74.83856,
+  "originalId": "1039",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rania,+Haryana+125076/@29.5249793,74.8385561,15z/data=!3m1!4b1!4m6!3m5!1s0x3916b11b00306001:0x32f6b9898344ac91!8m2!3d29.5241761!4d74.8363812!16s%2Fm%2F02qlwdc",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rania,_Haryana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ratia-haryana",
+  "type": "city",
+  "name": "Ratia",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.67292,
+  "lng": 75.5779,
+  "originalId": "1047",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ratia,+Haryana+125051/@29.6729212,75.5779015,14z/data=!3m1!4b1!4m6!3m5!1s0x3911725492d1f22f:0x98250af5c4421dbe!8m2!3d29.676906!4d75.5713361!16zL20vMGY2M2gy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rewari-haryana",
+  "type": "city",
+  "name": "Rewari",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.19903,
+  "lng": 76.61998,
+  "originalId": "1067",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rewari,+Haryana+123401/@28.1990345,76.6199752,14z/data=!3m1!4b1!4m6!3m5!1s0x390d50719ae37551:0xe4c45afc4faedcee!8m2!3d28.1919738!4d76.6190774!16zL20vMDk4MHNj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rohtak-haryana",
+  "type": "city",
+  "name": "Rohtak",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.88954,
+  "lng": 76.61634,
+  "originalId": "1072",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rohtak,+Haryana/@28.8895361,76.616335,13z/data=!3m1!4b1!4m6!3m5!1s0x390d85a5414251a5:0x9f011cc2777a4544!8m2!3d28.8955152!4d76.606611!16zL20vMDk4MHYz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-safidon-haryana",
+  "type": "city",
+  "name": "Safidon",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.40655,
+  "lng": 76.65951,
+  "originalId": "1087",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Safidon,+Haryana+126112/@29.4065529,76.6595076,15z/data=!3m1!4b1!4m6!3m5!1s0x390de35cd992dc6b:0xd5cb758ca2bb5db6!8m2!3d29.4060653!4d76.6614853!16zL20vMGY2NHdi",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-samalkha-haryana",
+  "type": "city",
+  "name": "Samalkha",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.24015,
+  "lng": 77.01291,
+  "originalId": "1108",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Samalkha,+Haryana/@29.2401492,77.0129105,14z/data=!3m1!4b1!4m6!3m5!1s0x390dc6018e7f421f:0x7523ff575254283c!8m2!3d29.2405272!4d77.0117647!16zL20vMGY2NWZ5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sarsod-haryana",
+  "type": "city",
+  "name": "Sarsod",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.32097,
+  "lng": 75.83413,
+  "originalId": "1137",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sarsod,+Haryana+125121/@29.3209737,75.8341276,16z/data=!3m1!4b1!4m6!3m5!1s0x39122938aefef72d:0xe6d4932679f51d6c!8m2!3d29.320995!4d75.8345118!16s%2Fm%2F0_qkt8w",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shahbad-haryana",
+  "type": "city",
+  "name": "Shahbad",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.57045,
+  "lng": 79.0022,
+  "originalId": "1162",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shahbad,+Uttar+Pradesh/@28.5704476,79.0022035,11z/data=!3m1!4b1!4m6!3m5!1s0x390ac06b8985bf9b:0xa17b7b55441003df!8m2!3d28.5633542!4d79.0120014!16s%2Fm%2F02qh0wr",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sirsa-haryana",
+  "type": "city",
+  "name": "Sirsa",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.53698,
+  "lng": 75.03041,
+  "originalId": "1234",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sirsa,+Haryana/@29.5369842,75.0304069,13z/data=!3m1!4b1!4m6!3m5!1s0x39114db0893d723d:0xc51125be998c4f95!8m2!3d29.5320731!4d75.0317734!16zL20vMDk4MDln",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sohna-haryana",
+  "type": "city",
+  "name": "Sohna",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.24591,
+  "lng": 77.07148,
+  "originalId": "1247",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sohna,+Haryana+122103/@28.245906,77.0714831,15z/data=!3m1!4b1!4m6!3m5!1s0x390d25863d77ebf7:0x3d5dfc5182c660d6!8m2!3d28.2486993!4d77.0635117!16zL20vMGY2YnBf",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sonipat-haryana",
+  "type": "city",
+  "name": "Sonipat",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 28.94808,
+  "lng": 77.09458,
+  "originalId": "1254",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sonipat,+Haryana/@28.9480803,77.094584,12z/data=!3m1!4b1!4m6!3m5!1s0x390db00b8670400b:0x9efbd3cd589b645e!8m2!3d28.9930823!4d77.0150735!16zL20vMDk4MTY5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-taraori-haryana",
+  "type": "city",
+  "name": "Taraori",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.79559,
+  "lng": 76.93,
+  "originalId": "1307",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Taraori,+Haryana/@29.7955892,76.9300032,14z/data=!3m1!4b1!4m6!3m5!1s0x390e69438fdd04f1:0xc9894b18d9cb1be9!8m2!3d29.7999607!4d76.9334186!16zL20vMDlyNndk",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-thanesar-haryana",
+  "type": "city",
+  "name": "Thanesar",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.96553,
+  "lng": 76.83114,
+  "originalId": "1323",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Thanesar,+Haryana/@29.9655266,76.8311442,13z/data=!3m1!4b1!4m6!3m5!1s0x390e4748ab2d3d1d:0x6abe311e868d9d3d!8m2!3d29.9698827!4d76.8192941!16zL20vMDZ3amx0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tohana-haryana",
+  "type": "city",
+  "name": "Tohana",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 29.7162,
+  "lng": 75.90266,
+  "originalId": "1368",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tohana,+Haryana+125120/@29.7161985,75.9026558,14z/data=!3m1!4b1!4m6!3m5!1s0x391197601fbd27ab:0xee1ec17d706973cc!8m2!3d29.7163129!4d75.9056753!16zL20vMGY2aHc3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-yamuna-nagar-haryana",
+  "type": "city",
+  "name": "Yamuna Nagar",
+  "aliases": [],
+  "stateId": "IN-haryana",
+  "districtId": null,
+  "lat": 30.13217,
+  "lng": 77.27021,
+  "originalId": "1468",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Yamuna+Nagar,+Haryana/@30.1321725,77.2702121,14z/data=!3m1!4b1!4m6!3m5!1s0x390ef99b8b19ea25:0xfc76e2b1f391902!8m2!3d30.1290485!4d77.2673901!16zL20vMDU3cW0w",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Yamuna_Nagar"
+  },
+  "sample": false
+ }
+]

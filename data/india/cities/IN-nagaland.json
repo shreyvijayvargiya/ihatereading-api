@@ -1,0 +1,104 @@
+[
+ {
+  "id": "city-dimapur-nagaland",
+  "type": "city",
+  "name": "Dimapur",
+  "aliases": [],
+  "stateId": "IN-nagaland",
+  "districtId": null,
+  "lat": 25.86082,
+  "lng": 93.74649,
+  "originalId": "165",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dimapur,+Nagaland/@25.8608191,93.7464854,12z/data=!3m1!4b1!4m6!3m5!1s0x3745e1f28b41fff3:0xdccf69dd5fa3c95!8m2!3d25.9091406!4d93.7265605!16zL20vMDZzdGdz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dimapur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kohima-nagaland",
+  "type": "city",
+  "name": "Kohima",
+  "aliases": [],
+  "stateId": "IN-nagaland",
+  "districtId": null,
+  "lat": 25.67463,
+  "lng": 94.10674,
+  "originalId": "545",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kohima,+Nagaland/@25.674635,94.10674,14z/data=!3m1!4b1!4m6!3m5!1s0x3746210934c63d31:0xb9e934c1242559fc!8m2!3d25.6742421!4d94.1085937!16zL20vMDNncHJf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kohima,_Nagaland"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mokokchung-nagaland",
+  "type": "city",
+  "name": "Mokokchung",
+  "aliases": [],
+  "stateId": "IN-nagaland",
+  "districtId": null,
+  "lat": 26.3226,
+  "lng": 94.51714,
+  "originalId": "703",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mokokchung,+Nagaland+798601/@26.3225959,94.5171444,14z/data=!3m1!4b1!4m6!3m5!1s0x3747a9b0b63694b1:0xa9c827ff52311e58!8m2!3d26.3210313!4d94.5147156!16zL20vMDg4ZHR0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mokokchung"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tuensang-nagaland",
+  "type": "city",
+  "name": "Tuensang",
+  "aliases": [],
+  "stateId": "IN-nagaland",
+  "districtId": null,
+  "lat": 26.2368,
+  "lng": 94.8044,
+  "originalId": "1370",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tuensang,+Nagaland+798612/@26.2367978,94.8044015,14z/data=!3m1!4b1!4m6!3m5!1s0x37479c171bd40731:0x8899423ba343f294!8m2!3d26.234793!4d94.811956!16zL20vMGI3eWJk",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-wokha-nagaland",
+  "type": "city",
+  "name": "Wokha",
+  "aliases": [],
+  "stateId": "IN-nagaland",
+  "districtId": null,
+  "lat": 26.09093,
+  "lng": 94.2554,
+  "originalId": "1466",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Wokha,+Nagaland+797111/@26.0909328,94.2553952,14z/data=!3m1!4b1!4m6!3m5!1s0x37464f19aa075431:0x2702f19e786ff7fb!8m2!3d26.1023895!4d94.2522438!16zL20vMGJ5djky",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Wokha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-zunheboto-nagaland",
+  "type": "city",
+  "name": "Zunheboto",
+  "aliases": [],
+  "stateId": "IN-nagaland",
+  "districtId": null,
+  "lat": 26.01958,
+  "lng": 94.52714,
+  "originalId": "1480",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Zunheboto,+Nagaland+798620/@26.0195822,94.5271406,14z/data=!3m1!4b1!4m6!3m5!1s0x3747b7ab9c4444f9:0x1de93b48760e1b32!8m2!3d26.0128579!4d94.5241504!16zL20vMDZqYmc2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Zunheboto"
+  },
+  "sample": false
+ }
+]

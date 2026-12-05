@@ -15,6 +15,10 @@ generated: true
 ## Quick facts
 - **Population:** 10,97,206 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
+## Cities in this dataset (3)
+- [Aizawl](/cities/city-aizawl-mizoram)
+- [Lunglei](/cities/city-lunglei-mizoram)
+- [Siaha](/cities/city-siaha-mizoram)
 
 ## Not yet collected
 - [Geography and Administration](/categories/geography)

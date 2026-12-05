@@ -1,22 +1,1277 @@
 [
  {
+  "id": "city-alirajpur-madhya-pradesh",
+  "type": "city",
+  "name": "Alirajpur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.30546,
+  "lng": 74.35418,
+  "originalId": "35",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Alirajpur,+Madhya+Pradesh+457887/@22.3054552,74.3541813,15z/data=!3m1!4b1!4m6!3m5!1s0x3961b6de60d4ec3f:0x1678a25c787d6993!8m2!3d22.3059709!4d74.3558148!16zL20vMDg5M3Fk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Alirajpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ashoknagar-madhya-pradesh",
+  "type": "city",
+  "name": "Ashoknagar",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.57286,
+  "lng": 77.7342,
+  "originalId": "63",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ashoknagar,+Madhya+Pradesh+473331/@24.5728559,77.7342046,14z/data=!3m1!4b1!4m6!3m5!1s0x397a301053f3e5cb:0x6d405c4b507ab9d7!8m2!3d24.5775148!4d77.7318495!16zL20vMDcxaHk0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ashoknagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-balaghat-madhya-pradesh",
+  "type": "city",
+  "name": "Balaghat",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 21.8117,
+  "lng": 80.18904,
+  "originalId": "74",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Balaghat,+Madhya+Pradesh+481001/@21.8117,80.1890372,13z/data=!3m1!4b1!4m6!3m5!1s0x3a2a59629b97d1cb:0x48cd0fa375dfe590!8m2!3d21.812876!4d80.1838293!16zL20vMDdidmQ4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Balaghat"
+  },
+  "sample": false
+ },
+ {
   "id": "city-bhopal-madhya-pradesh",
   "type": "city",
   "name": "Bhopal",
   "aliases": [],
   "stateId": "IN-madhya-pradesh",
-  "districtId": "dist-bhopal-madhya-pradesh",
-  "lat": 23.26,
-  "lng": 77.41,
-  "originalId": "S012",
+  "districtId": null,
+  "lat": 23.19941,
+  "lng": 77.40589,
+  "originalId": "114",
   "original": {
-   "id": "S012",
-   "city": "Bhopal",
-   "state": "Madhya Pradesh",
-   "district": "Bhopal",
-   "latitude": "23.26",
-   "longitude": "77.41"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhopal,+Madhya+Pradesh/@23.1994097,77.4058914,11z/data=!3m1!4b1!4m6!3m5!1s0x397c428f8fd68fbd:0x2155716d572d4f8!8m2!3d23.2599333!4d77.412615!16zL20vMGN3NTE",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhopal,_Madhya Pradesh"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-ganj-basoda-madhya-pradesh",
+  "type": "city",
+  "name": "Ganj Basoda",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.84758,
+  "lng": 77.93784,
+  "originalId": "187",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ganj+Basoda,+Madhya+Pradesh+464221/@23.8475849,77.93784,14z/data=!3m1!4b1!4m6!3m5!1s0x397957fdc47b31df:0x7b3025fde9908e4d!8m2!3d23.8493926!4d77.9370968!16zL20vMGYwY3Nx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ganj_Basoda"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gwalior-madhya-pradesh",
+  "type": "city",
+  "name": "Gwalior",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 26.21416,
+  "lng": 78.1909,
+  "originalId": "207",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gwalior,+Madhya+Pradesh/@26.2141559,78.1908989,12z/data=!3m1!4b1!4m6!3m5!1s0x3976c5d1792291fb:0xff4fb56d65bc3adf!8m2!3d26.2124007!4d78.1772053!16zL20vMDE5Nl9o",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gwalior,_Madhya Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-indore-madhya-pradesh",
+  "type": "city",
+  "name": "Indore",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.72397,
+  "lng": 75.86385,
+  "originalId": "224",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Indore,+Madhya+Pradesh/@22.7239727,75.8638499,12z/data=!3m1!4b1!4m6!3m5!1s0x3962fcad1b410ddb:0x96ec4da356240f4!8m2!3d22.7195687!4d75.8577258!16zL20vMDFfeXZ5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Indore,_Madhya Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-itarsi-madhya-pradesh",
+  "type": "city",
+  "name": "Itarsi",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.61259,
+  "lng": 77.75435,
+  "originalId": "225",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Itarsi,+Madhya+Pradesh/@22.612587,77.7543479,14z/data=!3m1!4b1!4m6!3m5!1s0x397ddc99aaf2df63:0x344f90e79526c0e1!8m2!3d22.6114536!4d77.7623321!16zL20vMDdtZDRf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Itarsi,_Madhya Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jabalpur-madhya-pradesh",
+  "type": "city",
+  "name": "Jabalpur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.1757,
+  "lng": 79.96875,
+  "originalId": "226",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jabalpur,+Madhya+Pradesh/@23.1756951,79.9687529,12z/data=!3m1!4b1!4m6!3m5!1s0x3981ae1a0fb6a97d:0x44020616bc43e3b9!8m2!3d23.1685786!4d79.9338798!16zL20vMDJkcm5r",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabalpur,_Madhya Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mahaarajpur-madhya-pradesh",
+  "type": "city",
+  "name": "Mahaarajpur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 25.01626,
+  "lng": 79.72564,
+  "originalId": "609",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mahaarajpur,+Madhya+Pradesh+471501/@25.0162592,79.7256375,16z/data=!3m1!4b1!4m6!3m5!1s0x3982bf52f3a24eed:0x4a8d654232234d78!8m2!3d25.0172834!4d79.7245635!16s%2Fg%2F1260k4s78",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mahidpur-madhya-pradesh",
+  "type": "city",
+  "name": "Mahidpur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.48907,
+  "lng": 75.6561,
+  "originalId": "616",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mahidpur,+Madhya+Pradesh+456443/@23.4890673,75.6560994,14z/data=!3m1!4b1!4m6!3m5!1s0x39647f716931c895:0xc989aecb3e38c751!8m2!3d23.4837828!4d75.6553516!16zL20vMDkxeXBz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahidpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-maihar-madhya-pradesh",
+  "type": "city",
+  "name": "Maihar",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.26179,
+  "lng": 80.76136,
+  "originalId": "619",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Maihar,+Madhya+Pradesh+485771/@24.261793,80.7613564,15z/data=!3m1!4b1!4m6!3m5!1s0x39838b185bd74827:0x58ddb79a91e65d7b!8m2!3d24.2657817!4d80.7624352!16zL20vMDhfZ2Yw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Maihar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-malanjkhand-madhya-pradesh",
+  "type": "city",
+  "name": "Malanjkhand",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.04919,
+  "lng": 80.71629,
+  "originalId": "623",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Malanjkhand,+Madhya+Pradesh+481116/@22.0491892,80.7162912,16z/data=!3m1!4b1!4m6!3m5!1s0x3a2a194ead90c349:0xe067ae45c543f9cf!8m2!3d22.0494116!4d80.7160777!16zL20vMGY1aGRw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Malanjkhand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-manawar-madhya-pradesh",
+  "type": "city",
+  "name": "Manawar",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.23758,
+  "lng": 75.08887,
+  "originalId": "637",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Manawar,+Madhya+Pradesh+454446/@22.2375849,75.0888706,16z/data=!3m1!4b1!4m6!3m5!1s0x3962191442c760eb:0x4532b4fb96a9d218!8m2!3d22.2366679!4d75.0873956!16zL20vMGY1ajVq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Manawar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mandideep-madhya-pradesh",
+  "type": "city",
+  "name": "Mandideep",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.09791,
+  "lng": 77.51077,
+  "originalId": "645",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mandideep,+Bhopal,+Madhya+Pradesh+462046/@23.0979102,77.5107713,15z/data=!3m1!4b1!4m6!3m5!1s0x397c46466bc255f5:0x82067f63d12553af!8m2!3d23.0992796!4d77.5114731!16zL20vMGY1am1q",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandideep"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mandla-madhya-pradesh",
+  "type": "city",
+  "name": "Mandla",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.59579,
+  "lng": 80.37063,
+  "originalId": "646",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mandla,+Madhya+Pradesh/@22.5957859,80.3706337,15z/data=!3m1!4b1!4m6!3m5!1s0x398096b425d62ae9:0xbdb7ee10a1636aea!8m2!3d22.5978545!4d80.3713531!16zL20vMDY3NTNi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandla,_Madhya Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mandsaur-madhya-pradesh",
+  "type": "city",
+  "name": "Mandsaur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.07337,
+  "lng": 75.06366,
+  "originalId": "647",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mandsaur,+Madhya+Pradesh/@24.0733739,75.0636565,14z/data=!3m1!4b1!4m6!3m5!1s0x39642ea9db15e09f:0x89a3e5ea4399695b!8m2!3d24.0734356!4d75.0679018!16zL20vMDN0Mmtn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandsaur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mauganj-madhya-pradesh",
+  "type": "city",
+  "name": "Mauganj",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.67049,
+  "lng": 81.87498,
+  "originalId": "680",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mauganj,+Madhya+Pradesh+486331/@24.6704901,81.8749757,15z/data=!3m1!4b1!4m6!3m5!1s0x39859f8ae244994d:0x2f08f72eb50595f4!8m2!3d24.6696723!4d81.8810227!16zL20vMGY1bG5t",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mauganj"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dr-ambedkar-nagar-madhya-pradesh",
+  "type": "city",
+  "name": "Dr. Ambedkar Nagar",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.5501,
+  "lng": 75.75904,
+  "originalId": "692",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dr.+Ambedkar+Nagar,+Madhya+Pradesh+453441/@22.5500955,75.7590446,13z/data=!3m1!4b1!4m6!3m5!1s0x3962f77f76c6577b:0x9421d30de5415496!8m2!3d22.5505029!4d75.7625071!16zL20vMDM3YnJ4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dr._Ambedkar_Nagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mhow-gaon-madhya-pradesh",
+  "type": "city",
+  "name": "Mhow Gaon",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.57544,
+  "lng": 75.72809,
+  "originalId": "693",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mhow+Gaon,+Madhya+Pradesh+453441/@22.5754384,75.7280946,14z/data=!3m1!4b1!4m6!3m5!1s0x3962f8392e20a47d:0x4089e1f2c15b58cd!8m2!3d22.578061!4d75.7313342!16zL20vMGY1bW41",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-morena-madhya-pradesh",
+  "type": "city",
+  "name": "Morena",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 26.49082,
+  "lng": 77.99238,
+  "originalId": "706",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Morena,+Madhya+Pradesh+476001/@26.4908152,77.9923842,14z/data=!3m1!4b1!4m6!3m5!1s0x3976ad94e5eee875:0x129da10596778ea!8m2!3d26.4947172!4d77.9940222!16zL20vMDN0enlr",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Morena,_Madhya Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-multai-madhya-pradesh",
+  "type": "city",
+  "name": "Multai",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 21.78236,
+  "lng": 78.26837,
+  "originalId": "722",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Multai,+Madhya+Pradesh+460661/@21.7823607,78.2683712,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd5c0522d379f53:0x40f94cfec0f140d6!8m2!3d21.7751821!4d78.2571256!16zL20vMGY1cGd5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Multai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mundi-madhya-pradesh",
+  "type": "city",
+  "name": "Mundi",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.08102,
+  "lng": 76.49188,
+  "originalId": "725",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mundi,+Madhya+Pradesh/@22.0810197,76.4918752,12z/data=!3m1!4b1!4m6!3m5!1s0x397d5570120cbb41:0x2bf74cba1d763426!8m2!3d22.0771811!4d76.4794435!16zL20vMGY1cGxj",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mundi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-katni-madhya-pradesh",
+  "type": "city",
+  "name": "Katni",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.82363,
+  "lng": 80.39988,
+  "originalId": "731",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Katni,+Madhya+Pradesh/@23.8236265,80.3998759,13z/data=!3m1!4b1!4m6!3m5!1s0x398161daa3c6993f:0x1ebdf64481dcf437!8m2!3d23.8343441!4d80.3893814!16zL20vMDk3ZmN3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Katni"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nagda-madhya-pradesh",
+  "type": "city",
+  "name": "Nagda",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.44995,
+  "lng": 75.42192,
+  "originalId": "748",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nagda,+Madhya+Pradesh/@23.4499476,75.4219213,14z/data=!3m1!4b1!4m6!3m5!1s0x39638a0a1ed0c0f1:0x8e87274ad12cea86!8m2!3d23.4561435!4d75.4226665!16zL20vMDZycmhz",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagda"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nainpur-madhya-pradesh",
+  "type": "city",
+  "name": "Nainpur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.42325,
+  "lng": 80.10982,
+  "originalId": "759",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nainpur,+Madhya+Pradesh+481776/@22.423247,80.1098156,15z/data=!3m1!4b1!4m6!3m5!1s0x398087439ebe706d:0x382a663dfccd7435!8m2!3d22.4266058!4d80.1095601!16zL20vMGY1cjg1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nainpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-narsinghgarh-madhya-pradesh",
+  "type": "city",
+  "name": "Narsinghgarh",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.71146,
+  "lng": 77.09304,
+  "originalId": "784",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Narsinghgarh,+Madhya+Pradesh+465669/@23.7114559,77.0930386,15z/data=!3m1!4b1!4m6!3m5!1s0x397b7be5c50b0887:0xb410bb3c2103d6a8!8m2!3d23.7148593!4d77.0881034!16s%2Fm%2F02q7qlq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Narsinghgarh,_Madhya Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-neemuch-madhya-pradesh",
+  "type": "city",
+  "name": "Neemuch",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.46785,
+  "lng": 74.87213,
+  "originalId": "803",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Neemuch,+Madhya+Pradesh+458441/@24.4678496,74.8721266,13z/data=!3m1!4b1!4m6!3m5!1s0x39667381d35aea05:0x42c8caa932bb6fa1!8m2!3d24.4737663!4d74.8726497!16zL20vMDY2Znpi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Neemuch"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nepanagar-madhya-pradesh",
+  "type": "city",
+  "name": "Nepanagar",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 21.45346,
+  "lng": 76.42353,
+  "originalId": "808",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nepanagar,+Madhya+Pradesh+450221/@21.4534599,76.4235262,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd82847c64bf933:0x429923700bdf6da4!8m2!3d21.4532252!4d76.4215988!16s%2Fg%2F11cs012smb",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nepanagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-niwari-madhya-pradesh",
+  "type": "city",
+  "name": "Niwari",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 25.36063,
+  "lng": 78.80674,
+  "originalId": "818",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Niwari,+Madhya+Pradesh+472442/@25.3606349,78.8067449,14z/data=!3m1!4b1!4m6!3m5!1s0x397785c82b112567:0x5866eb727e83ad25!8m2!3d25.3697238!4d78.7986181!16s%2Fm%2F0gg6_91",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Niwari,_Madhya Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nowgong-madhya-pradesh",
+  "type": "city",
+  "name": "Nowgong",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 25.05936,
+  "lng": 79.44489,
+  "originalId": "827",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nowgong,+Madhya+Pradesh+471201/@25.059358,79.4448852,14z/data=!3m1!4b1!4m6!3m5!1s0x3982a643828de9e3:0xdde48e9647dbb861!8m2!3d25.0592514!4d79.4424672!16s%2Fg%2F122qxtx3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nowgong"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nowrozabad-madhya-pradesh",
+  "type": "city",
+  "name": "Nowrozabad",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.35265,
+  "lng": 80.98016,
+  "originalId": "828",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nowrozabad,+Madhya+Pradesh+484555/@23.3526498,80.9801626,15z/data=!3m1!4b1!4m6!3m5!1s0x3986cf8375f3392b:0xb821b84b999d7499!8m2!3d23.352474!4d80.9802002!16zL20vMGY1dnRi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nowrozabad"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pachore-madhya-pradesh",
+  "type": "city",
+  "name": "Pachore",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.71402,
+  "lng": 76.73304,
+  "originalId": "840",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pachore,+Madhya+Pradesh+465683/@23.7140198,76.7330432,15z/data=!3m1!4b1!4m6!3m5!1s0x397b5b7e2ddf4cbb:0xc72e60da964d87e4!8m2!3d23.7134614!4d76.7307663!16zL20vMGY1d3Ay",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pachore"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-panagar-madhya-pradesh",
+  "type": "city",
+  "name": "Panagar",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.28831,
+  "lng": 79.99576,
+  "originalId": "864",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Panagar,+Madhya+Pradesh+483220/@23.2883125,79.9957573,15z/data=!3m1!4b1!4m6!3m5!1s0x3981a44b268a4b23:0xe8d67704f4003564!8m2!3d23.2910303!4d79.996282!16zL20vMGY1eHR0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Panagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pandhurna-madhya-pradesh",
+  "type": "city",
+  "name": "Pandhurna",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 21.59262,
+  "lng": 78.52631,
+  "originalId": "872",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pandhurna,+Madhya+Pradesh+480334/@21.5926184,78.5263145,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd5aefcde4f1437:0x7867d39e3a99f86e!8m2!3d21.5925296!4d78.5291706!16zL20vMGY1eTU0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pandhurna"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-panna-madhya-pradesh",
+  "type": "city",
+  "name": "Panna",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.71381,
+  "lng": 80.18274,
+  "originalId": "875",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Panna,+Madhya+Pradesh+488001/@24.7138081,80.1827448,14z/data=!3m1!4b1!4m6!3m5!1s0x398303871c2e9cb1:0x56e5850e6b6ff574!8m2!3d24.7174633!4d80.1814145!16s%2Fg%2F11fjn2s3b_",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Panna,_Madhya Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pasan-madhya-pradesh",
+  "type": "city",
+  "name": "Pasan",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.15957,
+  "lng": 81.95687,
+  "originalId": "891",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pasan,+Madhya+Pradesh/@23.1595719,81.9568705,18z/data=!3m1!4b1!4m6!3m5!1s0x3987cca6d0292dad:0xa2f613bdf4be5182!8m2!3d23.1597254!4d81.956891!16zL20vMGY1ejAw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pasan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pipariya-madhya-pradesh",
+  "type": "city",
+  "name": "Pipariya",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.75509,
+  "lng": 78.35166,
+  "originalId": "939",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pipariya,+Madhya+Pradesh+461775/@22.7550891,78.3516597,15z/data=!3m1!4b1!4m6!3m5!1s0x397e4336fc24d28b:0x6fc26f1e43b02bd1!8m2!3d22.7612936!4d78.3491007!16zL20vMGY2MDBx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pipariya,_Madhya Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pithampur-madhya-pradesh",
+  "type": "city",
+  "name": "Pithampur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.61291,
+  "lng": 75.68561,
+  "originalId": "942",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pithampur+Industrial+Area,+Pithampur,+Madhya+Pradesh/@22.6129085,75.6856053,14z/data=!3m1!4b1!4m6!3m5!1s0x3962564220635431:0x1ed4b3c611de0d32!8m2!3d22.611121!4d75.6772689!16zL20vMDlmbW45",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pithampur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-porsa-madhya-pradesh",
+  "type": "city",
+  "name": "Porsa",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 26.67267,
+  "lng": 78.37082,
+  "originalId": "952",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Porsa,+Madhya+Pradesh+476115/@26.6726657,78.3708215,15z/data=!3m1!4b1!4m6!3m5!1s0x39769e13aba7cda1:0x3a3e1ab136f6286f!8m2!3d26.672873!4d78.36924!16zL20vMGY2MHFk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Porsa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-prithvipur-madhya-pradesh",
+  "type": "city",
+  "name": "Prithvipur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 25.21915,
+  "lng": 78.75025,
+  "originalId": "958",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Prithvipur,+Madhya+Pradesh/@25.219145,78.7502499,13z/data=!3m1!4b1!4m6!3m5!1s0x397829f4819da529:0xcc44412d14e98e47!8m2!3d25.2086335!4d78.7511708!16s%2Fm%2F0gg9qf5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Prithvipur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raghogarh-vijaypur-madhya-pradesh",
+  "type": "city",
+  "name": "Raghogarh -Vijaypur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.47194,
+  "lng": 77.1748,
+  "originalId": "987",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raghogarh+-Vijaypur,+Madhya+Pradesh/@24.47194,77.174795,13z/data=!3m1!4b1!4m6!3m5!1s0x397af8be2e725bd7:0x4edcebc333275fcf!8m2!3d24.4829658!4d77.1600201!16zL20vMGY2MjVi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Raghogarh_-Vijaypur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rahatgarh-madhya-pradesh",
+  "type": "city",
+  "name": "Rahatgarh",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.79009,
+  "lng": 78.39652,
+  "originalId": "990",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rahatgarh,+Madhya+Pradesh+470119/@23.7900921,78.3965164,15z/data=!3m1!4b1!4m6!3m5!1s0x397933ef45102b89:0x53f691e36d207921!8m2!3d23.7905479!4d78.3984423!16zL20vMGY2Mjhm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rahatgarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raisen-madhya-pradesh",
+  "type": "city",
+  "name": "Raisen",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.33339,
+  "lng": 77.7895,
+  "originalId": "997",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raisen,+Madhya+Pradesh/@23.3333887,77.7895009,14z/data=!3m1!4b1!4m6!3m5!1s0x397c18ffeef60181:0x8573be63c158358f!8m2!3d23.3327329!4d77.7823973!16zL20vMDk1eXly",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Raisen"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajgarh-madhya-pradesh",
+  "type": "city",
+  "name": "Rajgarh",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 27.23975,
+  "lng": 76.62618,
+  "originalId": "1007",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajgarh,+Rajasthan+301408/@27.239749,76.6261786,15z/data=!3m1!4b1!4m6!3m5!1s0x39727d23d66b5a59:0x5eba48e57df06af4!8m2!3d27.2378056!4d76.6240881!16zL20vMGZ6enpi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajgarh,_Madhya Pradesh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ratlam-madhya-pradesh",
+  "type": "city",
+  "name": "Ratlam",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.3367,
+  "lng": 75.04245,
+  "originalId": "1048",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ratlam,+Madhya+Pradesh+457001/@23.3366964,75.0424459,13z/data=!3m1!4b1!4m6!3m5!1s0x3963fea373229b5b:0xcb0c22405de45a70!8m2!3d23.3315103!4d75.0366677!16zL20vMDN0MmM5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rehli-madhya-pradesh",
+  "type": "city",
+  "name": "Rehli",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.63477,
+  "lng": 79.06211,
+  "originalId": "1060",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rehli,+Madhya+Pradesh+470227/@23.6347671,79.0621123,15z/data=!3m1!4b1!4m6!3m5!1s0x397f490b4f983af3:0x54c0907353fb91c0!8m2!3d23.6398907!4d79.0654949!16zL20vMGY2M3Zz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rewa-madhya-pradesh",
+  "type": "city",
+  "name": "Rewa",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.54064,
+  "lng": 81.30308,
+  "originalId": "1066",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rewa,+Madhya+Pradesh/@24.5406421,81.3030767,15z/data=!3m1!4b1!4m6!3m5!1s0x39845a348b85dbbd:0xbc368e68a40a6da9!8m2!3d24.5362477!4d81.3036946!16zL20vMDNwY2J6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sabalgarh-madhya-pradesh",
+  "type": "city",
+  "name": "Sabalgarh",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 26.24681,
+  "lng": 77.40686,
+  "originalId": "1080",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sabalgarh,+Madhya+Pradesh+476229/@26.246812,77.4068578,15z/data=!3m1!4b1!4m6!3m5!1s0x39716d313f5a5853:0xc2f942aaac4cb288!8m2!3d26.2469802!4d77.4070144!16zL20vMGY2NG5j",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sagar-madhya-pradesh",
+  "type": "city",
+  "name": "Sagar",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.83749,
+  "lng": 78.74863,
+  "originalId": "1089",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sagar,+Madhya+Pradesh/@23.8374857,78.7486267,13z/data=!3m1!4b1!4m6!3m5!1s0x3978d14a2cf591af:0xf446eaa2b5281370!8m2!3d23.838805!4d78.7378068!16zL20vMDNuNXlr",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sanawad-madhya-pradesh",
+  "type": "city",
+  "name": "Sanawad",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.17972,
+  "lng": 76.06577,
+  "originalId": "1118",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sanawad,+Madhya+Pradesh/@22.1797171,76.0657739,14z/data=!3m1!4b1!4m6!3m5!1s0x3962986b196b566b:0xd421d81aba6baa9c!8m2!3d22.1764007!4d76.068199!16zL20vMGY2NXI2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sarni-madhya-pradesh",
+  "type": "city",
+  "name": "Sarni",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.109,
+  "lng": 78.17162,
+  "originalId": "1136",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sarni,+Madhya+Pradesh+460447/@22.1089997,78.1716223,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd5f6cf3a59c71b:0x9275fdfab8b30889!8m2!3d22.1186557!4d78.1663346!16zL20vMGY2NnJ6",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-satna-madhya-pradesh",
+  "type": "city",
+  "name": "Satna",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.57938,
+  "lng": 80.80305,
+  "originalId": "1143",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Satna,+Madhya+Pradesh/@24.5793846,80.8030486,12z/data=!3m1!4b1!4m6!3m5!1s0x39847f12a0d55141:0xa6208334386e35e2!8m2!3d24.6005075!4d80.8322428!16zL20vMDhoajRt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sausar-madhya-pradesh",
+  "type": "city",
+  "name": "Sausar",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 21.65196,
+  "lng": 78.79622,
+  "originalId": "1148",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sausar,+Madhya+Pradesh+480106/@21.6519633,78.7962198,15z/data=!3m1!4b1!4m6!3m5!1s0x3bd50579d68b71d9:0xe639a56756b463d1!8m2!3d21.6519825!4d78.7957856!16zL20vMGY2N2Iz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sehore-madhya-pradesh",
+  "type": "city",
+  "name": "Sehore",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.20877,
+  "lng": 77.08798,
+  "originalId": "1155",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sehore,+Madhya+Pradesh+466001/@23.2087714,77.0879841,14z/data=!3m1!4b1!4m6!3m5!1s0x397cf36a4bac0fb9:0xce6c687b989469e1!8m2!3d23.2032399!4d77.0844044!16zL20vMDd3Z185",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sendhwa-madhya-pradesh",
+  "type": "city",
+  "name": "Sendhwa",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 21.6949,
+  "lng": 75.09264,
+  "originalId": "1156",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sendhwa,+Madhya+Pradesh+451666/@21.6949035,75.0926382,14z/data=!3m1!4b1!4m6!3m5!1s0x3bd8b1173f6f0a0d:0xb5b1e5f28f18335a!8m2!3d21.6818986!4d75.0942651!16zL20vMGY2N3E2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-seoni-madhya-pradesh",
+  "type": "city",
+  "name": "Seoni",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.08675,
+  "lng": 79.54808,
+  "originalId": "1158",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Seoni,+Madhya+Pradesh+480661/@22.086752,79.5480751,14z/data=!3m1!4b1!4m6!3m5!1s0x3a2ab003ceb2b715:0x307294a918b11bbb!8m2!3d22.0868691!4d79.5434841!16zL20vMDhoNjg0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-seoni-malwa-madhya-pradesh",
+  "type": "city",
+  "name": "Seoni Malwa",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.45642,
+  "lng": 77.47004,
+  "originalId": "1159",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Seoni+Malwa,+Madhya+Pradesh/@22.4564177,77.4700392,15z/data=!3m1!4b1!4m6!3m5!1s0x397d969ad5b5f9cb:0x3f59bee98ebed11f!8m2!3d22.4513671!4d77.4660335!16zL20vMGY2N3Q5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shahdol-madhya-pradesh",
+  "type": "city",
+  "name": "Shahdol",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.30389,
+  "lng": 81.36261,
+  "originalId": "1165",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shahdol,+Madhya+Pradesh+484001/@23.3038885,81.3626111,14z/data=!3m1!4b1!4m6!3m5!1s0x3986fab764925b67:0xc07307111f897632!8m2!3d23.300232!4d81.3568619!16zL20vMDk3Zmg5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shajapur-madhya-pradesh",
+  "type": "city",
+  "name": "Shajapur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.41723,
+  "lng": 76.27626,
+  "originalId": "1171",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shajapur,+Madhya+Pradesh+465001/@23.4172316,76.2762577,14z/data=!3m1!4b1!4m6!3m5!1s0x396350af5b76536d:0xb1dd8b7add74308d!8m2!3d23.4225728!4d76.2871419!16zL20vMDk1eTg1",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shamgarh-madhya-pradesh",
+  "type": "city",
+  "name": "Shamgarh",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.18968,
+  "lng": 75.631,
+  "originalId": "1172",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shamgarh,+Madhya+Pradesh+458883/@24.1896807,75.6309971,15z/data=!3m1!4b1!4m6!3m5!1s0x396454996c4299c5:0xd70c49e6e8dfb5b6!8m2!3d24.1883179!4d75.6352989!16zL20vMGY2OGNt",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sheopur-madhya-pradesh",
+  "type": "city",
+  "name": "Sheopur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 25.67011,
+  "lng": 76.69669,
+  "originalId": "1182",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sheopur,+Madhya+Pradesh+476337/@25.6701084,76.6966939,14z/data=!3m1!4b1!4m6!3m5!1s0x397030fd21ba9cc1:0xf472620739178c28!8m2!3d25.67282!4d76.6961305!16zL20vMDk3Zm4z",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shivpuri-madhya-pradesh",
+  "type": "city",
+  "name": "Shivpuri",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 25.43331,
+  "lng": 77.66405,
+  "originalId": "1196",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shivpuri,+Madhya+Pradesh/@25.4333085,77.6640487,13z/data=!3m1!4b1!4m6!3m5!1s0x3970b95555322f1f:0x8d96b4e080b30b5c!8m2!3d25.4320478!4d77.6643815!16zL20vMDVtMHpr",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shujalpur-madhya-pradesh",
+  "type": "city",
+  "name": "Shujalpur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.39261,
+  "lng": 76.71502,
+  "originalId": "1203",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shujalpur,+Madhya+Pradesh+465333/@23.3926137,76.7150176,14z/data=!3m1!4b1!4m6!3m5!1s0x397ca4bffa43d86d:0xd89333ce01304911!8m2!3d23.3882023!4d76.7163359!16zL20vMGY2OTRs",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sidhi-madhya-pradesh",
+  "type": "city",
+  "name": "Sidhi",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.39958,
+  "lng": 81.88538,
+  "originalId": "1207",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sidhi,+Madhya+Pradesh+486661/@24.3995807,81.8853802,14z/data=!3m1!4b1!4m6!3m5!1s0x398595dfed8087d1:0x7740dfc4f2ab25c1!8m2!3d24.3956038!4d81.8825279!16zL20vMDk3Zm5n",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sihora-madhya-pradesh",
+  "type": "city",
+  "name": "Sihora",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.4868,
+  "lng": 80.10516,
+  "originalId": "1211",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sihora,+Madhya+Pradesh+483225/@23.4867963,80.1051616,16z/data=!3m1!4b1!4m6!3m5!1s0x3981757a78f745d1:0x8269f5e385c548d1!8m2!3d23.4865775!4d80.1065646!16zL20vMGY2OWJ5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-singrauli-madhya-pradesh",
+  "type": "city",
+  "name": "Singrauli",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.19894,
+  "lng": 82.66096,
+  "originalId": "1226",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Singrauli,+Madhya+Pradesh/@24.1989431,82.6609611,14z/data=!3m1!4b1!4m6!3m5!1s0x398f3a35c331ff81:0x500e4baa28dc3fa!8m2!3d24.1989544!4d82.6676209!16s%2Fg%2F1q5bkq_9b",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sironj-madhya-pradesh",
+  "type": "city",
+  "name": "Sironj",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.10592,
+  "lng": 77.67434,
+  "originalId": "1233",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sironj,+Madhya+Pradesh+464228/@24.1059212,77.6743376,14z/data=!3m1!4b1!4m6!3m5!1s0x397bc398852429cf:0xcf55be55b34fe2fe!8m2!3d24.0993031!4d77.6707924!16zL20vMDl2NjAx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sohagpur-madhya-pradesh",
+  "type": "city",
+  "name": "Sohagpur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 22.69971,
+  "lng": 78.19611,
+  "originalId": "1246",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sohagpur,+Madhya+Pradesh+461771/@22.6997124,78.1961131,15z/data=!3m1!4b1!4m6!3m5!1s0x397e6ed490750cd7:0xa96309a03b74b026!8m2!3d22.7009771!4d78.199447!16zL20vMGY2YnBu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tikamgarh-madhya-pradesh",
+  "type": "city",
+  "name": "Tikamgarh",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 24.7487,
+  "lng": 78.83334,
+  "originalId": "1341",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tikamgarh,+Madhya+Pradesh+472001/@24.7486987,78.8333416,14z/data=!3m1!4b1!4m6!3m5!1s0x39784f650b5f7bf5:0x3ac4c5cf7fcab597!8m2!3d24.7456147!4d78.8320779!16zL20vMDduOTcz",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ujjain-madhya-pradesh",
+  "type": "city",
+  "name": "Ujjain",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.169,
+  "lng": 75.79722,
+  "originalId": "1388",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ujjain,+Madhya+Pradesh/@23.1689986,75.7972204,13z/data=!3m1!4b1!4m6!3m5!1s0x39637469de00ff23:0x7f82abdf7899d412!8m2!3d23.1764665!4d75.7885163!16zL20vMDNuNjcw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-umaria-madhya-pradesh",
+  "type": "city",
+  "name": "Umaria",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.53135,
+  "lng": 80.82498,
+  "originalId": "1390",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Umaria,+Madhya+Pradesh+484661/@23.5313524,80.8249783,14z/data=!3m1!4b1!4m6!3m5!1s0x3986b510551acb99:0xd42e9ab6d64db178!8m2!3d23.5309797!4d80.8294747!16s%2Fg%2F11c1pg5z78",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vidisha-madhya-pradesh",
+  "type": "city",
+  "name": "Vidisha",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 23.5202,
+  "lng": 77.8151,
+  "originalId": "1431",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vidisha,+Madhya+Pradesh+464001/@23.520196,77.8151027,14z/data=!3m1!4b1!4m6!3m5!1s0x397c04502a3166f5:0x7da6896331548213!8m2!3d23.5235719!4d77.8139718!16zL20vMDNyM2hs",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vijaypur-madhya-pradesh",
+  "type": "city",
+  "name": "Vijaypur",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 32.56405,
+  "lng": 75.02582,
+  "originalId": "1436",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vijaypur/@32.5640488,75.0258171,14z/data=!3m1!4b1!4m6!3m5!1s0x391c21b2dd09d961:0x34cf8838f6172ab6!8m2!3d32.5664109!4d75.0207619!16zL20vMGY2bjg4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-waraseoni-madhya-pradesh",
+  "type": "city",
+  "name": "Waraseoni",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": null,
+  "lat": 21.76823,
+  "lng": 80.05445,
+  "originalId": "1458",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Waraseoni,+Madhya+Pradesh+481331/@21.7682272,80.0544548,14z/data=!3m1!4b1!4m6!3m5!1s0x3a2af776e02081b5:0xbe432d38ffcce4e8!8m2!3d21.7654015!4d80.0590804!16zL20vMGY2cGRq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Waraseoni"
+  },
+  "sample": false
  }
 ]

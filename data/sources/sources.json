@@ -16,11 +16,15 @@
  },
  {
   "id": "kaggle-india-locations",
-  "publisher": "Shrey Vijayvargiya (Kaggle)",
-  "title": "India cities/states/places locations dataset",
+  "publisher": "Supplied locations dataset (coordinates, Wikipedia text)",
+  "title": "India cities/places locations dataset (supplied CSV)",
   "url": "https://www.kaggle.com/datasets/shreyvijayvargiya/india-citiesstatesplaces-locations-dataset",
   "kind": "secondary",
-  "notes": "Primary geographic foundation. Not reachable at build time; ingest falls back to a labelled sample."
+  "notes": "Coordinates and Wikipedia article text (CC BY-SA 4.0) supplied by the project owner, scraped 2025-08. Wikipedia sentences are sorted into categories by keyword automatically and not fact-checked; Census populations quoted there are unverified (B).",
+  "scraper": "scraper/ingest-locations.mjs",
+  "firstScrapedAt": "2026-12-05T16:21:01.983Z",
+  "lastScrapedAt": "2026-12-05T16:21:01.983Z",
+  "runs": 1
  },
  {
   "id": "sample-dev",
@@ -39,6 +43,18 @@
   "notes": "Qualitative summaries written from the model’s general knowledge, with no statistics. Not checked against primary sources: confidence D, unverified. Replace with sourced records over time.",
   "firstScrapedAt": "2026-12-05T16:05:04.914Z",
   "lastScrapedAt": "2026-12-05T16:05:04.914Z",
+  "runs": 1
+ },
+ {
+  "id": "wikipedia",
+  "publisher": "Wikipedia contributors",
+  "title": "Wikipedia article summaries",
+  "url": "https://en.wikipedia.org/",
+  "kind": "secondary",
+  "scraper": "scraper/jobs/wikipedia.mjs",
+  "notes": "Text under CC BY-SA 4.0; shown with attribution and link.",
+  "firstScrapedAt": "2026-12-05T16:21:01.989Z",
+  "lastScrapedAt": "2026-12-05T16:21:01.989Z",
   "runs": 1
  }
 ]

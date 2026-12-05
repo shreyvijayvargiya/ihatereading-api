@@ -1,22 +1,682 @@
 [
  {
+  "id": "city-adilabad-telangana",
+  "type": "city",
+  "name": "Adilabad",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 19.66011,
+  "lng": 78.53089,
+  "originalId": "17",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Adilabad,+Telangana/@19.6601092,78.5308892,13z/data=!3m1!4b1!4m6!3m5!1s0x3bd25c756be12b11:0x5b3bd1283e6840ec!8m2!3d19.6765668!4d78.5320841!16zL20vMDVuNHg1",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Adilabad"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bellampalle-telangana",
+  "type": "city",
+  "name": "Bellampalle",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 19.07041,
+  "lng": 79.48905,
+  "originalId": "93",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bellampalle,+Telangana+504251/@19.0704056,79.4890452,14z/data=!3m1!4b1!4m6!3m5!1s0x3a32b1c027d8d56f:0xc2e5f9f687946fa4!8m2!3d19.0715462!4d79.4911571!16zL20vMGYwZGZk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bellampalle"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhadrachalam-telangana",
+  "type": "city",
+  "name": "Bhadrachalam",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.66353,
+  "lng": 80.89726,
+  "originalId": "98",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhadrachalam,+Andhra+Pradesh/@17.6635291,80.89726,14z/data=!3m1!4b1!4m6!3m5!1s0x3a36a8b3e5f7e94d:0x5500f9bb9038962e!8m2!3d17.6704896!4d80.8937779!16zL20vMDNucXJf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhadrachalam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhainsa-telangana",
+  "type": "city",
+  "name": "Bhainsa",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 19.10627,
+  "lng": 77.96779,
+  "originalId": "101",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhainsa,+Telangana/@19.1062694,77.9677932,15z/data=!3m1!4b1!4m6!3m5!1s0x3bcdfe46060ca9f5:0x9d7bdc7255ecaf09!8m2!3d19.1077787!4d77.962403!16s%2Fm%2F011938p9",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhainsa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhuvanagiri-telangana",
+  "type": "city",
+  "name": "Bhuvanagiri",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.50469,
+  "lng": 78.89263,
+  "originalId": "113",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhuvanagiri,+Telangana/@17.5046871,78.89263,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcb6f0595229ee7:0xf34c192cdd1cfe05!8m2!3d17.507769!4d78.8802139!16zL20vMGNfcG5f",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhuvanagiri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bellal-tarafa-bodhan-rural-telangana",
+  "type": "city",
+  "name": "Bellal Tarafa (Bodhan Rural)",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.68517,
+  "lng": 77.89402,
+  "originalId": "120",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bellal+Tarafa+(Bodhan+Rural),+Telangana+503185/@18.6851689,77.894024,15z/data=!3m1!4b1!4m6!3m5!1s0x3bce766285c01467:0xcf03db98408b4712!8m2!3d18.6851692!4d77.894024!16zL20vMGNzNTU5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-farooqnagar-telangana",
+  "type": "city",
+  "name": "Farooqnagar",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.06871,
+  "lng": 78.20032,
+  "originalId": "176",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Farooqnagar,+Telangana/@17.06871,78.2003191,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcbc9335a652341:0x4c2a64ec090338a2!8m2!3d17.0679611!4d78.2054592!16zL20vMGYxZ2hf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Farooqnagar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-gadwal-telangana",
+  "type": "city",
+  "name": "Gadwal",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 16.22907,
+  "lng": 77.8043,
+  "originalId": "184",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Gadwal,+Telangana/@16.2290728,77.8043008,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc9fc5117931e11:0x9fa7492a21586373!8m2!3d16.2354297!4d77.7992871!16zL20vMGYxaDB6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gadwal"
+  },
+  "sample": false
+ },
+ {
   "id": "city-hyderabad-telangana",
   "type": "city",
   "name": "Hyderabad",
   "aliases": [],
   "stateId": "IN-telangana",
-  "districtId": "dist-hyderabad-telangana",
-  "lat": 17.39,
-  "lng": 78.49,
-  "originalId": "S004",
+  "districtId": null,
+  "lat": 17.41235,
+  "lng": 78.40805,
+  "originalId": "221",
   "original": {
-   "id": "S004",
-   "city": "Hyderabad",
-   "state": "Telangana",
-   "district": "Hyderabad",
-   "latitude": "17.39",
-   "longitude": "78.49"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Hyderabad,+Telangana/@17.4123487,78.4080455,11z/data=!3m1!4b1!4m6!3m5!1s0x3bcb99daeaebd2c7:0xae93b78392bafbc2!8m2!3d17.406498!4d78.4772439!16zL20vMDljNnc",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hyderabad,_Telangana"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-jagtial-telangana",
+  "type": "city",
+  "name": "Jagtial",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.79183,
+  "lng": 78.9167,
+  "originalId": "230",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jagtial,+Telangana/@18.791835,78.9167046,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcd13854e840771:0xd4c36c790c3cb895!8m2!3d18.7894881!4d78.9120459!16zL20vMDgzcTJw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jagtial"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-jangaon-telangana",
+  "type": "city",
+  "name": "Jangaon",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.72914,
+  "lng": 79.16005,
+  "originalId": "241",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jangaon,+Telangana/@17.7291409,79.1600456,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcb585fdec8cf59:0xcb016fc01ef0e3fa!8m2!3d17.7226509!4d79.1517868!16zL20vMGY1MHF2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jangaon,_Telangana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kagaznagar-telangana",
+  "type": "city",
+  "name": "Kagaznagar",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 19.3531,
+  "lng": 79.48225,
+  "originalId": "254",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kagaznagar,+Telangana+504296/@19.3531033,79.48225,14z/data=!3m1!4b1!4m6!3m5!1s0x3a2d5697bf46bb23:0xb88eecfe7b21b6b1!8m2!3d19.3454644!4d79.4826255!16zL20vMGY1Mjlx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kagaznagar,_Telangana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kamareddy-telangana",
+  "type": "city",
+  "name": "Kamareddy",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.32236,
+  "lng": 78.33782,
+  "originalId": "261",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kamareddy,+Telangana/@18.3223638,78.3378195,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcc4905804135f1:0xa2c7ddb16b831743!8m2!3d18.3204832!4d78.3369523!16zL20vMDhjbXFq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamareddy"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-karimnagar-telangana",
+  "type": "city",
+  "name": "Karimnagar",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.43481,
+  "lng": 79.13315,
+  "originalId": "521",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Karimnagar,+Telangana/@18.4348051,79.1331482,13z/data=!3m1!4b1!4m6!3m5!1s0x3bccd910bcf48931:0x4889b0398ed69f07!8m2!3d18.4385553!4d79.1288412!16zL20vMDMxYzJk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Karimnagar,_Telangana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-khammam-telangana",
+  "type": "city",
+  "name": "Khammam",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.24836,
+  "lng": 80.15043,
+  "originalId": "537",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Khammam,+Telangana/@17.2483552,80.1504349,13z/data=!3m1!4b1!4m6!3m5!1s0x3a3459d0d5cf738d:0xe18da4ae6d89da01!8m2!3d17.2472528!4d80.1514447!16zL20vMDJqamto",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Khammam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-korutla-telangana",
+  "type": "city",
+  "name": "Korutla",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.82559,
+  "lng": 78.70534,
+  "originalId": "549",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Korutla,+Telangana/@18.825593,78.7053371,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcd0b17a2ef1b35:0x53d2eba9dcc06c01!8m2!3d18.8253939!4d78.7148019!16zL20vMGY1OTdx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Korutla"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kothagudem-telangana",
+  "type": "city",
+  "name": "Kothagudem",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.52678,
+  "lng": 80.61487,
+  "originalId": "553",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kothagudem,+Telangana/@17.5267758,80.6148702,13z/data=!3m1!4b1!4m6!3m5!1s0x3a3410a556a5bd1d:0x9716a9866e772f09!8m2!3d17.5559725!4d80.6169577!16zL20vMDU1Z2My",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kothagudem"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kyathampally-telangana",
+  "type": "city",
+  "name": "Kyathampally",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.95014,
+  "lng": 79.3884,
+  "originalId": "560",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kyathampally,+Telangana+506151/@17.9501443,79.3884039,15z/data=!3m1!4b1!4m6!3m5!1s0x3a334d5480521251:0xf3c07f9286a71d29!8m2!3d17.9525615!4d79.3830758!16zL20vMGY1Y3Fm",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mahbubnagar-telangana",
+  "type": "city",
+  "name": "Mahbubnagar",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 16.74704,
+  "lng": 78.0154,
+  "originalId": "611",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mahbubnagar,+Telangana/@16.7470445,78.0153966,13z/data=!3m1!4b1!4m6!3m5!1s0x3bca2603faaea475:0xc6e3676d440af165!8m2!3d16.7488379!4d78.0035172!16zL20vMDJ4cGd3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahbubnagar,_Telangana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mancherial-telangana",
+  "type": "city",
+  "name": "Mancherial",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.88295,
+  "lng": 79.47666,
+  "originalId": "638",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mancherial,+Telangana/@18.8829524,79.4766596,13z/data=!3m1!4b1!4m6!3m5!1s0x3a32ca16cc2d0dcb:0xd28119d532d5d0dc!8m2!3d18.8713826!4d79.4443099!16zL20vMGY1ajdf",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mancherial"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mandamarri-telangana",
+  "type": "city",
+  "name": "Mandamarri",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.98259,
+  "lng": 79.47659,
+  "originalId": "640",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mandamarri,+Telangana+504231/@18.9825895,79.4765887,14z/data=!3m1!4b1!4m6!3m5!1s0x3a32b3ef236f3865:0x86c22ba81119258a!8m2!3d18.9822786!4d79.4853964!16zL20vMGY1ajlj",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandamarri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-manuguru-pt-telangana",
+  "type": "city",
+  "name": "Manuguru (PT)",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.93513,
+  "lng": 80.80691,
+  "originalId": "665",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Manuguru+(PT),+Telangana/@17.9351294,80.8069137,14z/data=!3m1!4b1!4m6!3m5!1s0x3a33fc8e9f29df01:0xf9436b27503f8db8!8m2!3d17.9385138!4d80.8178589!16zL20vMGQ2X180",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-medak-telangana",
+  "type": "city",
+  "name": "Medak",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.05052,
+  "lng": 78.26607,
+  "originalId": "684",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Medak,+Telangana+502110/@18.0505153,78.2660672,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcc1543603bbad5:0xd54ecd729feff53c!8m2!3d18.0462192!4d78.2631756!16zL20vMDQxNzlq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Medak"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-miryalaguda-telangana",
+  "type": "city",
+  "name": "Miryalaguda",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 16.86636,
+  "lng": 79.56771,
+  "originalId": "697",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Miryalaguda,+Telangana/@16.8663592,79.5677091,14z/data=!3m1!4b1!4m6!3m5!1s0x3a352564f6cc4fd7:0x9e2e70f340fe2f33!8m2!3d16.8738909!4d79.5661694!16zL20vMDN3NXFy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Miryalaguda"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nagarkurnool-telangana",
+  "type": "city",
+  "name": "Nagarkurnool",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 16.48677,
+  "lng": 78.3092,
+  "originalId": "746",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nagarkurnool,+Telangana+509209/@16.4867665,78.3092019,15z/data=!3m1!4b1!4m6!3m5!1s0x3bca6ca77bc9f42b:0x8c17013f3c9cb057!8m2!3d16.4854864!4d78.3172586!16zL20vMGJkYmJx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagarkurnool"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-narayanpet-telangana",
+  "type": "city",
+  "name": "Narayanpet",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 16.74318,
+  "lng": 77.49725,
+  "originalId": "779",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Narayanpet,+Telangana+509210/@16.7431812,77.4972488,15z/data=!3m1!4b1!4m6!3m5!1s0x3bc9a314f37c750b:0x72bfb68c2e4cea6d!8m2!3d16.7440522!4d77.4954416!16zL20vMDhkNDc4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Narayanpet"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nirmal-telangana",
+  "type": "city",
+  "name": "Nirmal",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 19.09056,
+  "lng": 78.34649,
+  "originalId": "816",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nirmal,+Telangana+504106/@19.090558,78.3464884,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcd8b88955f74d9:0x56bbabb7066d50fa!8m2!3d19.0964117!4d78.342975!16zL20vMGY1djgw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nirmal,_Telangana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nizamabad-telangana",
+  "type": "city",
+  "name": "Nizamabad",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.68076,
+  "lng": 78.08724,
+  "originalId": "819",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nizamabad,+Telangana/@18.6807596,78.0872401,13z/data=!3m1!4b1!4m6!3m5!1s0x3bcddb27a9a89045:0x9f38c4351a15bbf2!8m2!3d18.6725047!4d78.0940867!16zL20vMDU5NGs2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nizamabad,_Telangana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-palwancha-telangana",
+  "type": "city",
+  "name": "Palwancha",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.59876,
+  "lng": 80.70209,
+  "originalId": "863",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Palwancha,+Telangana+507115/@17.5987647,80.7020916,13z/data=!3m1!4b1!4m6!3m5!1s0x3a341a4d7fa3ecc9:0xe1374d48ab912cf6!8m2!3d17.598776!4d80.7064017!16zL20vMGY1eHJk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Palwancha"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ramagundam-telangana",
+  "type": "city",
+  "name": "Ramagundam",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.74876,
+  "lng": 79.47759,
+  "originalId": "1019",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ramagundam,+Telangana/@18.7487647,79.4775855,13z/data=!3m1!4b1!4m6!3m5!1s0x3a32cceeb9740a75:0x4fbe6423a1f77e4f!8m2!3d18.7518652!4d79.5133701!16zL20vMDlqM2tk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramagundam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sadashivpet-telangana",
+  "type": "city",
+  "name": "Sadashivpet",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.61605,
+  "lng": 77.94982,
+  "originalId": "1083",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sadashivpet,+Telangana+502291/@17.6160495,77.9498158,15z/data=!3m1!4b1!4m6!3m5!1s0x3bcbfe478e59faa9:0x81529cfaa787745c!8m2!3d17.6160052!4d77.9541739!16zL20vMGY2NHI1",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sangareddy-telangana",
+  "type": "city",
+  "name": "Sangareddy",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.61142,
+  "lng": 78.07966,
+  "originalId": "1124",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sangareddy,+Telangana/@17.6114234,78.0796579,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcbf9b8c0625a9d:0x334b935b37064f19!8m2!3d17.6075232!4d78.0798191!16zL20vMDVuNTdj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-siddipet-telangana",
+  "type": "city",
+  "name": "Siddipet",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.10213,
+  "lng": 78.84842,
+  "originalId": "1206",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Siddipet,+Telangana/@18.102133,78.8484232,14z/data=!3m1!4b1!4m6!3m5!1s0x3bcc92b2b5edb805:0x498ecfa22f1e8ce4!8m2!3d18.1017996!4d78.8519601!16zL20vMDlwY2du",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sircilla-telangana",
+  "type": "city",
+  "name": "Sircilla",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 18.38621,
+  "lng": 78.80595,
+  "originalId": "1229",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sircilla,+Telangana+505301/@18.3862097,78.8059549,14z/data=!3m1!4b1!4m6!3m5!1s0x3bccfc9bdc36d9bd:0xaf1432e16c9e5309!8m2!3d18.391126!4d78.8100899!16zL20vMGY2YmI4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-suryapet-telangana",
+  "type": "city",
+  "name": "Suryapet",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.14411,
+  "lng": 79.62461,
+  "originalId": "1288",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Suryapet,+Telangana/@17.1441089,79.6246147,13z/data=!3m1!4b1!4m6!3m5!1s0x3a34dbb936420209:0xfbf6b844cdbdb717!8m2!3d17.1350091!4d79.6287915!16zL20vMDlnOWxk",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tandur-telangana",
+  "type": "city",
+  "name": "Tandur",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.26085,
+  "lng": 77.59567,
+  "originalId": "1302",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tandur,+Telangana+501141/@17.2608454,77.5956685,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc96a9557a5f095:0x3b1f18e412be78fe!8m2!3d17.2575756!4d77.5874633!16zL20vMGY2ZHNx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-vikarabad-telangana",
+  "type": "city",
+  "name": "Vikarabad",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.34012,
+  "lng": 77.89253,
+  "originalId": "1437",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Vikarabad,+Telangana/@17.3401196,77.8925339,14z/data=!3m1!4b1!4m6!3m5!1s0x3bc95fa20ed9eacf:0x9210918a23ea6a08!8m2!3d17.3364555!4d77.9048268!16zL20vMGY2bjR2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-wanaparthy-telangana",
+  "type": "city",
+  "name": "Wanaparthy",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 16.35473,
+  "lng": 78.06396,
+  "originalId": "1455",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Wanaparthy,+Telangana+509103/@16.3547319,78.0639553,14z/data=!3m1!4b1!4m6!3m5!1s0x3bca0521c97f2409:0x4551d8fd6c7aeef!8m2!3d16.3623208!4d78.0621475!16zL20vMGY2cDgx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Wanaparthy"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-warangal-telangana",
+  "type": "city",
+  "name": "Warangal",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.95815,
+  "lng": 79.60407,
+  "originalId": "1459",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Warangal,+Telangana/@17.9581489,79.6040724,13z/data=!3m1!4b1!4m6!3m5!1s0x3a33450bd75e4be7:0x9306909c277bc137!8m2!3d17.9692624!4d79.5926304!16zL20vMDN4bjNu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Warangal,_Telangana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-yellandu-telangana",
+  "type": "city",
+  "name": "Yellandu",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": null,
+  "lat": 17.59565,
+  "lng": 80.32263,
+  "originalId": "1472",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Yellandu,+Telangana/@17.5956517,80.3226286,14z/data=!3m1!4b1!4m6!3m5!1s0x3a346e45fcbdc81b:0xe60f2fbe04f27ed9!8m2!3d17.5946227!4d80.3188495!16zL20vMDJ4cW5x",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Yellandu"
+  },
+  "sample": false
  }
 ]

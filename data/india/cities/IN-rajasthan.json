@@ -1,22 +1,1175 @@
 [
  {
+  "id": "city-ajmer-rajasthan",
+  "type": "city",
+  "name": "Ajmer",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.45324,
+  "lng": 74.63571,
+  "originalId": "29",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ajmer,+Rajasthan/@26.4532432,74.6357137,12z/data=!3m1!4b1!4m6!3m5!1s0x396be6d8fcb7cd01:0xcbaf8f12eb8100ee!8m2!3d26.4498954!4d74.6399163!16zL20vMF96cA",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ajmer,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-alwar-rajasthan",
+  "type": "city",
+  "name": "Alwar",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.55464,
+  "lng": 76.64638,
+  "originalId": "37",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Alwar,+Rajasthan/@27.5546417,76.6463758,12z/data=!3m1!4b1!4m6!3m5!1s0x3972998fa7e65df3:0x38cebba39ee426f2!8m2!3d27.5529907!4d76.6345735!16zL20vMDJtcnJ2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Alwar,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-barmer-rajasthan",
+  "type": "city",
+  "name": "Barmer",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.76905,
+  "lng": 71.40501,
+  "originalId": "86",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Barmer,+Rajasthan+344001/@25.769046,71.4050066,13z/data=!3m1!4b1!4m6!3m5!1s0x39443aa1e66fbcbf:0x846d4779e8aa9869!8m2!3d25.7521467!4d71.3966865!16zL20vMDZoejc4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Barmer,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bharatpur-rajasthan",
+  "type": "city",
+  "name": "Bharatpur",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.21977,
+  "lng": 77.49324,
+  "originalId": "102",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bharatpur,+Rajasthan/@27.2197735,77.4932445,13z/data=!3m1!4b1!4m6!3m5!1s0x3973a30a845a736f:0x5a0f103593eece08!8m2!3d27.2151863!4d77.5029996!16s%2Fm%2F02r82ff",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bharatpur,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bikaner-rajasthan",
+  "type": "city",
+  "name": "Bikaner",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 28.02141,
+  "lng": 73.31954,
+  "originalId": "117",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bikaner,+Rajasthan/@28.021408,73.3195405,13z/data=!3m1!4b1!4m6!3m5!1s0x393fdd7bd90bbb89:0x4ce3121a7664816b!8m2!3d28.0229348!4d73.3119159!16zL20vMDNjc3Jj",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bikaner,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
   "id": "city-jaipur-rajasthan",
   "type": "city",
   "name": "Jaipur",
   "aliases": [],
   "stateId": "IN-rajasthan",
-  "districtId": "dist-jaipur-rajasthan",
-  "lat": 26.91,
-  "lng": 75.79,
-  "originalId": "S009",
+  "districtId": null,
+  "lat": 26.88521,
+  "lng": 75.79056,
+  "originalId": "231",
   "original": {
-   "id": "S009",
-   "city": "Jaipur",
-   "state": "Rajasthan",
-   "district": "Jaipur",
-   "latitude": "26.91",
-   "longitude": "75.79"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jaipur,+Rajasthan/@26.8852108,75.7905578,11z/data=!3m1!4b1!4m6!3m5!1s0x396c4adf4c57e281:0xce1c63a0cf22e09!8m2!3d26.9124336!4d75.7872709!16zL20vMDE2NzIy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaipur,_Rajasthan"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-jodhpur-rajasthan",
+  "type": "city",
+  "name": "Jodhpur",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.27036,
+  "lng": 73.03054,
+  "originalId": "249",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jodhpur,+Rajasthan/@26.2703594,73.0305433,12z/data=!3m1!4b1!4m6!3m5!1s0x39418c4eaa06ccb9:0x8114ea5b0ae1abb8!8m2!3d26.2389469!4d73.0243094!16zL20vMDN3azBm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jodhpur,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bhilwara-rajasthan",
+  "type": "city",
+  "name": "Bhilwara",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.34142,
+  "lng": 74.63174,
+  "originalId": "359",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bhilwara,+Rajasthan/@25.3414205,74.6317362,13z/data=!3m1!4b1!4m6!3m5!1s0x3968c2368c070a55:0xc92f70a42dcb5294!8m2!3d25.3407388!4d74.6313183!16zL20vMDZncjB0",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhilwara"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-kota-rajasthan",
+  "type": "city",
+  "name": "Kota",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.1734,
+  "lng": 75.84696,
+  "originalId": "552",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Kota,+Rajasthan/@25.1734028,75.846965,12z/data=!3m1!4b1!4m6!3m5!1s0x396f9b30c41bb44d:0x5f5c103200045588!8m2!3d25.2138156!4d75.8647527!16zL20vMDRzdzh6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kota"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-laxmangarh-rajasthan",
+  "type": "city",
+  "name": "Laxmangarh",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.82008,
+  "lng": 75.02851,
+  "originalId": "561",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Laxmangarh,+Rajasthan+332311/@27.8200762,75.0285068,14z/data=!3m1!4b1!4m6!3m5!1s0x396cab11fa93b387:0xf9e7d747e969857e!8m2!3d27.8214683!4d75.0268822!16zL20vMDdxbXg2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Laxmangarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ladnun-rajasthan",
+  "type": "city",
+  "name": "Ladnun",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.63879,
+  "lng": 74.39227,
+  "originalId": "562",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ladnun,+Rajasthan+341306/@27.6387917,74.3922744,14z/data=!3m1!4b1!4m6!3m5!1s0x396b2e2e18eaa917:0xb3b267fba673d73c!8m2!3d27.6410276!4d74.3931697!16zL20vMGY1Y3Rq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ladnun"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lakheri-rajasthan",
+  "type": "city",
+  "name": "Lakheri",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.66494,
+  "lng": 76.18291,
+  "originalId": "566",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lakheri,+Rajasthan/@25.6649381,76.1829052,15z/data=!3m1!4b1!4m6!3m5!1s0x396fcc019e5625c7:0x1ed272d8be4d0ad0!8m2!3d25.6649505!4d76.181272!16zL20vMGY1Y3ht",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lakheri"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lalsot-rajasthan",
+  "type": "city",
+  "name": "Lalsot",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.55726,
+  "lng": 76.32738,
+  "originalId": "575",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lalsot,+Rajasthan/@26.5572582,76.3273792,14z/data=!3m1!4b1!4m6!3m5!1s0x396dfc51efa38141:0xd79f14f37719a33e!8m2!3d26.5606174!4d76.3281212!16zL20vMGY1ZGd6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lalsot"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-losal-rajasthan",
+  "type": "city",
+  "name": "Losal",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.3957,
+  "lng": 74.92341,
+  "originalId": "589",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Losal,+Rajasthan+332025/@27.3956998,74.9234084,14z/data=!3m1!4b1!4m6!3m5!1s0x396b6174ca2d654b:0x8d868b6836847e7f!8m2!3d27.3956892!4d74.9267229!16zL20vMGY1ZnAx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Losal"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-makrana-rajasthan",
+  "type": "city",
+  "name": "Makrana",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.03748,
+  "lng": 74.71351,
+  "originalId": "622",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Makrana,+Rajasthan/@27.0374836,74.7135116,13z/data=!3m1!4b1!4m6!3m5!1s0x396b9dabf80381a5:0x54ae574801fd7669!8m2!3d27.0375085!4d74.7279059!16zL20vMGI0aHRn",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Makrana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-malpura-rajasthan",
+  "type": "city",
+  "name": "Malpura",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.29542,
+  "lng": 75.37827,
+  "originalId": "632",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Malpura,+Rajasthan+304502/@26.295418,75.3782748,14z/data=!3m1!4b1!4m6!3m5!1s0x396e988cb012ccab:0xa2e323b58668e33!8m2!3d26.2933538!4d75.3726488!16zL20vMGY1aHY5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Malpura"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mandalgarh-rajasthan",
+  "type": "city",
+  "name": "Mandalgarh",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.19075,
+  "lng": 75.08824,
+  "originalId": "639",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mandalgarh,+Rajasthan+311604/@25.1907456,75.0882376,14z/data=!3m1!4b1!4m6!3m5!1s0x396f494fe2632a97:0xe7e1e58044c538ea!8m2!3d25.2037567!4d75.0923065!16zL20vMGY1ajhw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandalgarh"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mandawa-rajasthan",
+  "type": "city",
+  "name": "Mandawa",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 28.05226,
+  "lng": 75.14575,
+  "originalId": "642",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mandawa,+Rajasthan+333704/@28.0522553,75.1457457,14z/data=!3m1!4b1!4m6!3m5!1s0x39135ab1dc006611:0x3acebe2639825020!8m2!3d28.0487656!4d75.1508753!16zL20vMDh0MV92",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandawa"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-merta-rajasthan",
+  "type": "city",
+  "name": "Merta",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.64244,
+  "lng": 74.02282,
+  "originalId": "690",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Merta,+Rajasthan+341510/@26.6424424,74.0228172,14z/data=!3m1!4b1!4m6!3m5!1s0x396a4808593a147f:0xe39c8d58f7c52ee0!8m2!3d26.6507603!4d74.0363618!16zL20vMGY1bWdi",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Merta"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mount-abu-rajasthan",
+  "type": "city",
+  "name": "Mount Abu",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 24.59329,
+  "lng": 72.72077,
+  "originalId": "712",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mount+Abu,+Rajasthan+307501/@24.593289,72.7207666,14z/data=!3m1!4b1!4m6!3m5!1s0x395d2a7b9c58c24f:0x41ec48d89a772ec9!8m2!3d24.5925909!4d72.7156274!16zL20vMDI1Nm1y",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Abu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nadbai-rajasthan",
+  "type": "city",
+  "name": "Nadbai",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.21475,
+  "lng": 77.20331,
+  "originalId": "740",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nadbai,+Rajasthan+321602/@27.2147471,77.2033112,14z/data=!3m1!4b1!4m6!3m5!1s0x3973acb4bc5faf63:0x5482f97ec65bd9a2!8m2!3d27.2127282!4d77.2038203!16zL20vMDk4d2d6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nadbai"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nagar-rajasthan",
+  "type": "city",
+  "name": "Nagar",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.42338,
+  "lng": 77.10021,
+  "originalId": "744",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nagar,+Rajasthan+321205/@27.4233796,77.100206,15z/data=!3m1!4b1!4m6!3m5!1s0x3972fbf8f8d745ab:0x9e18a2fce45bc3c9!8m2!3d27.4230683!4d77.0946874!16zL20vMGY1cXJx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagar,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nagaur-rajasthan",
+  "type": "city",
+  "name": "Nagaur",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.20697,
+  "lng": 73.72452,
+  "originalId": "747",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nagaur,+Rajasthan/@27.2069734,73.7245221,13z/data=!3m1!4b1!4m6!3m5!1s0x396a9170adb7a653:0x6940f47129cdaa6e!8m2!3d27.1983368!4d73.7493272!16zL20vMDVrMWcw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagaur,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nasirabad-rajasthan",
+  "type": "city",
+  "name": "Nasirabad",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.30779,
+  "lng": 74.73491,
+  "originalId": "789",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nasirabad,+Rajasthan+305601/@26.3077927,74.7349052,14z/data=!3m1!4b1!4m6!3m5!1s0x39695902ecbe9dab:0x5d01a3aa730cacf7!8m2!3d26.3017564!4d74.7340627!16s%2Fm%2F026dzhd",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nasirabad"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nathdwara-rajasthan",
+  "type": "city",
+  "name": "Nathdwara",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 24.93207,
+  "lng": 73.81768,
+  "originalId": "791",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nathdwara,+Rajasthan+313301/@24.932072,73.8176751,14z/data=!3m1!4b1!4m6!3m5!1s0x39680d38648cfc45:0x2b27bbe1a2dbd314!8m2!3d24.9311558!4d73.8193405!16zL20vMDQzZnJq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nathdwara"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-neem-ka-thana-rajasthan",
+  "type": "city",
+  "name": "Neem Ka Thana",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.72169,
+  "lng": 75.77517,
+  "originalId": "802",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Neem+Ka+Thana,+Rajasthan/@27.7216863,75.7751715,11z/data=!3m1!4b1!4m6!3m5!1s0x396d258ede1bfc71:0x1611014bea1cdff5!8m2!3d27.7381089!4d75.7877389!16zL20vMGY1dGtu",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Neem_Ka_Thana"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nimbahera-rajasthan",
+  "type": "city",
+  "name": "Nimbahera",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 24.6292,
+  "lng": 74.68194,
+  "originalId": "815",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nimbahera,+Rajasthan/@24.6291961,74.6819431,14z/data=!3m1!4b1!4m6!3m5!1s0x39660fd4692d0219:0xe2828f5a47cd3771!8m2!3d24.6239992!4d74.6892525!16zL20vMGY1djVt",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nimbahera"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nohar-rajasthan",
+  "type": "city",
+  "name": "Nohar",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 29.18511,
+  "lng": 74.77195,
+  "originalId": "820",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nohar,+Rajasthan+335523/@29.1851103,74.771952,14z/data=!3m1!4b1!4m6!3m5!1s0x391403210bba3787:0x7a0c79e5652ae71f!8m2!3d29.1874159!4d74.7723516!16zL20vMGY1dmRq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nohar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pali-rajasthan",
+  "type": "city",
+  "name": "Pali",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.77732,
+  "lng": 73.32596,
+  "originalId": "855",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pali,+Rajasthan+306401/@25.7773173,73.3259567,13z/data=!3m1!4b1!4m6!3m5!1s0x3942725536fc8e7f:0x8758f805e49b50!8m2!3d25.7780623!4d73.331147!16zL20vMDc5Nnp5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pali,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-phalodi-rajasthan",
+  "type": "city",
+  "name": "Phalodi",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.12952,
+  "lng": 72.37271,
+  "originalId": "924",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Phalodi,+Rajasthan+342301/@27.1295152,72.3727053,14z/data=!3m1!4b1!4m6!3m5!1s0x3940eae6f8eb1cf5:0xdb798b41f0dca82!8m2!3d27.1338631!4d72.3700545!16zL20vMGY1X245",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Phalodi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-phulera-rajasthan",
+  "type": "city",
+  "name": "Phulera",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.87487,
+  "lng": 75.24353,
+  "originalId": "928",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Phulera,+Rajasthan+303338/@26.8748687,75.2435345,15z/data=!3m1!4b1!4m6!3m5!1s0x396c6eafce672fff:0x80b0be3ab0fec285!8m2!3d26.8767313!4d75.2454159!16zL20vMGY1X3Ew",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Phulera"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pilani-rajasthan",
+  "type": "city",
+  "name": "Pilani",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 28.38028,
+  "lng": 75.6071,
+  "originalId": "932",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pilani,+Rajasthan+333031/@28.3802817,75.6070956,13z/data=!3m1!4b1!4m6!3m5!1s0x3913195ec095c9bd:0x8c8a3f975b927ef1!8m2!3d28.3802101!4d75.6091696!16zL20vMDFnNTI3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pilani"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pilibanga-rajasthan",
+  "type": "city",
+  "name": "Pilibanga",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 29.48726,
+  "lng": 74.07956,
+  "originalId": "933",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pilibanga,+Rajasthan+335803/@29.4872625,74.0795592,15z/data=!3m1!4b1!4m6!3m5!1s0x3916665eef5b7d7b:0xf2577c8debc3d1d4!8m2!3d29.4850165!4d74.0762127!16zL20vMGY1X3Zo",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pilibanga"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pindwara-rajasthan",
+  "type": "city",
+  "name": "Pindwara",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 24.79895,
+  "lng": 73.05533,
+  "originalId": "936",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pindwara,+Rajasthan+307022/@24.7989518,73.0553271,15z/data=!3m1!4b1!4m6!3m5!1s0x3942c983ad471397:0xab32123bdf4fe297!8m2!3d24.7933495!4d73.0559931!16zL20vMDc5Nmdk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pindwara,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-piparcity-rajasthan",
+  "type": "city",
+  "name": "Piparcity",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.39144,
+  "lng": 73.53295,
+  "originalId": "938",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Piparcity,+Rajasthan+342601/@26.3914445,73.5329533,14z/data=!3m1!4b1!4m6!3m5!1s0x396a0867a3630951:0x54d373138e2011b3!8m2!3d26.3879908!4d73.529964!16zL20vMGY2MDAw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Piparcity"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-prantij-rajasthan",
+  "type": "city",
+  "name": "Prantij",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 23.43712,
+  "lng": 72.85466,
+  "originalId": "955",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Prantij,+Gujarat+383205/@23.4371154,72.8546558,15z/data=!3m1!4b1!4m6!3m5!1s0x395dcf1fbbab41dd:0xd33ec8d88b74caf9!8m2!3d23.4367496!4d72.8528118!16zL20vMGY2MHg4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Prantij"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-pratapgarh-rajasthan",
+  "type": "city",
+  "name": "Pratapgarh",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.89667,
+  "lng": 81.87508,
+  "originalId": "956",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Pratapgarh,+Uttar+Pradesh/@25.896672,81.8750835,11z/data=!3m1!4b1!4m6!3m5!1s0x399aec3393aa516d:0x2f7c8a8b103bc154!8m2!3d25.9213561!4d81.98802!16zL20vMDdobXJ5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pratapgarh,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-raisingh-nagar-rajasthan",
+  "type": "city",
+  "name": "Raisingh Nagar",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 29.53353,
+  "lng": 73.44506,
+  "originalId": "998",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Raisingh+Nagar,+Rajasthan+335051/@29.5335302,73.4450604,15z/data=!3m1!4b1!4m6!3m5!1s0x393d8a6e4838cc05:0x641184e7f481d714!8m2!3d29.5311499!4d73.447797!16zL20vMGY2MmZ5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajakhera-rajasthan",
+  "type": "city",
+  "name": "Rajakhera",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.89793,
+  "lng": 78.17105,
+  "originalId": "1001",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajakhera,+Rajasthan+328025/@26.8979295,78.1710474,15z/data=!3m1!4b1!4m6!3m5!1s0x397410e51421c53f:0x5386109b5475c5e4!8m2!3d26.8979835!4d78.1704986!16zL20vMGY2Mmg5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajakhera"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajaldesar-rajasthan",
+  "type": "city",
+  "name": "Rajaldesar",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 28.02899,
+  "lng": 74.47082,
+  "originalId": "1002",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajaldesar,+Rajasthan+331802/@28.0289931,74.4708171,14z/data=!3m1!4b1!4m6!3m5!1s0x3914c451ef726d8b:0x13fc3913c3e45e7f!8m2!3d28.0280098!4d74.4739528!16zL20vMGY2Mmox",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajaldesar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sadulpur-rajasthan",
+  "type": "city",
+  "name": "Sadulpur",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 28.63581,
+  "lng": 75.38471,
+  "originalId": "1008",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sadulpur,+Rajasthan+331023/@28.6358138,75.3847075,14z/data=!3m1!4b1!4m6!3m5!1s0x3913a08bbe521667:0xf9168a4c7e72bd6f!8m2!3d28.6353435!4d75.3820239!16zL20vMDhtcnBs",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sadulpur,_Rajasthan"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rajsamand-rajasthan",
+  "type": "city",
+  "name": "Rajsamand",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.04572,
+  "lng": 73.88504,
+  "originalId": "1015",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rajsamand,+Rajasthan/@25.0457181,73.8850384,13z/data=!3m1!4b1!4m6!3m5!1s0x39686b839bae6cf5:0x12b788e27ab3c55b!8m2!3d25.0583257!4d73.8860034!16zL20vMDc1ODM4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajsamand"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ramganj-mandi-rajasthan",
+  "type": "city",
+  "name": "Ramganj Mandi",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 24.64404,
+  "lng": 75.94854,
+  "originalId": "1024",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ramganj+Mandi,+Rajasthan/@24.6440433,75.9485438,14z/data=!3m1!4b1!4m6!3m5!1s0x39656d1c996799b9:0x46c58bdd9effa2f9!8m2!3d24.6461795!4d75.9450812!16zL20vMGY2Mnlq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramganj_Mandi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-ratangarh-rajasthan",
+  "type": "city",
+  "name": "Ratangarh",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.2905,
+  "lng": 74.27932,
+  "originalId": "1045",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Ratangarh,+Rajasthan/@26.290505,74.27932,14z/data=!3m1!4b1!4m6!3m5!1s0x39697e267eee0fa1:0xbd1c1a4051ca903a!8m2!3d26.2982541!4d74.2736848!16zL20vMDVybW1t",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rawatbhata-rajasthan",
+  "type": "city",
+  "name": "Rawatbhata",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 24.93871,
+  "lng": 75.59797,
+  "originalId": "1053",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rawatbhata,+Rajasthan+323307/@24.9387117,75.5979697,14z/data=!3m1!4b1!4m6!3m5!1s0x396587167f748f4f:0xb635a3558d44ca82!8m2!3d24.9360947!4d75.5884111!16zL20vMGY2M21r",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rawatsar-rajasthan",
+  "type": "city",
+  "name": "Rawatsar",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 29.26569,
+  "lng": 74.4027,
+  "originalId": "1054",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rawatsar,+Rajasthan+335524/@29.2656852,74.4026966,14z/data=!3m1!4b1!4m6!3m5!1s0x391682cd7ca4b23b:0x87f8ebb484d48b29!8m2!3d29.2647761!4d74.4086757!16zL20vMGY2M214",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-reengus-rajasthan",
+  "type": "city",
+  "name": "Reengus",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.37264,
+  "lng": 75.55733,
+  "originalId": "1059",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Reengus,+Rajasthan/@27.3726427,75.5573344,14z/data=!3m1!4b1!4m6!3m5!1s0x396ce52c3b78025b:0x484e4879391a94fe!8m2!3d27.3766238!4d75.5579722!16zL20vMGY2M3Nj",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sadul-shahar-rajasthan",
+  "type": "city",
+  "name": "Sadul Shahar",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 29.90912,
+  "lng": 74.17144,
+  "originalId": "1086",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sadul+Shahar,+Rajasthan+335062/@29.9091175,74.1714374,15z/data=!3m1!4b1!4m6!3m5!1s0x3916552073dc96b9:0x898b8fd24d73dc6f!8m2!3d29.9078202!4d74.1754!16zL20vMGY2NHZu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sagwara-rajasthan",
+  "type": "city",
+  "name": "Sagwara",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 23.66428,
+  "lng": 74.01934,
+  "originalId": "1091",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sagwara,+Rajasthan/@23.6642801,74.019343,14z/data=!3m1!4b1!4m6!3m5!1s0x39673d4dc8648a6f:0x42f02b360e090878!8m2!3d23.6674715!4d74.0240913!16zL20vMGY2NHhx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sanchore-rajasthan",
+  "type": "city",
+  "name": "Sanchore",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 24.74515,
+  "lng": 71.77494,
+  "originalId": "1119",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sanchore,+Rajasthan+343041/@24.7451505,71.7749372,14z/data=!3m1!4b1!4m6!3m5!1s0x3944a528ba9a29ad:0x3b7d1493a8e74b74!8m2!3d24.7533851!4d71.779527!16zL20vMGJkazR0",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sangaria-rajasthan",
+  "type": "city",
+  "name": "Sangaria",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 29.79117,
+  "lng": 74.46543,
+  "originalId": "1125",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sangaria,+Rajasthan/@29.7911703,74.4654336,14z/data=!3m1!4b1!4m6!3m5!1s0x3916e58575c775ab:0xbca3a85c80694b1!8m2!3d29.7958219!4d74.4637613!16zL20vMGZ6enZ4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sardarshahar-rajasthan",
+  "type": "city",
+  "name": "Sardarshahar",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 28.44042,
+  "lng": 74.49371,
+  "originalId": "1134",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sardarshahar,+Rajasthan+331403/@28.4404186,74.493705,15z/data=!3m1!4b1!4m6!3m5!1s0x3914f6a6785c7779:0xad5bb85018bacb0b!8m2!3d28.440419!4d74.493705!16zL20vMGY2Nm0w",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sawai-madhopur-rajasthan",
+  "type": "city",
+  "name": "Sawai Madhopur",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.0267,
+  "lng": 76.36326,
+  "originalId": "1152",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sawai+Madhopur,+Rajasthan/@26.0266975,76.363262,13z/data=!3m1!4b1!4m6!3m5!1s0x396e243ecf93c787:0x9148c1a87f5d3e9d!8m2!3d26.012373!4d76.3560109!16zL20vMDk4enlr",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shahpura-rajasthan",
+  "type": "city",
+  "name": "Shahpura",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.39051,
+  "lng": 75.96719,
+  "originalId": "1169",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shahpura,+Rajasthan+303103/@27.3905051,75.9671906,15z/data=!3m1!4b1!4m6!3m5!1s0x396d0e2532f3b10f:0x1933f3c74f4fcf6!8m2!3d27.3842893!4d75.9611437!16s%2Fg%2F11cr_z6mpw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sheoganj-rajasthan",
+  "type": "city",
+  "name": "Sheoganj",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.1375,
+  "lng": 73.06063,
+  "originalId": "1180",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sheoganj,+Rajasthan+307027/@25.1374955,73.0606328,14z/data=!3m1!4b1!4m6!3m5!1s0x3942eb582217cb0f:0x7fc249d94693a7df!8m2!3d25.1422377!4d73.0644978!16zL20vMGR2OXAx",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sikar-rajasthan",
+  "type": "city",
+  "name": "Sikar",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.60947,
+  "lng": 75.14281,
+  "originalId": "1215",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sikar,+Rajasthan/@27.6094677,75.1428064,13z/data=!3m1!4b1!4m6!3m5!1s0x396ca4b82334472b:0x7f485cce3a6bf355!8m2!3d27.6093912!4d75.1397935!16zL20vMDR5cGZu",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sirohi-rajasthan",
+  "type": "city",
+  "name": "Sirohi",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 24.89383,
+  "lng": 72.85862,
+  "originalId": "1232",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sirohi,+Rajasthan+307001/@24.8938298,72.8586213,14z/data=!3m1!4b1!4m6!3m5!1s0x3942da54f62fb9f5:0x77a44a5d416b85e!8m2!3d24.8827147!4d72.8608948!16zL20vMDc1NDF5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sojat-rajasthan",
+  "type": "city",
+  "name": "Sojat",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.92831,
+  "lng": 73.67417,
+  "originalId": "1248",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sojat,+Rajasthan+306104/@25.9283087,73.6741743,14z/data=!3m1!4b1!4m6!3m5!1s0x3969e8999121b5b9:0x21b2a95f873ec496!8m2!3d25.9233427!4d73.6642374!16zL20vMGY2YnFw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-shrimadhopur-rajasthan",
+  "type": "city",
+  "name": "Shrimadhopur",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.4681,
+  "lng": 75.59293,
+  "originalId": "1259",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Shrimadhopur,+Rajasthan+332715/@27.4681027,75.5929342,14z/data=!3m1!4b1!4m6!3m5!1s0x396ce6973803bc49:0xe9b08a33157cc0f9!8m2!3d27.4650258!4d75.5964177!16zL20vMGY2YzR4",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sujangarh-rajasthan",
+  "type": "city",
+  "name": "Sujangarh",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.70328,
+  "lng": 74.47104,
+  "originalId": "1269",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sujangarh,+Rajasthan/@27.7032813,74.4710362,14z/data=!3m1!4b1!4m6!3m5!1s0x396b31622e7294dd:0xe63e4daa8042e520!8m2!3d27.696956!4d74.4687395!16zL20vMDdybmR2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-suratgarh-rajasthan",
+  "type": "city",
+  "name": "Suratgarh",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 29.31624,
+  "lng": 73.89104,
+  "originalId": "1284",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Suratgarh,+Rajasthan+335804/@29.3162427,73.8910389,14z/data=!3m1!4b1!4m6!3m5!1s0x391672455682778f:0xe7a450855d8abc95!8m2!3d29.32186!4d73.9009228!16zL20vMGY2ZDFw",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-takhatgarh-rajasthan",
+  "type": "city",
+  "name": "Takhatgarh",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.32325,
+  "lng": 73.00568,
+  "originalId": "1291",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Takhatgarh,+Rajasthan/@25.3232533,73.0056757,14z/data=!3m1!4b1!4m6!3m5!1s0x3942f407a2128285:0x4d4cfd0879b24841!8m2!3d25.3281319!4d73.0011242!16zL20vMGR2OXY2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-taranagar-rajasthan",
+  "type": "city",
+  "name": "Taranagar",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 28.66666,
+  "lng": 75.03539,
+  "originalId": "1306",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Taranagar,+Rajasthan+331304/@28.6666552,75.0353923,14z/data=!3m1!4b1!4m6!3m5!1s0x39138133f9f73873:0x9c3d273872fb6b2!8m2!3d28.6693842!4d75.0354477!16zL20vMDlzbHox",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-todabhim-rajasthan",
+  "type": "city",
+  "name": "Todabhim",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.91732,
+  "lng": 76.81667,
+  "originalId": "1366",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Todabhim,+Rajasthan+321611/@26.917324,76.8166681,15z/data=!3m1!4b1!4m6!3m5!1s0x3972155aa5e4a1bb:0x2471382c60404d3c!8m2!3d26.9185859!4d76.8153285!16zL20vMGY2aHNo",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-todaraisingh-rajasthan",
+  "type": "city",
+  "name": "Todaraisingh",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.02549,
+  "lng": 75.48056,
+  "originalId": "1367",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Todaraisingh,+Rajasthan+304505/@26.02549,75.4805561,15z/data=!3m1!4b1!4m6!3m5!1s0x396eecfd6a65c139:0x638d5fd9f41b10f9!8m2!3d26.0240506!4d75.4826234!16zL20vMGY2aHN2",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tonk-rajasthan",
+  "type": "city",
+  "name": "Tonk",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 26.16548,
+  "lng": 75.7968,
+  "originalId": "1369",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tonk,+Rajasthan+304001/@26.1654788,75.796802,14z/data=!3m1!4b1!4m6!3m5!1s0x396e614375ed8bbd:0xff1c55d39ac799c9!8m2!3d26.1659063!4d75.7962852!16zL20vMDNxMW5r",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-udaipur-rajasthan",
+  "type": "city",
+  "name": "Udaipur",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 24.60829,
+  "lng": 73.70487,
+  "originalId": "1379",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Udaipur,+Rajasthan/@24.6082862,73.7048721,13z/data=!3m1!4b1!4m6!3m5!1s0x3967e56550a14411:0xdbd8c28455b868b0!8m2!3d24.585445!4d73.712479!16zL20vMGJfa2Z5",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-udaipurwati-rajasthan",
+  "type": "city",
+  "name": "Udaipurwati",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 27.73036,
+  "lng": 75.47561,
+  "originalId": "1381",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Udaipurwati,+Rajasthan+333307/@27.7303631,75.4756146,15z/data=!3m1!4b1!4m6!3m5!1s0x396ccf72f528c065:0x82896f56d11d6d6e!8m2!3d27.726825!4d75.4703924!16zL20vMGY2amgy",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bijainagar-rajasthan",
+  "type": "city",
+  "name": "Bijainagar",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": null,
+  "lat": 25.92819,
+  "lng": 74.64359,
+  "originalId": "1432",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bijainagar,+Rajasthan+305624/@25.9281852,74.6435868,14z/data=!3m1!4b1!4m6!3m5!1s0x39693f058d8014f7:0x26b7ac76d7a8e4c6!8m2!3d25.9290502!4d74.6496494!16s%2Fm%2F026dzmj",
+   "wikipediaUrl": null
+  },
+  "sample": false
  }
 ]

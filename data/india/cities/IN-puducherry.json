@@ -1,0 +1,53 @@
+[
+ {
+  "id": "city-karaikal-puducherry",
+  "type": "city",
+  "name": "Karaikal",
+  "aliases": [],
+  "stateId": "IN-puducherry",
+  "districtId": null,
+  "lat": 10.92664,
+  "lng": 79.8338,
+  "originalId": "519",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Karaikal,+Puducherry/@10.9266418,79.833796,14z/data=!3m1!4b1!4m6!3m5!1s0x3a551136fcd05c4d:0x2e8fae39c8bd15b7!8m2!3d10.9254398!4d79.8380056!16zL20vMDJ2M3Ay",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Karaikal,_Puducherry"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mahe-puducherry",
+  "type": "city",
+  "name": "Mahé",
+  "aliases": [],
+  "stateId": "IN-puducherry",
+  "districtId": null,
+  "lat": 11.70163,
+  "lng": 75.53655,
+  "originalId": "612",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mah%C3%A9,+Puducherry+673310/@11.7016264,75.5365475,15z/data=!3m1!4b1!4m6!3m5!1s0x3ba682a9fd63a9cf:0xd7ca39af8679a7de!8m2!3d11.7001957!4d75.5343014!16zL20vMDM2Y2p5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahé"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-yanam-puducherry",
+  "type": "city",
+  "name": "Yanam",
+  "aliases": [],
+  "stateId": "IN-puducherry",
+  "districtId": null,
+  "lat": 16.7353,
+  "lng": 82.21346,
+  "originalId": "1469",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Yanam,+Puducherry/@16.7353038,82.2134562,14z/data=!3m1!4b1!4m6!3m5!1s0x3a381fd8f6cf57c9:0x35ba5f35d97ba721!8m2!3d16.7343889!4d82.2153073!16zL20vMDR6eHZ4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Yanam,_Puducherry"
+  },
+  "sample": false
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "id": "city-sri-vijaya-puram-andaman-and-nicobar-islands",
+  "type": "city",
+  "name": "Sri Vijaya Puram",
+  "aliases": [],
+  "stateId": "IN-andaman-and-nicobar-islands",
+  "districtId": null,
+  "lat": 11.61814,
+  "lng": 92.72246,
+  "originalId": "953",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sri+Vijaya+Puram,+Andaman+and+Nicobar+Islands/@11.6181371,92.722464,12z/data=!3m1!4b1!4m6!3m5!1s0x3088946c176b5971:0x5bfa43a5e9a5ed30!8m2!3d11.6233774!4d92.7264828!16zL20vMDR2NnFk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sri_Vijaya_Puram"
+  },
+  "sample": false
+ }
+]

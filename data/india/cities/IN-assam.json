@@ -1,22 +1,393 @@
 [
  {
+  "id": "city-barpeta-assam",
+  "type": "city",
+  "name": "Barpeta",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.32273,
+  "lng": 90.99453,
+  "originalId": "88",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Barpeta,+Assam/@26.3227308,90.9945318,14z/data=!3m1!4b1!4m6!3m5!1s0x37599b8b113a7219:0x42d877fa876af68c!8m2!3d26.3304209!4d91.0040547!16s%2Fg%2F11c53gpx40",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Barpeta,_Assam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-bongaigaon-assam",
+  "type": "city",
+  "name": "Bongaigaon",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.48943,
+  "lng": 90.53573,
+  "originalId": "122",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Bongaigaon,+Assam/@26.4894335,90.5357264,13z/data=!3m1!4b1!4m6!3m5!1s0x3758fe5616104249:0xe384711b15c2a71c!8m2!3d26.5030072!4d90.5535724!16zL20vMDliZzVm",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bongaigaon"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dhubri-assam",
+  "type": "city",
+  "name": "Dhubri",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.02574,
+  "lng": 89.97595,
+  "originalId": "161",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dhubri,+Assam/@26.0257422,89.9759459,14z/data=!3m1!4b1!4m6!3m5!1s0x39e2a03eecb51a6d:0xb84e629bd4dabd09!8m2!3d26.0206982!4d89.9743463!16zL20vMDliZzZ3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dhubri,_Assam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-dibrugarh-assam",
+  "type": "city",
+  "name": "Dibrugarh",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 27.47033,
+  "lng": 94.91759,
+  "originalId": "164",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Dibrugarh,+Assam/@27.4703319,94.9175936,13z/data=!3m1!4b1!4m6!3m5!1s0x3740980349fd8f55:0x3074a52b10b24bd4!8m2!3d27.4705449!4d94.9124625!16zL20vMDliZzh6",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dibrugarh,_Assam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-diphu-assam",
+  "type": "city",
+  "name": "Diphu",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 25.83453,
+  "lng": 93.434,
+  "originalId": "166",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Diphu,+Assam/@25.834528,93.4339956,14z/data=!3m1!4b1!4m6!3m5!1s0x3745ed397a59dd2d:0x66f8ef27c5a24f32!8m2!3d25.8441997!4d93.4401911!16zL20vMDVwOWp2",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Diphu"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-goalpara-assam",
+  "type": "city",
+  "name": "Goalpara",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.16136,
+  "lng": 90.62908,
+  "originalId": "190",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Goalpara,+Assam+783101/@26.1613649,90.6290767,14z/data=!3m1!4b1!4m6!3m5!1s0x3759b318cf037203:0xe239d1d2189de4a!8m2!3d26.1639014!4d90.6253459!16zL20vMDliZ3Bq",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Goalpara,_Assam"
+  },
+  "sample": false
+ },
+ {
   "id": "city-guwahati-assam",
   "type": "city",
   "name": "Guwahati",
   "aliases": [],
   "stateId": "IN-assam",
-  "districtId": "dist-kamrup-metropolitan-assam",
-  "lat": 26.14,
-  "lng": 91.74,
-  "originalId": "S014",
+  "districtId": null,
+  "lat": 26.14305,
+  "lng": 91.70288,
+  "originalId": "206",
   "original": {
-   "id": "S014",
-   "city": "Guwahati",
-   "state": "Assam",
-   "district": "Kamrup Metropolitan",
-   "latitude": "26.14",
-   "longitude": "91.74"
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Guwahati,+Assam/@26.1430486,91.7028829,12z/data=!3m1!4b1!4m6!3m5!1s0x375a5a287f9133ff:0x2bbd1332436bde32!8m2!3d26.1157917!4d91.7085933!16zL20vMDNmeGZ5",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Guwahati,_Assam"
   },
-  "sample": true
+  "sample": false
+ },
+ {
+  "id": "city-jorhat-assam",
+  "type": "city",
+  "name": "Jorhat",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.74288,
+  "lng": 94.20248,
+  "originalId": "250",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Jorhat,+Assam/@26.7428816,94.2024813,13z/data=!3m1!4b1!4m6!3m5!1s0x3746c294ee518ba1:0x75147ff2c76406bc!8m2!3d26.7509207!4d94.2036696!16zL20vMDVwOWM3",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jorhat,_Assam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-karimganj-assam",
+  "type": "city",
+  "name": "Karimganj",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 24.86852,
+  "lng": 92.35999,
+  "originalId": "520",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Karimganj,+Assam/@24.8685202,92.3599899,15z/data=!3m1!4b1!4m6!3m5!1s0x3751d33e7ad1d881:0x5fcfb2fab4769471!8m2!3d24.8643897!4d92.3685299!16s%2Fm%2F025ss7_",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Karimganj,_Assam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-lumding-assam",
+  "type": "city",
+  "name": "Lumding",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 25.75005,
+  "lng": 93.17372,
+  "originalId": "592",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Lumding,+Assam+782447/@25.7500504,93.1737195,15z/data=!3m1!4b1!4m6!3m5!1s0x3745838a512df9c1:0x86e6af847f0d3fc0!8m2!3d25.7516266!4d93.172876!16zL20vMDlyeGtw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lumding"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mangaldoi-assam",
+  "type": "city",
+  "name": "Mangaldoi",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.44759,
+  "lng": 92.03101,
+  "originalId": "652",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mangaldoi,+Assam/@26.4475948,92.0310115,14z/data=!3m1!4b1!4m6!3m5!1s0x375b1da5e0bb4a75:0x3dc0c4bce41cfff3!8m2!3d26.44632!4d92.0322172!16zL20vMGY1angw",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangaldoi"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mankachar-assam",
+  "type": "city",
+  "name": "Mankachar",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 25.53744,
+  "lng": 89.86296,
+  "originalId": "661",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mankachar,+Assam+783131/@25.5374364,89.8629606,15z/data=!3m1!4b1!4m6!3m5!1s0x39fd51c42bf33ddd:0x8ce4bd6076323d4!8m2!3d25.5354761!4d89.8622017!16zL20vMGY1a2Nk",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mankachar"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-mariani-assam",
+  "type": "city",
+  "name": "Mariani",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.64775,
+  "lng": 94.32674,
+  "originalId": "672",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Mariani,+Assam+785634/@26.6477515,94.3267437,14z/data=!3m1!4b1!4m6!3m5!1s0x3746e3e02fd00dd9:0xfd284a1d912b7137!8m2!3d26.6520725!4d94.3254697!16zL20vMGY1bDQx",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariani"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-morigaon-assam",
+  "type": "city",
+  "name": "Morigaon",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.25,
+  "lng": 92.34299,
+  "originalId": "673",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Morigaon,+Assam/@26.250001,92.3429922,14z/data=!3m1!4b1!4m6!3m5!1s0x375ad1acafced0af:0x55fd068e1c7a4781!8m2!3d26.2514394!4d92.342311!16s%2Fm%2F02p7hnp",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Morigaon"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nagaon-assam",
+  "type": "city",
+  "name": "Nagaon",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.34555,
+  "lng": 92.68924,
+  "originalId": "742",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nagaon,+Assam/@26.3455542,92.6892363,14z/data=!3m1!4b1!4m6!3m5!1s0x37452720edaf1409:0x1df4b77685c458e3!8m2!3d26.348009!4d92.6838111!16s%2Fm%2F02p7hmy",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagaon,_Assam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-nalbari-assam",
+  "type": "city",
+  "name": "Nalbari",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.4445,
+  "lng": 91.43793,
+  "originalId": "763",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Nalbari,+Assam/@26.4445015,91.4379258,15z/data=!3m1!4b1!4m6!3m5!1s0x375bcc903635d975:0xeeca4b4a441ef26c!8m2!3d26.4446185!4d91.4410527!16s%2Fm%2F02p7hn9",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nalbari,_Assam"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-north-lakhimpur-assam",
+  "type": "city",
+  "name": "North Lakhimpur",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 27.2316,
+  "lng": 94.09972,
+  "originalId": "826",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/North+Lakhimpur,+Assam/@27.2315992,94.0997159,14z/data=!3m1!4b1!4m6!3m5!1s0x374136597cc77825:0x17639d9f8396cf6d!8m2!3d27.2357041!4d94.1069344!16zL20vMGY1dnI4",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Lakhimpur"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-rangia-assam",
+  "type": "city",
+  "name": "Rangia",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.43225,
+  "lng": 91.61873,
+  "originalId": "1038",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Rangia,+Assam/@26.4322506,91.618729,14z/data=!3m1!4b1!4m6!3m5!1s0x375bb36cc722b259:0x396329fd760da994!8m2!3d26.4470335!4d91.6178918!16zL20vMDlyeG5z",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rangia"
+  },
+  "sample": false
+ },
+ {
+  "id": "city-sivasagar-assam",
+  "type": "city",
+  "name": "Sivasagar",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.98771,
+  "lng": 94.64225,
+  "originalId": "1205",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Sivasagar,+Assam/@26.9877113,94.6422539,14z/data=!3m1!4b1!4m6!3m5!1s0x37473146da8148f7:0xa898d580278cdfe6!8m2!3d26.989087!4d94.639424!16zL20vMDVwOWhn",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-silapathar-assam",
+  "type": "city",
+  "name": "Silapathar",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 27.59649,
+  "lng": 94.72767,
+  "originalId": "1217",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Silapathar,+Assam+787059/@27.596486,94.7276659,15z/data=!3m1!4b1!4m6!3m5!1s0x3740ecce868ecd17:0xeae10b8c240827cc!8m2!3d27.5952937!4d94.724003!16zL20vMGY2OWs3",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-silchar-assam",
+  "type": "city",
+  "name": "Silchar",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 24.82817,
+  "lng": 92.78364,
+  "originalId": "1218",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Silchar,+Assam/@24.8281717,92.7836395,13z/data=!3m1!4b1!4m6!3m5!1s0x374e4a625ae8cddd:0x1783d41a15380398!8m2!3d24.8332708!4d92.7789054!16zL20vMDVwOWpo",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tezpur-assam",
+  "type": "city",
+  "name": "Tezpur",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 26.67607,
+  "lng": 92.79561,
+  "originalId": "1318",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tezpur,+Assam/@26.676073,92.7956091,12z/data=!3m1!4b1!4m6!3m5!1s0x3744c20b7dfbbb95:0x12c7aa98abf85080!8m2!3d26.6528495!4d92.7925592!16zL20vMDF0MW1t",
+   "wikipediaUrl": null
+  },
+  "sample": false
+ },
+ {
+  "id": "city-tinsukia-assam",
+  "type": "city",
+  "name": "Tinsukia",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": null,
+  "lat": 27.49514,
+  "lng": 95.3553,
+  "originalId": "1345",
+  "original": {
+   "source": "kaggle-india-locations",
+   "mapsUrl": "https://www.google.com/maps/place/Tinsukia,+Assam/@27.4951384,95.3552999,14z/data=!3m1!4b1!4m6!3m5!1s0x373f6ae252c296c3:0xf6c09ed155cd811d!8m2!3d27.4885539!4d95.355758!16zL20vMDVwOWo0",
+   "wikipediaUrl": null
+  },
+  "sample": false
  }
 ]

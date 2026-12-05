@@ -32,3 +32,6 @@ Individual jobs: `npm run discover` (Wikidata cities + coordinates + population)
 Logs are in `.cache/logs/`; checkpoints in `.cache/jobs/`. Every scraper registers its source in `data/sources/sources.json` (add/update only, with run count and last-scraped time), which the Sources page shows.
 
 Honest limits: OSM counts are proxies (confidence C). Wikidata populations are secondary (confidence B, unverified). Geography beyond coordinates, GDP, agriculture and government stay "not collected" until an official extractor is added in `scraper/extractors/`. Dropping a Kaggle CSV into `data/raw/kaggle/` and running `npm run ingest:geo` adds more places. These scrapers were unit-tested against sample payloads only; the sandbox could not reach the live APIs.
+
+### Supplied locations CSV
+`node scraper/ingest-locations.mjs path/to/locations.csv` slims the CSV (coordinates, Wikipedia text sorted into the 12 categories, quoted Census populations) into `data/india/source/kaggle-locations.json`; `npm run ingest:geo` then builds the city entities. Rows with an unresolvable state or out-of-India coordinates are listed in `data/india/source/kaggle-locations-report.json`.
