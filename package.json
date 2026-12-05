@@ -19,7 +19,16 @@
     "prevalidate": "node scraper/bootstrap.mjs",
     "prestart": "node scraper/bootstrap.mjs",
     "pretest": "node scraper/bootstrap.mjs",
-    "bootstrap": "node scraper/bootstrap.mjs"
+    "bootstrap": "node scraper/bootstrap.mjs",
+    "discover": "node scraper/jobs/discover-wikidata.mjs",
+    "wikipedia": "node scraper/jobs/wikipedia.mjs",
+    "collect": "node scraper/collect.mjs",
+    "collect:loop": "node scraper/collect.mjs --loop --interval=20 --hours=8",
+    "collect:status": "node scraper/collect.mjs --status",
+    "prediscover": "node scraper/bootstrap.mjs",
+    "prewikipedia": "node scraper/bootstrap.mjs",
+    "precollect": "node scraper/bootstrap.mjs",
+    "precollect:loop": "node scraper/bootstrap.mjs"
   },
   "dependencies": {
     "@hugeicons/core-free-icons": "^4.4.0",

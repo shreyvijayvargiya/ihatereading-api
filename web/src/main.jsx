@@ -8,7 +8,7 @@ import { z } from 'zod';
 import { Shell } from './components/Shell';
 import * as P from './pages/Pages';
 
-const search = z.object({ indicator: z.string().optional().catch(undefined), state: z.string().optional().catch(undefined), city: z.string().optional().catch(undefined), ids: z.string().optional().catch(undefined) });
+const search = z.object({ indicator: z.string().optional().catch(undefined), state: z.string().optional().catch(undefined), city: z.string().optional().catch(undefined), level: z.enum(['state','city']).optional().catch(undefined), ids: z.string().optional().catch(undefined) });
 const root = createRootRoute({ component: Shell, validateSearch: (s) => search.parse(s), notFoundComponent: () => <div className="p-10">Page not found.</div> });
 const r = (path, component) => createRoute({ getParentRoute: () => root, path, component });
 const routeTree = root.addChildren([r('/', P.Home), r('/explore', P.Explore), r('/india', P.India), r('/states', P.States), r('/states/$state', P.StatePage), r('/districts/$district', P.DistrictPage), r('/cities/$city', P.CityPage), r('/rankings', P.Rankings), r('/compare', P.Compare), r('/datasets', P.Datasets), r('/sources', P.Sources), r('/categories/$category', P.Category)]);

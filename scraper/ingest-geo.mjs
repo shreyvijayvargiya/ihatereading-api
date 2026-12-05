@@ -7,7 +7,9 @@ import { slugify } from './lib/util.mjs';
 
 const dir = process.argv[2] ?? 'data/raw/kaggle';
 const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.csv')) : [];
-const sample = files.length === 0;
+const WD = 'data/raw/wikidata';
+const wdFiles = fs.existsSync(WD) ? fs.readdirSync(WD).filter((f) => f.endsWith('.json')) : [];
+const sample = files.length === 0 && wdFiles.length === 0; // dev sample only when there is nothing real
 const useDir = sample ? 'data/raw/sample' : dir;
 const useFiles = sample ? ['sample-cities.csv'] : files;
 if (sample) console.warn(`!! No CSV in ${dir}. Using DEV SAMPLE (${useDir}). Entities are flagged sample:true.`);
@@ -45,8 +47,15 @@ for (const f of useFiles) {
     });
   });
 }
-// De-duplicate on id; keep first, record collisions.
-const seen = new Map(); const out = [];
+// Wikidata discovery output (scraper/jobs/discover-wikidata.mjs): adds places the CSV lacks; population becomes a sourced observation.
+const wdObs = [];
+for (const f of wdFiles) for (const r of JSON.parse(fs.readFileSync(path.join(WD, f), 'utf8'))) {
+  const stateId = stateLookup.get(norm(r.stateName)) ?? null; const id = `city-${slugify(r.name)}${stateId ? '-' + stateId.slice(3) : ''}`;
+  cities.push({ id, type: 'city', name: r.name, aliases: [], stateId, districtId: null, lat: r.lat, lng: r.lng, originalId: r.qid, original: { source: 'wikidata', ...r }, sample: false, fromWikidata: true });
+  if (r.population) wdObs.push({ entityId: id, indicatorId: 'population', value: r.population, unit: 'persons', scope: 'city', referenceYear: r.populationDate ? +r.populationDate.slice(0, 4) : null, financialYear: null, sourceId: 'wikidata', sourceUrl: `https://www.wikidata.org/wiki/${r.qid}`, publisher: 'Wikidata contributors', publicationDate: null, accessDate: new Date().toISOString().slice(0, 10), methodology: 'Latest population statement on the Wikidata item (typically cites Census of India). Secondary source; city/municipal scope as recorded there, not harmonised with urban-agglomeration figures.', confidence: 'B', verification: 'unverified' });
+}
+// De-duplicate on id; keep first (CSV rows win over Wikidata rows), record collisions.
+const seen = new Map(); const out = []; cities.sort((a, b) => !!a.fromWikidata - !!b.fromWikidata);
 for (const c of cities) { if (seen.has(c.id)) { report.rejected.push({ name: c.name, reason: `duplicate id ${c.id} (originalId ${c.originalId} vs ${seen.get(c.id)})` }); continue; } seen.set(c.id, c.originalId); out.push(c); }
 
 // Districts are derived only when the dataset names them (no invented geometry).
@@ -57,6 +66,8 @@ fs.mkdirSync('data/india/districts', { recursive: true });
 fs.rmSync('data/india/cities', { recursive: true, force: true }); fs.mkdirSync('data/india/cities', { recursive: true });
 const byState = Object.groupBy(out, (c) => c.stateId ?? 'unassigned');
 for (const [sid, list] of Object.entries(byState)) fs.writeFileSync(`data/india/cities/${sid}.json`, JSON.stringify(list, null, 1)); // split by region for lazy loading
+const keep = new Set(out.map((c) => c.id)); fs.mkdirSync('data/indicators/population', { recursive: true });
+fs.writeFileSync('data/indicators/population/wikidata-city-population.json', JSON.stringify(wdObs.filter((o) => keep.has(o.entityId)), null, 1));
 fs.writeFileSync('data/india/districts/districts.json', JSON.stringify([...districts.values()], null, 1));
 report.summary = { cities: out.length, districts: districts.size, withCoordinates: out.filter((c) => c.lat != null).length, unassignedState: (byState.unassigned ?? []).length, sample };
 fs.writeFileSync('data/india/ingest-report.json', JSON.stringify(report, null, 1));

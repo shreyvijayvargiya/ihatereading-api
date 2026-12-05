@@ -13,7 +13,7 @@ generated: true
 ## Quick facts
 _No statistics collected yet._
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Hyderabad](/cities/city-hyderabad-telangana)
 
 ## Not yet collected

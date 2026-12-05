@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 6,10,95,297 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Bengaluru](/cities/city-bengaluru-karnataka)
 
 ## Not yet collected

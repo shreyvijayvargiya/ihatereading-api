@@ -20,6 +20,8 @@ export function createApp({ dataRoot = 'data', contentRoot = 'content', distRoot
   for (const o of st.observations) { const k = o.entityId + '|' + o.indicatorId; (obsBy.get(k) ?? obsBy.set(k, []).get(k)).push(o); }
   const best = (id, ind) => (obsBy.get(id + '|' + ind) ?? []).filter((o) => o.value != null).sort((a, b) => CONF[b.confidence] - CONF[a.confidence] || (b.referenceYear ?? 0) - (a.referenceYear ?? 0))[0] ?? null;
   const obsOf = (id) => st.observations.filter((o) => o.entityId === id);
+  const recordCount = new Map(); for (const o of st.observations) recordCount.set(o.sourceId, (recordCount.get(o.sourceId) ?? 0) + 1);
+  const popOf = (id) => best(id, 'population')?.value ?? 0;
   const indicator = (id) => st.indicators.find((i) => i.id === id);
 
   const searchIndex = [
@@ -36,13 +38,14 @@ export function createApp({ dataRoot = 'data', contentRoot = 'content', distRoot
 
   api.get('/health', (_, res) => res.json({ ok: true, articles: articles.byId.size, problems: articles.problems }));
   api.get('/meta', (_, res) => res.json({
+    cityCoverage: { withPopulation: st.cities.filter((c) => best(c.id, 'population')).length, withAnyIndicator: new Set(st.observations.filter((o) => o.scope === 'city').map((o) => o.entityId)).size, total: st.cities.length },
     counts: { states: st.states.length, districts: st.districts.length, cities: st.cities.length, observations: st.observations.length, articles: articles.byId.size },
     sample: st.cities.some((c) => c.sample), indicators: st.indicators.map((i) => ({ ...i, coverage: st.states.filter((s) => best(s.id, i.id)).length + '/' + st.states.length })), categories: CATEGORIES,
   }));
   api.get('/geo/states.geojson', (_, res) => res.type('application/geo+json').send(geoStatesJson));
   api.get('/geo/cities.geojson', (req, res) => {
-    const list = req.query.state ? st.cities.filter((c) => c.stateId === req.query.state) : st.cities;
-    res.type('application/geo+json').json({ type: 'FeatureCollection', features: list.filter((c) => c.lat != null).map((c) => ({ type: 'Feature', id: c.id, properties: { id: c.id, name: c.name, stateId: c.stateId, sample: c.sample }, geometry: { type: 'Point', coordinates: [c.lng, c.lat] } })) });
+    const list = req.query.state ? st.cities.filter((c) => c.stateId === req.query.state) : st.cities; const ind = req.query.indicator;
+    res.type('application/geo+json').json({ type: 'FeatureCollection', features: list.filter((c) => c.lat != null).map((c) => ({ type: 'Feature', id: c.id, properties: { id: c.id, name: c.name, stateId: c.stateId, sample: c.sample, population: popOf(c.id) || null, value: ind ? best(c.id, ind)?.value ?? null : undefined }, geometry: { type: 'Point', coordinates: [c.lng, c.lat] } })) });
   });
   api.get('/states', (req, res) => {
     const ind = req.query.indicator;
@@ -56,9 +59,9 @@ export function createApp({ dataRoot = 'data', contentRoot = 'content', distRoot
     const e = st.entities.get(req.params.id); if (!e) return res.status(404).json({ error: 'not found' });
     const stats = st.indicators.map((i) => ({ indicator: i, best: best(e.id, i.id), records: (obsBy.get(e.id + '|' + i.id) ?? []).length })); 
     res.json({ entity: e, parent: e.stateId ? st.entities.get(e.stateId) : null,
-      children: [...st.cities, ...st.districts].filter((c) => c.stateId === e.id || c.districtId === e.id).map((c) => ({ id: c.id, name: c.name, type: c.type, lat: c.lat, lng: c.lng })),
+      children: [...st.cities, ...st.districts].filter((c) => c.stateId === e.id || c.districtId === e.id).sort((a, b) => popOf(b.id) - popOf(a.id)).slice(0, 60).map((c) => ({ id: c.id, name: c.name, type: c.type, lat: c.lat, lng: c.lng })),
       statistics: stats, observations: obsOf(e.id), siblings: e.stateId ? st.cities.filter((c) => c.stateId === e.stateId && c.id !== e.id).slice(0, 8).map((c) => ({ id: c.id, name: c.name, type: c.type })) : [],
-      hasArticle: articles.byId.has(e.id) });
+      childCount: [...st.cities, ...st.districts].filter((c) => c.stateId === e.id || c.districtId === e.id).length, hasArticle: articles.byId.has(e.id) });
   });
   api.get('/articles/:id', (req, res) => {
     const a = articles.byId.get(req.params.id); if (!a) return res.status(404).json({ error: 'not found' });
@@ -66,9 +69,11 @@ export function createApp({ dataRoot = 'data', contentRoot = 'content', distRoot
   });
   api.get('/indicators/:id', (req, res) => {
     const ind = indicator(req.params.id); if (!ind) return res.status(404).json({ error: 'unknown indicator' });
-    const rows = st.states.map((s) => ({ s, o: best(s.id, ind.id) })).filter((r) => r.o).sort((a, b) => b.o.value - a.o.value)
+    const level = req.query.level === 'city' ? 'city' : 'state'; const pool = level === 'city' ? st.cities : st.states;
+    const rows = pool.map((s) => ({ s, o: best(s.id, ind.id) })).filter((r) => r.o).sort((a, b) => b.o.value - a.o.value)
       .map((r, i) => ({ rank: i + 1, entityId: r.s.id, name: r.s.name, value: r.o.value, unit: r.o.unit, referenceYear: r.o.referenceYear, confidence: r.o.confidence, verification: r.o.verification, sourceId: r.o.sourceId, conflicting: (obsBy.get(r.s.id + '|' + ind.id) ?? []).length > 1 }));
-    res.json({ indicator: ind, available: rows.length, total: st.states.length, missing: st.states.filter((s) => !best(s.id, ind.id)).map((s) => s.id), ranking: rows, min: rows.at(-1)?.value ?? null, max: rows[0]?.value ?? null });
+    const shown = level === 'city' ? rows.slice(0, 200) : rows;
+    res.json({ indicator: ind, level, available: rows.length, total: pool.length, missing: level === 'city' ? [] : st.states.filter((s) => !best(s.id, ind.id)).map((s) => s.id), ranking: shown, min: rows.at(-1)?.value ?? null, max: rows[0]?.value ?? null });
   });
   api.get('/compare', (req, res) => {
     const ids = String(req.query.ids ?? '').split(',').filter((i) => st.entities.has(i)).slice(0, 4);
@@ -82,7 +87,7 @@ export function createApp({ dataRoot = 'data', contentRoot = 'content', distRoot
     const groups = {}; for (const r of scored) { const g = (groups[r.kind] ??= []); if (g.length < 6) g.push(r); }
     res.json({ query: q, groups });
   });
-  api.get('/sources', (_, res) => res.json(st.sources));
+  api.get('/sources', (_, res) => res.json(st.sources.map((s) => ({ ...s, records: recordCount.get(s.id) ?? 0 }))));
   api.get('/datasets', (_, res) => res.json(st.indicators.map((i) => ({ ...i, records: st.observations.filter((o) => o.indicatorId === i.id).length, sources: [...new Set(st.observations.filter((o) => o.indicatorId === i.id).map((o) => o.sourceId))] }))));
   api.use((_, res) => res.status(404).json({ error: 'not found' }));
   app.use('/api', api);

@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 10,55,450 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Chandigarh](/cities/city-chandigarh-chandigarh)
 
 ## Not yet collected

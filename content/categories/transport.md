@@ -11,4 +11,4 @@ generated: true
 Airports, railways, highways, ports, public transit.
 
 ## Indicators
-- **Transport** (km of road, state scope): Road network length.
+- **Transport hubs** (mapped stations & aerodromes, city scope): Railway stations + aerodromes mapped in OpenStreetMap within 15 km (proxy).

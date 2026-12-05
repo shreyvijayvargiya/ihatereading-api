@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 1,00,86,292 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Dehradun](/cities/city-dehradun-uttarakhand)
 
 ## Not yet collected

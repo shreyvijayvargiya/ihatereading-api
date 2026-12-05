@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 19,98,12,341 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Lucknow](/cities/city-lucknow-uttar-pradesh)
 
 ## Not yet collected

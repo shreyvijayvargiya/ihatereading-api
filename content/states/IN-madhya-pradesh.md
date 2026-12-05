@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 7,26,26,809 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Bhopal](/cities/city-bhopal-madhya-pradesh)
 
 ## Not yet collected

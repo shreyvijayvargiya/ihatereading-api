@@ -32,18 +32,19 @@ async function robotsAllows(url) {
 }
 
 /** Fetch with cache. Returns {url,status,body,cached,fetchedAt}. Never re-fetches a cached 2xx page. */
-export async function fetchPage(url, { retries = 3, refresh = false } = {}) {
+export async function fetchPage(url, { retries = 3, refresh = false, gap = MIN_GAP_MS, api = false } = {}) {
   fs.mkdirSync(CACHE, { recursive: true });
   const f = path.join(CACHE, key(url) + '.json');
   if (!refresh && fs.existsSync(f)) return { ...JSON.parse(fs.readFileSync(f, 'utf8')), cached: true };
-  if (!(await robotsAllows(url))) throw Object.assign(new Error('blocked by robots.txt'), { code: 'ROBOTS' });
+  // api:true = documented public API (Wikidata/Wikipedia/Overpass): governed by its usage policy (UA + rate limit), not crawler robots.txt
+  if (!api && !(await robotsAllows(url))) throw Object.assign(new Error('blocked by robots.txt'), { code: 'ROBOTS' });
   let err;
   for (let a = 0; a <= retries; a++) {
-    const host = new URL(url).host; const wait = (lastHit.get(host) ?? 0) + MIN_GAP_MS - Date.now();
+    const host = new URL(url).host; const wait = (lastHit.get(host) ?? 0) + gap - Date.now();
     if (wait > 0) await sleep(wait);
     lastHit.set(host, Date.now());
     try {
-      const r = await fetch(url, { headers: { 'user-agent': UA, accept: 'text/html,application/json,*/*' }, signal: AbortSignal.timeout(20000) });
+      const r = await fetch(url, { headers: { 'user-agent': UA, accept: 'application/sparql-results+json,application/json,text/html,*/*' }, signal: AbortSignal.timeout(20000) });
       if (r.status === 429 || r.status >= 500) throw new Error('HTTP ' + r.status);
       const rec = { url, status: r.status, body: await r.text(), fetchedAt: new Date().toISOString() };
       if (r.ok) fs.writeFileSync(f, JSON.stringify(rec));

@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 10,40,99,452 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Patna](/cities/city-patna-bihar)
 
 ## Not yet collected

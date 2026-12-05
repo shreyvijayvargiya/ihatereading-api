@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 4,19,74,218 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Bhubaneswar](/cities/city-bhubaneswar-odisha)
 
 ## Not yet collected

@@ -1,11 +1,137 @@
 [
- {"id":"population","label":"Population","category":"population","unit":"persons","scope":"state","format":"compact","description":"Total resident population (Census).","higherIsBetter":null},
- {"id":"gdp","label":"GDP / GSDP","category":"economy","unit":"INR crore","scope":"state","format":"currency-inr","description":"Gross State Domestic Product. City GDP is never shown unless sourced; modelled figures carry confidence C.","higherIsBetter":true},
- {"id":"businesses","label":"Businesses","category":"industry","unit":"establishments","scope":"state","format":"compact","description":"Registered establishments (Economic Census).","higherIsBetter":true},
- {"id":"hospitals","label":"Hospitals","category":"healthcare","unit":"facilities","scope":"state","format":"compact","description":"Public and private hospitals.","higherIsBetter":true},
- {"id":"education","label":"Education institutions","category":"education","unit":"institutions","scope":"state","format":"compact","description":"Schools, colleges and universities.","higherIsBetter":true},
- {"id":"transport","label":"Transport","category":"transport","unit":"km of road","scope":"state","format":"compact","description":"Road network length.","higherIsBetter":true},
- {"id":"agriculture","label":"Agriculture","category":"agriculture","unit":"hectares","scope":"state","format":"compact","description":"Net sown area.","higherIsBetter":null},
- {"id":"energy","label":"Energy","category":"energy","unit":"MW","scope":"state","format":"compact","description":"Installed generation capacity.","higherIsBetter":true},
- {"id":"industry","label":"Industry","category":"industry","unit":"factories","scope":"state","format":"compact","description":"Registered factories (Annual Survey of Industries).","higherIsBetter":true}
+ {
+  "id": "population",
+  "label": "Population",
+  "category": "population",
+  "unit": "persons",
+  "scope": "state",
+  "format": "compact",
+  "description": "Total resident population (Census).",
+  "higherIsBetter": null,
+  "levels": [
+   "state",
+   "city"
+  ]
+ },
+ {
+  "id": "gdp",
+  "label": "GDP / GSDP",
+  "category": "economy",
+  "unit": "INR crore",
+  "scope": "state",
+  "format": "currency-inr",
+  "description": "Gross State Domestic Product. City GDP is never shown unless sourced; modelled figures carry confidence C.",
+  "higherIsBetter": true
+ },
+ {
+  "id": "businesses",
+  "label": "Businesses",
+  "category": "industry",
+  "unit": "establishments",
+  "scope": "state",
+  "format": "compact",
+  "description": "Registered establishments (Economic Census).",
+  "higherIsBetter": true
+ },
+ {
+  "id": "hospitals",
+  "label": "Hospitals",
+  "category": "healthcare",
+  "unit": "mapped hospitals",
+  "scope": "city",
+  "format": "compact",
+  "description": "Hospitals mapped in OpenStreetMap within 15 km of the city centre (proxy, confidence C).",
+  "higherIsBetter": true,
+  "levels": [
+   "city"
+  ]
+ },
+ {
+  "id": "education",
+  "label": "Education institutions",
+  "category": "education",
+  "unit": "mapped institutions",
+  "scope": "city",
+  "format": "compact",
+  "description": "Universities, colleges and schools mapped in OpenStreetMap within 15 km (proxy).",
+  "higherIsBetter": true,
+  "levels": [
+   "city"
+  ]
+ },
+ {
+  "id": "transport",
+  "label": "Transport hubs",
+  "category": "transport",
+  "unit": "mapped stations & aerodromes",
+  "scope": "city",
+  "format": "compact",
+  "description": "Railway stations + aerodromes mapped in OpenStreetMap within 15 km (proxy).",
+  "higherIsBetter": true,
+  "levels": [
+   "city"
+  ]
+ },
+ {
+  "id": "agriculture",
+  "label": "Agriculture",
+  "category": "agriculture",
+  "unit": "hectares",
+  "scope": "state",
+  "format": "compact",
+  "description": "Net sown area.",
+  "higherIsBetter": null
+ },
+ {
+  "id": "energy",
+  "label": "Power plants",
+  "category": "energy",
+  "unit": "mapped power plants",
+  "scope": "city",
+  "format": "compact",
+  "description": "Power plants mapped in OpenStreetMap within 15 km (proxy).",
+  "higherIsBetter": true,
+  "levels": [
+   "city"
+  ]
+ },
+ {
+  "id": "industry",
+  "label": "Industrial areas",
+  "category": "industry",
+  "unit": "mapped industrial areas",
+  "scope": "city",
+  "format": "compact",
+  "description": "Industrial land-use areas mapped in OpenStreetMap within 15 km (proxy).",
+  "higherIsBetter": true,
+  "levels": [
+   "city"
+  ]
+ },
+ {
+  "id": "heritage",
+  "label": "Heritage features",
+  "category": "history",
+  "unit": "mapped historic features",
+  "scope": "city",
+  "format": "compact",
+  "description": "Features tagged historic=* in OpenStreetMap within 15 km (proxy).",
+  "higherIsBetter": null,
+  "levels": [
+   "city"
+  ]
+ },
+ {
+  "id": "tourism",
+  "label": "Attractions & museums",
+  "category": "culture",
+  "unit": "mapped attractions & museums",
+  "scope": "city",
+  "format": "compact",
+  "description": "tourism=attraction|museum in OpenStreetMap within 15 km (proxy).",
+  "higherIsBetter": null,
+  "levels": [
+   "city"
+  ]
+ }
 ]

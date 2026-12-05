@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 11,23,74,333 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (2)
 - [Mumbai](/cities/city-mumbai-maharashtra)
 - [Pune](/cities/city-pune-maharashtra)
 

@@ -11,4 +11,4 @@ generated: true
 Schools, universities, colleges, research institutions.
 
 ## Indicators
-- **Education institutions** (institutions, state scope): Schools, colleges and universities.
+- **Education institutions** (mapped institutions, city scope): Universities, colleges and schools mapped in OpenStreetMap within 15 km (proxy).

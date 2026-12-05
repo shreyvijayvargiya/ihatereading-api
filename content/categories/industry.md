@@ -12,4 +12,4 @@ Industrial clusters, enterprises, SEZs, business counts.
 
 ## Indicators
 - **Businesses** (establishments, state scope): Registered establishments (Economic Census).
-- **Industry** (factories, state scope): Registered factories (Annual Survey of Industries).
+- **Industrial areas** (mapped industrial areas, city scope): Industrial land-use areas mapped in OpenStreetMap within 15 km (proxy).

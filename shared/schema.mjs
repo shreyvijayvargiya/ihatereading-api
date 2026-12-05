@@ -41,10 +41,10 @@ export const Entity = z.object({
 export const Indicator = z.object({
   id: z.string(), label: z.string(), category: z.string(), unit: z.string(), scope: SCOPE,
   format: z.enum(['compact', 'number', 'currency-inr', 'percent']).default('compact'),
-  description: z.string(), higherIsBetter: z.boolean().nullable().default(null),
+  description: z.string(), higherIsBetter: z.boolean().nullable().default(null), levels: z.array(z.enum(['state', 'city'])).default(['state']),
 });
 
-export const Source = z.object({ id: z.string(), publisher: z.string(), title: z.string(), url: z.string(), kind: z.enum(['government', 'official-institution', 'research', 'secondary', 'sample']), notes: z.string().optional() });
+export const Source = z.object({ id: z.string(), publisher: z.string(), title: z.string(), url: z.string(), kind: z.enum(['government', 'official-institution', 'research', 'secondary', 'sample']), notes: z.string().optional(), scraper: z.string().optional(), firstScrapedAt: z.string().optional(), lastScrapedAt: z.string().optional(), runs: z.number().optional() });
 
 export const Frontmatter = z.object({
   id: z.string(), title: z.string(), entityType: z.string(),

@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 14,58,545 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Panaji](/cities/city-panaji-goa)
 
 ## Not yet collected

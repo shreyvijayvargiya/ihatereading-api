@@ -42,7 +42,7 @@ export default function AtlasMap({ statesGeo, cities, values, indicator, ranking
       m.addLayer({ id: 'states-line', type: 'line', source: 'states', paint: { 'line-color': '#888', 'line-width': 0.7 } });
       m.addLayer({ id: 'states-sel', type: 'line', source: 'states', filter: ['==', ['get', 'id'], ''], paint: { 'line-color': '#f80', 'line-width': 2.5 } });
       m.addLayer({ id: 'city-cluster', type: 'circle', source: 'cities', filter: ['has', 'point_count'], paint: { 'circle-color': '#f80', 'circle-opacity': 0.75, 'circle-radius': ['step', ['get', 'point_count'], 11, 5, 15, 15, 20] } });
-      m.addLayer({ id: 'city-point', type: 'circle', source: 'cities', filter: ['!', ['has', 'point_count']], paint: { 'circle-color': '#f80', 'circle-radius': ['case', ['boolean', ['feature-state', 'sel'], false], 8, 5], 'circle-stroke-width': 1.5, 'circle-stroke-color': '#fff' } });
+      m.addLayer({ id: 'city-point', type: 'circle', source: 'cities', filter: ['!', ['has', 'point_count']], paint: { 'circle-color': '#f80', 'circle-radius': ['case', ['boolean', ['feature-state', 'sel'], false], 10, ['interpolate', ['linear'], ['coalesce', ['get', 'population'], 0], 0, 4, 1000000, 6, 10000000, 11]], 'circle-stroke-width': 1.5, 'circle-stroke-color': '#fff' } });
       ready.current = true; sync(); fly();
     });
     let hovered = null;

@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 3,12,05,576 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Guwahati](/cities/city-guwahati-assam)
 
 ## Not yet collected

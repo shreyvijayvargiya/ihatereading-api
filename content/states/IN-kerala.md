@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 3,34,06,061 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Thiruvananthapuram](/cities/city-thiruvananthapuram-kerala)
 
 ## Not yet collected

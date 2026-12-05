@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 6,04,39,692 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Ahmedabad](/cities/city-ahmedabad-gujarat)
 
 ## Not yet collected

@@ -15,7 +15,7 @@ generated: true
 ## Quick facts
 - **Population:** 7,21,47,030 persons (2011, state scope, confidence A, unverified) [^census-2011-pca]
 
-## Cities in this dataset
+## Cities in this dataset (1)
 - [Chennai](/cities/city-chennai-tamil-nadu)
 
 ## Not yet collected

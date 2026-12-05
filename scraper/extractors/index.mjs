@@ -1,6 +1,9 @@
-// Category -> list of async extractors (entity) => Observation[]. Empty by design: add a module per official source
-// (MoSPI, RBI, state portals, Census tables) using fetchPage()/htmlTables() and return provenance-complete Observation records.
+// Category -> async extractors (entity) => Observation[]. Categories with no extractor stay explicitly "no-data":
+// geography, economy (no official city GDP scraped), population (comes from Wikidata discovery), agriculture, government.
+// Add a module per official source (MoSPI, RBI, state portals) and list it here; nothing else changes.
+import { osmExtractors } from './osm.mjs';
 export const extractors = {
-  geography: [], economy: [], population: [], healthcare: [], education: [], transport: [],
-  agriculture: [], energy: [], history: [], culture: [], government: [], industry: [],
+  geography: [], economy: [], population: [], agriculture: [], government: [],
+  healthcare: [], education: [], transport: [], energy: [], history: [], culture: [], industry: [],
+  ...osmExtractors,
 };

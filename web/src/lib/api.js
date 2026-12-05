@@ -3,7 +3,7 @@ const get = async (p) => { const r = await fetch('/api' + p); if (!r.ok) throw O
 export const q = {
   meta: () => queryOptions({ queryKey: ['meta'], queryFn: () => get('/meta'), staleTime: 300_000 }),
   states: (indicator) => queryOptions({ queryKey: ['states', indicator], queryFn: () => get('/states' + (indicator ? `?indicator=${indicator}` : '')) }),
-  indicator: (id) => queryOptions({ queryKey: ['indicator', id], queryFn: () => get(`/indicators/${id}`), enabled: !!id }),
+  indicator: (id, level = 'state') => queryOptions({ queryKey: ['indicator', id, level], queryFn: () => get(`/indicators/${id}?level=${level}`), enabled: !!id }),
   entity: (id) => queryOptions({ queryKey: ['entity', id], queryFn: () => get(`/entities/${id}`), enabled: !!id }),
   article: (id) => queryOptions({ queryKey: ['article', id], queryFn: () => get(`/articles/${id}`), enabled: !!id, retry: false }),
   cities: (state) => queryOptions({ queryKey: ['cities', state], queryFn: () => get('/cities' + (state ? `?state=${state}` : '')) }),

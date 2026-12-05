@@ -11,4 +11,4 @@ generated: true
 Festivals, cuisine, languages, tourist attractions.
 
 ## Indicators
-_No indicators defined for this category yet._
+- **Attractions & museums** (mapped attractions & museums, city scope): tourism=attraction|museum in OpenStreetMap within 15 km (proxy).

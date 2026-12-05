@@ -8,7 +8,7 @@
   --color-line: var(--line); --color-ink: var(--ink); --color-mute: var(--mute); --color-accent: var(--accent);
 }
 :root { --bg:#faf8f4; --surface:#ffffff; --surface2:#f1eee8; --line:#e2ded5; --ink:#1c1b19; --mute:#6b675f; --accent:#b4501e; --map-sea:#eef1f3; --map-land:#e4dfd3; --map-line:#a49e90; --ramp-lo:#f3dfc9; --ramp-hi:#8f3a10; }
-.dark { --bg:#0e0e10; --surface:#17171a; --surface2:#1f1f23; --line:#2b2b31; --ink:#ececee; --mute:#9a9aa3; --accent:#e8935a; --map-sea:#0b0b0d; --map-land:#222227; --map-line:#4a4a53; --ramp-lo:#3a2a20; --ramp-hi:#f0a56e; }
+.dark { color-scheme: dark; --bg:#111827; --surface:#1f2937; --surface2:#374151; --line:#4b5563; --ink:#f9fafb; --mute:#b6bfcc; --accent:#fb923c; --map-sea:#0f172a; --map-land:#374151; --map-line:#6b7280; --ramp-lo:#3b2a1f; --ramp-hi:#fdba74; }
 html, body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); }
 html.theme-anim *, html.theme-anim *::before { transition: background-color .25s, border-color .25s, color .25s !important; }
 .prose-atlas { font-family: var(--font-serif); font-size: 1.05rem; line-height: 1.75; max-width: 68ch; }

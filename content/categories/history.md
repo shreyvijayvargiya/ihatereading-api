@@ -11,4 +11,4 @@ generated: true
 Historical sites, monuments, timelines.
 
 ## Indicators
-_No indicators defined for this category yet._
+- **Heritage features** (mapped historic features, city scope): Features tagged historic=* in OpenStreetMap within 15 km (proxy).

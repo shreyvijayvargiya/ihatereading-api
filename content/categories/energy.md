@@ -11,4 +11,4 @@ generated: true
 Generation capacity, consumption, air quality, renewables.
 
 ## Indicators
-- **Energy** (MW, state scope): Installed generation capacity.
+- **Power plants** (mapped power plants, city scope): Power plants mapped in OpenStreetMap within 15 km (proxy).
