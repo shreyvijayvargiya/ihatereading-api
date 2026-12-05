@@ -1,52 +1,19 @@
-# Vanilla JS Project
+# Bharat Atlas
 
-This is a vanilla JavaScript project with various features including:
-
-[] Add more examples inside system prompt for each UI in detail
-
-## Features
-
-- Blog system with Firebase integration
-- RSS feed aggregator
-- AI code generation
-- File system operations
-
-## Getting Started
-
-1. Install dependencies:
+Interactive atlas + encyclopedia of India. Express API, React 19 frontend, static Markdown/JSON content layers, and a resumable research pipeline.
 
 ```bash
 npm install
+npm run geo:build        # boundary geometry (downloads once if missing)
+npm run ingest:geo       # inspect + normalise data/raw/kaggle/*.csv (falls back to labelled dev sample)
+node scraper/seed-states.mjs
+npm run content:generate # Markdown articles from JSON (hand-written files are never overwritten)
+npm run validate && npm test
+npm run build && npm start   # http://localhost:8787  (API under /api)
+# dev: npm run dev:api  +  npm run dev:web (Vite proxies /api)
 ```
 
-2. Set up environment variables:
+Layout: `server/` API + SSR meta · `web/` frontend · `scraper/` engine (`lib/engine.mjs`, `research.mjs`, `extractors/`) · `shared/schema.mjs` (zod provenance schema) · `content/` Markdown · `data/` JSON · see `PROGRESS.md`.
 
-```bash
-cp .env.example .env
-# Add your API keys to .env
-```
-
-3. Start the server:
-
-```bash
-npm run dev
-```
-
-## API Endpoints
-
-- `/home` - Blog listing page
-- `/t/:slug` - Individual blog post
-- `/universo` - RSS feed aggregator
-- `/ai-generate-code` - AI code generation
-- `/smallest-ai-agent` - AI agent with file operations
-
-## Project Structure
-
-```
-vanilla-js/
-├── server.js          # Main server file
-├── firebase.js        # Firebase configuration
-├── package.json       # Dependencies
-├── client/           # Client-side code
-└── server/           # Server-side code
-```
+Add a category: edit `scraper/lib/categories.mjs` + `data/indicators/registry.json`, write an extractor in `scraper/extractors/`. Entity ids never change.
+API: `/api/meta /states /cities /entities/:id /articles/:id /indicators/:id /compare /search /sources /datasets /geo/*.geojson`.

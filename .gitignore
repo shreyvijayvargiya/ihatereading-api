@@ -1,10 +1,7 @@
- 
 node_modules
-package-lock.json
-.env
-.vercel
-data/
-cache/
+dist
 .cache
-
-agent-sandbox/
+data/raw/*
+!data/raw/README.md
+!data/raw/sample
+!data/
