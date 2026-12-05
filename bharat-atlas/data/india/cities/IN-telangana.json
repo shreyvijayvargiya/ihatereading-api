@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-hyderabad-telangana",
+  "type": "city",
+  "name": "Hyderabad",
+  "aliases": [],
+  "stateId": "IN-telangana",
+  "districtId": "dist-hyderabad-telangana",
+  "lat": 17.39,
+  "lng": 78.49,
+  "originalId": "S004",
+  "original": {
+   "id": "S004",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "district": "Hyderabad",
+   "latitude": "17.39",
+   "longitude": "78.49"
+  },
+  "sample": true
+ }
+]

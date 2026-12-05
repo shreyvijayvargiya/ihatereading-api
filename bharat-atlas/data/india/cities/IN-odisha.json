@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-bhubaneswar-odisha",
+  "type": "city",
+  "name": "Bhubaneswar",
+  "aliases": [],
+  "stateId": "IN-odisha",
+  "districtId": "dist-khordha-odisha",
+  "lat": 20.3,
+  "lng": 85.82,
+  "originalId": "S016",
+  "original": {
+   "id": "S016",
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "district": "Khordha",
+   "latitude": "20.30",
+   "longitude": "85.82"
+  },
+  "sample": true
+ }
+]

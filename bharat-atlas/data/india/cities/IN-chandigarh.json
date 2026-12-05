@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-chandigarh-chandigarh",
+  "type": "city",
+  "name": "Chandigarh",
+  "aliases": [],
+  "stateId": "IN-chandigarh",
+  "districtId": "dist-chandigarh-chandigarh",
+  "lat": 30.73,
+  "lng": 76.78,
+  "originalId": "S015",
+  "original": {
+   "id": "S015",
+   "city": "Chandigarh",
+   "state": "Chandigarh",
+   "district": "Chandigarh",
+   "latitude": "30.73",
+   "longitude": "76.78"
+  },
+  "sample": true
+ }
+]

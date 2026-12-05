@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-lucknow-uttar-pradesh",
+  "type": "city",
+  "name": "Lucknow",
+  "aliases": [],
+  "stateId": "IN-uttar-pradesh",
+  "districtId": "dist-lucknow-uttar-pradesh",
+  "lat": 26.85,
+  "lng": 80.95,
+  "originalId": "S010",
+  "original": {
+   "id": "S010",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "district": "Lucknow",
+   "latitude": "26.85",
+   "longitude": "80.95"
+  },
+  "sample": true
+ }
+]

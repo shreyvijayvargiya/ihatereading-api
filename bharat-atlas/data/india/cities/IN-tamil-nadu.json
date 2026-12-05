@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-chennai-tamil-nadu",
+  "type": "city",
+  "name": "Chennai",
+  "aliases": [],
+  "stateId": "IN-tamil-nadu",
+  "districtId": "dist-chennai-tamil-nadu",
+  "lat": 13.08,
+  "lng": 80.27,
+  "originalId": "S005",
+  "original": {
+   "id": "S005",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "district": "Chennai",
+   "latitude": "13.08",
+   "longitude": "80.27"
+  },
+  "sample": true
+ }
+]

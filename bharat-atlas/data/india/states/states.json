@@ -1,0 +1,650 @@
+[
+ {
+  "id": "IN-andaman-and-nicobar-islands",
+  "type": "state",
+  "name": "Andaman and Nicobar Islands",
+  "aliases": [
+   "Andaman & Nicobar Islands",
+   "Andaman and Nicobar"
+  ],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "1",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Andaman and Nicobar"
+  },
+  "sample": false,
+  "geometryId": "IN-andaman-and-nicobar-islands"
+ },
+ {
+  "id": "IN-andhra-pradesh",
+  "type": "state",
+  "name": "Andhra Pradesh",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "2",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Andhra Pradesh"
+  },
+  "sample": false,
+  "geometryId": "IN-andhra-pradesh"
+ },
+ {
+  "id": "IN-arunachal-pradesh",
+  "type": "state",
+  "name": "Arunachal Pradesh",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "3",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Arunachal Pradesh"
+  },
+  "sample": false,
+  "geometryId": "IN-arunachal-pradesh"
+ },
+ {
+  "id": "IN-assam",
+  "type": "state",
+  "name": "Assam",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "4",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Assam"
+  },
+  "sample": false,
+  "geometryId": "IN-assam"
+ },
+ {
+  "id": "IN-bihar",
+  "type": "state",
+  "name": "Bihar",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "5",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Bihar"
+  },
+  "sample": false,
+  "geometryId": "IN-bihar"
+ },
+ {
+  "id": "IN-chandigarh",
+  "type": "state",
+  "name": "Chandigarh",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "6",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Chandigarh"
+  },
+  "sample": false,
+  "geometryId": "IN-chandigarh"
+ },
+ {
+  "id": "IN-chhattisgarh",
+  "type": "state",
+  "name": "Chhattisgarh",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "7",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Chhattisgarh"
+  },
+  "sample": false,
+  "geometryId": "IN-chhattisgarh"
+ },
+ {
+  "id": "IN-dadra-and-nagar-haveli",
+  "type": "state",
+  "name": "Dadra and Nagar Haveli",
+  "aliases": [
+   "Dadra & Nagar Haveli"
+  ],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "8",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Dadra and Nagar Haveli"
+  },
+  "sample": false,
+  "geometryId": "IN-dadra-and-nagar-haveli"
+ },
+ {
+  "id": "IN-daman-and-diu",
+  "type": "state",
+  "name": "Daman and Diu",
+  "aliases": [
+   "Daman & Diu"
+  ],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "9",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Daman and Diu"
+  },
+  "sample": false,
+  "geometryId": "IN-daman-and-diu"
+ },
+ {
+  "id": "IN-delhi",
+  "type": "state",
+  "name": "Delhi",
+  "aliases": [
+   "NCT of Delhi",
+   "National Capital Territory of Delhi"
+  ],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "10",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Delhi"
+  },
+  "sample": false,
+  "geometryId": "IN-delhi"
+ },
+ {
+  "id": "IN-goa",
+  "type": "state",
+  "name": "Goa",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "11",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Goa"
+  },
+  "sample": false,
+  "geometryId": "IN-goa"
+ },
+ {
+  "id": "IN-gujarat",
+  "type": "state",
+  "name": "Gujarat",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "12",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Gujarat"
+  },
+  "sample": false,
+  "geometryId": "IN-gujarat"
+ },
+ {
+  "id": "IN-haryana",
+  "type": "state",
+  "name": "Haryana",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "13",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Haryana"
+  },
+  "sample": false,
+  "geometryId": "IN-haryana"
+ },
+ {
+  "id": "IN-himachal-pradesh",
+  "type": "state",
+  "name": "Himachal Pradesh",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "14",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Himachal Pradesh"
+  },
+  "sample": false,
+  "geometryId": "IN-himachal-pradesh"
+ },
+ {
+  "id": "IN-jammu-and-kashmir",
+  "type": "state",
+  "name": "Jammu and Kashmir",
+  "aliases": [
+   "Jammu & Kashmir",
+   "J&K"
+  ],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "15",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Jammu and Kashmir"
+  },
+  "sample": false,
+  "geometryId": "IN-jammu-and-kashmir"
+ },
+ {
+  "id": "IN-jharkhand",
+  "type": "state",
+  "name": "Jharkhand",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "16",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Jharkhand"
+  },
+  "sample": false,
+  "geometryId": "IN-jharkhand"
+ },
+ {
+  "id": "IN-karnataka",
+  "type": "state",
+  "name": "Karnataka",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "17",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Karnataka"
+  },
+  "sample": false,
+  "geometryId": "IN-karnataka"
+ },
+ {
+  "id": "IN-kerala",
+  "type": "state",
+  "name": "Kerala",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "18",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Kerala"
+  },
+  "sample": false,
+  "geometryId": "IN-kerala"
+ },
+ {
+  "id": "IN-ladakh",
+  "type": "state",
+  "name": "Ladakh",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": null,
+  "original": {},
+  "sample": false,
+  "geometryId": null,
+  "note": "Union territory since 2019; inside Jammu and Kashmir in the boundary file."
+ },
+ {
+  "id": "IN-lakshadweep",
+  "type": "state",
+  "name": "Lakshadweep",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "19",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Lakshadweep"
+  },
+  "sample": false,
+  "geometryId": "IN-lakshadweep"
+ },
+ {
+  "id": "IN-madhya-pradesh",
+  "type": "state",
+  "name": "Madhya Pradesh",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "20",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Madhya Pradesh"
+  },
+  "sample": false,
+  "geometryId": "IN-madhya-pradesh"
+ },
+ {
+  "id": "IN-maharashtra",
+  "type": "state",
+  "name": "Maharashtra",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "21",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Maharashtra"
+  },
+  "sample": false,
+  "geometryId": "IN-maharashtra"
+ },
+ {
+  "id": "IN-manipur",
+  "type": "state",
+  "name": "Manipur",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "22",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Manipur"
+  },
+  "sample": false,
+  "geometryId": "IN-manipur"
+ },
+ {
+  "id": "IN-meghalaya",
+  "type": "state",
+  "name": "Meghalaya",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "23",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Meghalaya"
+  },
+  "sample": false,
+  "geometryId": "IN-meghalaya"
+ },
+ {
+  "id": "IN-mizoram",
+  "type": "state",
+  "name": "Mizoram",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "24",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Mizoram"
+  },
+  "sample": false,
+  "geometryId": "IN-mizoram"
+ },
+ {
+  "id": "IN-nagaland",
+  "type": "state",
+  "name": "Nagaland",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "25",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Nagaland"
+  },
+  "sample": false,
+  "geometryId": "IN-nagaland"
+ },
+ {
+  "id": "IN-odisha",
+  "type": "state",
+  "name": "Odisha",
+  "aliases": [
+   "Orissa"
+  ],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "26",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Orissa"
+  },
+  "sample": false,
+  "geometryId": "IN-odisha"
+ },
+ {
+  "id": "IN-puducherry",
+  "type": "state",
+  "name": "Puducherry",
+  "aliases": [
+   "Pondicherry"
+  ],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "27",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Puducherry"
+  },
+  "sample": false,
+  "geometryId": "IN-puducherry"
+ },
+ {
+  "id": "IN-punjab",
+  "type": "state",
+  "name": "Punjab",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "28",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Punjab"
+  },
+  "sample": false,
+  "geometryId": "IN-punjab"
+ },
+ {
+  "id": "IN-rajasthan",
+  "type": "state",
+  "name": "Rajasthan",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "29",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Rajasthan"
+  },
+  "sample": false,
+  "geometryId": "IN-rajasthan"
+ },
+ {
+  "id": "IN-sikkim",
+  "type": "state",
+  "name": "Sikkim",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "30",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Sikkim"
+  },
+  "sample": false,
+  "geometryId": "IN-sikkim"
+ },
+ {
+  "id": "IN-tamil-nadu",
+  "type": "state",
+  "name": "Tamil Nadu",
+  "aliases": [
+   "TN"
+  ],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "31",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Tamil Nadu"
+  },
+  "sample": false,
+  "geometryId": "IN-tamil-nadu"
+ },
+ {
+  "id": "IN-telangana",
+  "type": "state",
+  "name": "Telangana",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": null,
+  "original": {},
+  "sample": false,
+  "geometryId": null,
+  "note": "Created 2014 from Andhra Pradesh; not present in the 2011-era boundary file, so no polygon is drawn."
+ },
+ {
+  "id": "IN-tripura",
+  "type": "state",
+  "name": "Tripura",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "32",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Tripura"
+  },
+  "sample": false,
+  "geometryId": "IN-tripura"
+ },
+ {
+  "id": "IN-uttar-pradesh",
+  "type": "state",
+  "name": "Uttar Pradesh",
+  "aliases": [],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "33",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Uttar Pradesh"
+  },
+  "sample": false,
+  "geometryId": "IN-uttar-pradesh"
+ },
+ {
+  "id": "IN-uttarakhand",
+  "type": "state",
+  "name": "Uttarakhand",
+  "aliases": [
+   "Uttaranchal"
+  ],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "34",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "Uttaranchal"
+  },
+  "sample": false,
+  "geometryId": "IN-uttarakhand"
+ },
+ {
+  "id": "IN-west-bengal",
+  "type": "state",
+  "name": "West Bengal",
+  "aliases": [
+   "Bengal"
+  ],
+  "stateId": null,
+  "districtId": null,
+  "lat": null,
+  "lng": null,
+  "originalId": "35",
+  "original": {
+   "source": "GADM via geohacker/india",
+   "sourceName": "West Bengal"
+  },
+  "sample": false,
+  "geometryId": "IN-west-bengal"
+ }
+]

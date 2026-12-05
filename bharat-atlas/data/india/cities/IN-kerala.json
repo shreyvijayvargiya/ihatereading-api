@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-thiruvananthapuram-kerala",
+  "type": "city",
+  "name": "Thiruvananthapuram",
+  "aliases": [],
+  "stateId": "IN-kerala",
+  "districtId": "dist-thiruvananthapuram-kerala",
+  "lat": 8.52,
+  "lng": 76.94,
+  "originalId": "S013",
+  "original": {
+   "id": "S013",
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "district": "Thiruvananthapuram",
+   "latitude": "8.52",
+   "longitude": "76.94"
+  },
+  "sample": true
+ }
+]

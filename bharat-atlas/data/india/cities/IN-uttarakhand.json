@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-dehradun-uttarakhand",
+  "type": "city",
+  "name": "Dehradun",
+  "aliases": [],
+  "stateId": "IN-uttarakhand",
+  "districtId": "dist-dehradun-uttarakhand",
+  "lat": 30.32,
+  "lng": 78.03,
+  "originalId": "S018",
+  "original": {
+   "id": "S018",
+   "city": "Dehradun",
+   "state": "Uttarakhand",
+   "district": "Dehradun",
+   "latitude": "30.32",
+   "longitude": "78.03"
+  },
+  "sample": true
+ }
+]

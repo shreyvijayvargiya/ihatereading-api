@@ -1,0 +1,42 @@
+[
+ {
+  "id": "city-mumbai-maharashtra",
+  "type": "city",
+  "name": "Mumbai",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": "dist-mumbai-maharashtra",
+  "lat": 19.08,
+  "lng": 72.88,
+  "originalId": "S001",
+  "original": {
+   "id": "S001",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "district": "Mumbai",
+   "latitude": "19.08",
+   "longitude": "72.88"
+  },
+  "sample": true
+ },
+ {
+  "id": "city-pune-maharashtra",
+  "type": "city",
+  "name": "Pune",
+  "aliases": [],
+  "stateId": "IN-maharashtra",
+  "districtId": "dist-pune-maharashtra",
+  "lat": 18.52,
+  "lng": 73.86,
+  "originalId": "S008",
+  "original": {
+   "id": "S008",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "district": "Pune",
+   "latitude": "18.52",
+   "longitude": "73.86"
+  },
+  "sample": true
+ }
+]

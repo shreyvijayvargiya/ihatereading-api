@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-jaipur-rajasthan",
+  "type": "city",
+  "name": "Jaipur",
+  "aliases": [],
+  "stateId": "IN-rajasthan",
+  "districtId": "dist-jaipur-rajasthan",
+  "lat": 26.91,
+  "lng": 75.79,
+  "originalId": "S009",
+  "original": {
+   "id": "S009",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "district": "Jaipur",
+   "latitude": "26.91",
+   "longitude": "75.79"
+  },
+  "sample": true
+ }
+]

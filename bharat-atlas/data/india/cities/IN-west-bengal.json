@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-kolkata-west-bengal",
+  "type": "city",
+  "name": "Kolkata",
+  "aliases": [],
+  "stateId": "IN-west-bengal",
+  "districtId": "dist-kolkata-west-bengal",
+  "lat": 22.57,
+  "lng": 88.36,
+  "originalId": "S006",
+  "original": {
+   "id": "S006",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "district": "Kolkata",
+   "latitude": "22.57",
+   "longitude": "88.36"
+  },
+  "sample": true
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-patna-bihar",
+  "type": "city",
+  "name": "Patna",
+  "aliases": [],
+  "stateId": "IN-bihar",
+  "districtId": "dist-patna-bihar",
+  "lat": 25.59,
+  "lng": 85.14,
+  "originalId": "S011",
+  "original": {
+   "id": "S011",
+   "city": "Patna",
+   "state": "Bihar",
+   "district": "Patna",
+   "latitude": "25.59",
+   "longitude": "85.14"
+  },
+  "sample": true
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {"id":"census-2011-pca","publisher":"Office of the Registrar General & Census Commissioner, India","title":"Census of India 2011 - Primary Census Abstract","url":"https://censusindia.gov.in/census.website/data/census-tables","kind":"government"},
+ {"id":"gadm-geohacker","publisher":"GADM / geohacker (GitHub)","title":"India state boundaries (GeoJSON)","url":"https://github.com/geohacker/india","kind":"research","notes":"Simplified; pre-2014 boundaries. Not authoritative."},
+ {"id":"kaggle-india-locations","publisher":"Shrey Vijayvargiya (Kaggle)","title":"India cities/states/places locations dataset","url":"https://www.kaggle.com/datasets/shreyvijayvargiya/india-citiesstatesplaces-locations-dataset","kind":"secondary","notes":"Primary geographic foundation. Not reachable at build time; ingest falls back to a labelled sample."},
+ {"id":"sample-dev","publisher":"Bharat Atlas development sample","title":"Development sample places","url":"about:blank","kind":"sample"}
+]

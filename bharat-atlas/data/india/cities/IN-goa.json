@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-panaji-goa",
+  "type": "city",
+  "name": "Panaji",
+  "aliases": [],
+  "stateId": "IN-goa",
+  "districtId": "dist-north-goa-goa",
+  "lat": 15.5,
+  "lng": 73.83,
+  "originalId": "S017",
+  "original": {
+   "id": "S017",
+   "city": "Panaji",
+   "state": "Goa",
+   "district": "North Goa",
+   "latitude": "15.50",
+   "longitude": "73.83"
+  },
+  "sample": true
+ }
+]

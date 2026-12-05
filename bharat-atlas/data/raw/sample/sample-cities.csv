@@ -1,0 +1,20 @@
+# DEVELOPMENT SAMPLE ONLY - not the Kaggle dataset. Coordinates are rounded to ~0.01 degrees. No statistics are included.
+id,city,state,district,latitude,longitude
+S001,Mumbai,Maharashtra,Mumbai,19.08,72.88
+S002,Delhi,Delhi,New Delhi,28.61,77.21
+S003,Bengaluru,Karnataka,Bengaluru Urban,12.97,77.59
+S004,Hyderabad,Telangana,Hyderabad,17.39,78.49
+S005,Chennai,Tamil Nadu,Chennai,13.08,80.27
+S006,Kolkata,West Bengal,Kolkata,22.57,88.36
+S007,Ahmedabad,Gujarat,Ahmedabad,23.02,72.57
+S008,Pune,Maharashtra,Pune,18.52,73.86
+S009,Jaipur,Rajasthan,Jaipur,26.91,75.79
+S010,Lucknow,Uttar Pradesh,Lucknow,26.85,80.95
+S011,Patna,Bihar,Patna,25.59,85.14
+S012,Bhopal,Madhya Pradesh,Bhopal,23.26,77.41
+S013,Thiruvananthapuram,Kerala,Thiruvananthapuram,8.52,76.94
+S014,Guwahati,Assam,Kamrup Metropolitan,26.14,91.74
+S015,Chandigarh,Chandigarh,Chandigarh,30.73,76.78
+S016,Bhubaneswar,Odisha,Khordha,20.30,85.82
+S017,Panaji,Goa,North Goa,15.50,73.83
+S018,Dehradun,Uttarakhand,Dehradun,30.32,78.03

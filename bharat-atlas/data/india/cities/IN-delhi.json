@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-delhi-delhi",
+  "type": "city",
+  "name": "Delhi",
+  "aliases": [],
+  "stateId": "IN-delhi",
+  "districtId": "dist-new-delhi-delhi",
+  "lat": 28.61,
+  "lng": 77.21,
+  "originalId": "S002",
+  "original": {
+   "id": "S002",
+   "city": "Delhi",
+   "state": "Delhi",
+   "district": "New Delhi",
+   "latitude": "28.61",
+   "longitude": "77.21"
+  },
+  "sample": true
+ }
+]

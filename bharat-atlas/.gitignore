@@ -4,3 +4,4 @@ dist
 data/raw/*
 !data/raw/README.md
 !data/raw/sample
+!data/

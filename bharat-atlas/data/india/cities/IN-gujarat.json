@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-ahmedabad-gujarat",
+  "type": "city",
+  "name": "Ahmedabad",
+  "aliases": [],
+  "stateId": "IN-gujarat",
+  "districtId": "dist-ahmedabad-gujarat",
+  "lat": 23.02,
+  "lng": 72.57,
+  "originalId": "S007",
+  "original": {
+   "id": "S007",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "district": "Ahmedabad",
+   "latitude": "23.02",
+   "longitude": "72.57"
+  },
+  "sample": true
+ }
+]

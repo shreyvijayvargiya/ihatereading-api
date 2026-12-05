@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-guwahati-assam",
+  "type": "city",
+  "name": "Guwahati",
+  "aliases": [],
+  "stateId": "IN-assam",
+  "districtId": "dist-kamrup-metropolitan-assam",
+  "lat": 26.14,
+  "lng": 91.74,
+  "originalId": "S014",
+  "original": {
+   "id": "S014",
+   "city": "Guwahati",
+   "state": "Assam",
+   "district": "Kamrup Metropolitan",
+   "latitude": "26.14",
+   "longitude": "91.74"
+  },
+  "sample": true
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-bhopal-madhya-pradesh",
+  "type": "city",
+  "name": "Bhopal",
+  "aliases": [],
+  "stateId": "IN-madhya-pradesh",
+  "districtId": "dist-bhopal-madhya-pradesh",
+  "lat": 23.26,
+  "lng": 77.41,
+  "originalId": "S012",
+  "original": {
+   "id": "S012",
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "district": "Bhopal",
+   "latitude": "23.26",
+   "longitude": "77.41"
+  },
+  "sample": true
+ }
+]

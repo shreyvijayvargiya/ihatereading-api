@@ -1,0 +1,22 @@
+[
+ {
+  "id": "city-bengaluru-karnataka",
+  "type": "city",
+  "name": "Bengaluru",
+  "aliases": [],
+  "stateId": "IN-karnataka",
+  "districtId": "dist-bengaluru-urban-karnataka",
+  "lat": 12.97,
+  "lng": 77.59,
+  "originalId": "S003",
+  "original": {
+   "id": "S003",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "district": "Bengaluru Urban",
+   "latitude": "12.97",
+   "longitude": "77.59"
+  },
+  "sample": true
+ }
+]
